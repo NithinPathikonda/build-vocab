@@ -46,8 +46,8 @@ Work down this list in order until your 4 to 7 decisions are covered:
    - Example: `"piano roll" site:image-line.com OR site:ableton.com`
    - Example: `camera focal length site:docs.blender.org`
 4. **The target AI tool's own prompt guide**, for tool-specific controls and terms.
-   - Example: `Veo prompt guide camera movement site:aistudio.google.com OR site:cloud.google.com`
-   - Example: `Imagen prompt guide lighting style site:aistudio.google.com`
+   - Example: `Gemini Omni Flash prompt guide camera movement site:aistudio.google.com`
+   - Example: `image generation prompt guide lighting style site:aistudio.google.com`
 5. **Course outlines, textbook tables of contents and survey papers**, for structure.
    - Example: `"irrigation scheduling" syllabus OR "table of contents" site:edu`
 6. **Job descriptions**, for what professionals are actually asked to do.
@@ -116,7 +116,7 @@ Area | Starting page | What it is good for
 ---|---|---
 AI video and film | [Glossary of motion picture terms (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms) | Broad list of camera, lighting, editing and production terms
 AI video and film | [Film Analysis (Yale Film Studies)](https://filmanalysis.yale.edu/) | University guide to mise-en-scène, cinematography, editing and sound
-AI video and film | [Video generation docs (Google AI Studio)](https://aistudio.google.com/docs/video) | Official Veo prompt structure, camera movement and style controls
+AI video and film | [Gemini Omni Flash guide (Google AI Studio)](https://aistudio.google.com/docs/omni) | Official video prompt guide, including shots, camera movement and lighting
 Games | [Glossary of video game terms (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms) | Broad map of game mechanics, genres and player-facing concepts
 Games | [Key concepts overview (Godot Engine Docs)](https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html) | Official manual explaining scenes, nodes, signals and game structure
 Games | [Unity User Manual (Unity Docs)](https://docs.unity.com/en-us/engine/6000.7/manual) | Official engine manual for physics, rendering, animation, UI and audio
@@ -124,10 +124,10 @@ Games | [Game development (MDN)](https://developer.mozilla.org/en-US/docs/Games)
 Trading and finance | [Futures Glossary (CFTC)](https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm) | U.S. regulator definitions for orders, margin, derivatives and market structure
 Trading and finance | [Outline of finance (Wikipedia)](https://en.wikipedia.org/wiki/Outline_of_finance) | Top-down map of markets, instruments, risk and corporate finance
 Trading and finance | [Glossary of economics (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_economics) | Concise definitions of macro, micro and market terms
-Image, animation and art | [Art & Architecture Thesaurus (Getty)](https://www.getty.edu/research/vocabularies/aat) | Museum and research standard vocabulary for styles, media and visual techniques
+Image, animation and art | [About the Getty Vocabularies (Getty)](https://www.getty.edu/research-conservation/tools-databases/vocabularies/about/) | Explains the Art & Architecture Thesaurus, a standard vocabulary for art, styles and materials
 Image, animation and art | [Blender Manual (Blender)](https://docs.blender.org/manual/en/latest/) | Official 3D manual for cameras, lighting, shaders, rigging and animation
 Image, animation and art | [Glossary of computer graphics (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_computer_graphics) | Broad reference for rendering, shading and image-synthesis terms
-Image, animation and art | [Imagen docs (Google AI Studio)](https://aistudio.google.com/docs/imagen) | Official AI image prompt guide for composition, lighting and style
+Image, animation and art | [Image generation guide (Google AI Studio)](https://aistudio.google.com/docs/image-generation) | Official image prompt advice on composition, camera and lighting
 
 ## Copy-paste version for chat apps
 
