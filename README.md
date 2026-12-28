@@ -44,7 +44,7 @@ git clone https://github.com/NithinPathikonda/build-vocab.git ~/.gemini/config/s
 
 ## Use it in a terminal
 
-Needs Python 3.15 only.
+Needs Python 3.15 or later, and nothing else.
 
 ```bash
 python3.15 vocab.py find "box that pops up over the page"
