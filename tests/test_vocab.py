@@ -193,11 +193,13 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
 def test_every_demo_belongs_to_a_term(real: vocab.Vocabulary) -> None:
     script = (
-        "const window = {}; eval(require('fs').readFileSync(process.argv[1], 'utf8'));"
+        "const window = {};"
+        "for (const f of process.argv.slice(1)) eval(require('fs').readFileSync(f, 'utf8'));"
         "console.log(JSON.stringify(Object.keys(window.DEMOS)))"
     )
+    files = [str(vocab.ROOT / "assets" / name) for name in ("demos.js", "demos-more.js")]
     result = subprocess.run(
-        ["node", "-e", script, str(vocab.ROOT / "assets" / "demos.js")],
+        ["node", "-e", script, *files],
         capture_output=True,
         text=True,
         check=True,
