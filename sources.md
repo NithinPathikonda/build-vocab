@@ -353,3 +353,36 @@ crypto-web3/Rug pull | Exit scam | https://en.wikipedia.org/wiki/Exit_scam
 crypto-web3/Reentrancy | Reentrancy (computing) | https://en.wikipedia.org/wiki/Reentrancy_(computing)
 crypto-web3/Multisig | Cryptocurrency wallet (Multisignature wallet) | https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Multisignature_wallet
 crypto-web3/Cold storage | Cryptocurrency wallet (Cold storage) | https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Cold_storage
+data-analytics/Data cleaning | Data cleansing | https://en.wikipedia.org/wiki/Data_cleansing
+data-analytics/Missing values | Missing data | https://en.wikipedia.org/wiki/Missing_data
+data-analytics/Outlier | Outlier | https://en.wikipedia.org/wiki/Outlier
+data-analytics/Deduplication | Data deduplication | https://en.wikipedia.org/wiki/Data_deduplication
+data-analytics/ETL | Extract, transform, load | https://en.wikipedia.org/wiki/Extract,_transform,_load
+data-analytics/Data pipeline | Pipeline (computing) | https://en.wikipedia.org/wiki/Pipeline_(computing)
+data-analytics/Web scraping | Web scraping | https://en.wikipedia.org/wiki/Web_scraping
+data-analytics/Data warehouse | Data warehouse | https://en.wikipedia.org/wiki/Data_warehouse
+data-analytics/Data dictionary | Data dictionary | https://en.wikipedia.org/wiki/Data_dictionary
+data-analytics/Pivot table | Pivot table | https://en.wikipedia.org/wiki/Pivot_table
+data-analytics/EDA | Exploratory data analysis | https://en.wikipedia.org/wiki/Exploratory_data_analysis
+data-analytics/Mean vs median | Median | https://en.wikipedia.org/wiki/Median
+data-analytics/Percentile | Percentile | https://en.wikipedia.org/wiki/Percentile
+data-analytics/Distribution | Probability distribution | https://en.wikipedia.org/wiki/Probability_distribution
+data-analytics/Correlation vs causation | Correlation does not imply causation | https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation
+data-analytics/Confounder | Confounding | https://en.wikipedia.org/wiki/Confounding
+data-analytics/Statistical significance | Statistical significance | https://en.wikipedia.org/wiki/Statistical_significance
+data-analytics/Confidence interval | Confidence interval | https://en.wikipedia.org/wiki/Confidence_interval
+data-analytics/Sample size | Sample size determination | https://en.wikipedia.org/wiki/Sample_size_determination
+data-analytics/Selection bias | Selection bias | https://en.wikipedia.org/wiki/Selection_bias
+data-analytics/Hypothesis | Statistical hypothesis test | https://en.wikipedia.org/wiki/Statistical_hypothesis_test
+data-analytics/Cohort analysis | Cohort study | https://en.wikipedia.org/wiki/Cohort_study
+data-analytics/Funnel analysis | Funnel analysis | https://en.wikipedia.org/wiki/Funnel_analysis
+data-analytics/Time series | Time series | https://en.wikipedia.org/wiki/Time_series
+data-analytics/Seasonality | Seasonality | https://en.wikipedia.org/wiki/Seasonality
+data-analytics/Dashboard | Dashboard (computing) | https://en.wikipedia.org/wiki/Dashboard_(computing)
+data-analytics/Data visualization | Data and information visualization | https://en.wikipedia.org/wiki/Data_and_information_visualization
+data-analytics/Histogram | Histogram | https://en.wikipedia.org/wiki/Histogram
+data-analytics/Scatter plot | Scatter plot | https://en.wikipedia.org/wiki/Scatter_plot
+data-analytics/Heatmap | Heat map | https://en.wikipedia.org/wiki/Heat_map
+data-analytics/Box plot | Box plot | https://en.wikipedia.org/wiki/Box_plot
+data-analytics/Sankey diagram | Sankey diagram | https://en.wikipedia.org/wiki/Sankey_diagram
+data-analytics/Drill-down | Data drilling | https://en.wikipedia.org/wiki/Data_drilling
