@@ -722,3 +722,34 @@ product-project/Statement of work | Statement of work | https://en.wikipedia.org
 product-project/Risk register | Risk register | https://en.wikipedia.org/wiki/Risk_register
 product-project/Retrospective | Retrospective | https://en.wikipedia.org/wiki/Retrospective
 product-project/Timebox | Timeboxing | https://en.wikipedia.org/wiki/Timeboxing
+real-estate/MLS | Multiple listing service | https://en.wikipedia.org/wiki/Multiple_listing_service
+real-estate/Comps | Comparables | https://en.wikipedia.org/wiki/Comparables
+real-estate/Appraisal | Real estate appraisal | https://en.wikipedia.org/wiki/Real_estate_appraisal
+real-estate/Down payment | Down payment | https://en.wikipedia.org/wiki/Down_payment
+real-estate/Mortgage | Mortgage | https://en.wikipedia.org/wiki/Mortgage
+real-estate/Fixed / adjustable rate | Adjustable-rate mortgage | https://en.wikipedia.org/wiki/Adjustable-rate_mortgage
+real-estate/Pre-approval | Pre-approval | https://en.wikipedia.org/wiki/Pre-approval
+real-estate/LTV (loan-to-value) | Loan-to-value ratio | https://en.wikipedia.org/wiki/Loan-to-value_ratio
+real-estate/Home equity | Home equity | https://en.wikipedia.org/wiki/Home_equity
+real-estate/Due diligence | Due diligence | https://en.wikipedia.org/wiki/Due_diligence
+real-estate/Closing costs | Closing costs | https://en.wikipedia.org/wiki/Closing_costs
+real-estate/Title search | Title search | https://en.wikipedia.org/wiki/Title_search
+real-estate/Deed | Deed | https://en.wikipedia.org/wiki/Deed
+real-estate/Escrow (property) | Escrow | https://en.wikipedia.org/wiki/Escrow
+real-estate/Lease | Lease | https://en.wikipedia.org/wiki/Lease
+real-estate/Security deposit | Security deposit | https://en.wikipedia.org/wiki/Security_deposit
+real-estate/Tenant screening | Tenant screening | https://en.wikipedia.org/wiki/Tenant_screening
+real-estate/Cap rate | Capitalization rate | https://en.wikipedia.org/wiki/Capitalization_rate
+real-estate/Cash-on-cash return | Cash on cash return | https://en.wikipedia.org/wiki/Cash_on_cash_return
+real-estate/REIT | Real estate investment trust | https://en.wikipedia.org/wiki/Real_estate_investment_trust
+real-estate/House flipping | Flipping | https://en.wikipedia.org/wiki/Flipping
+real-estate/Property management | Property management | https://en.wikipedia.org/wiki/Property_management
+real-estate/Short-term rental | Short-term rental | https://en.wikipedia.org/wiki/Short-term_rental
+real-estate/Zoning | Zoning | https://en.wikipedia.org/wiki/Zoning
+real-estate/Building permit | Planning permission | https://en.wikipedia.org/wiki/Planning_permission
+real-estate/Floor plan | Floor plan | https://en.wikipedia.org/wiki/Floor_plan
+real-estate/Square footage | Floor area | https://en.wikipedia.org/wiki/Floor_area
+real-estate/Easement | Easement | https://en.wikipedia.org/wiki/Easement
+real-estate/HOA | Homeowner association | https://en.wikipedia.org/wiki/Homeowner_association
+real-estate/Staging | Home staging | https://en.wikipedia.org/wiki/Home_staging
+real-estate/Virtual tour | Virtual tour | https://en.wikipedia.org/wiki/Virtual_tour
