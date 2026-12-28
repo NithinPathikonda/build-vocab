@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Vocab quiz</title>
+    <meta
+      name="claude:search"
+      content="A quiz on the terms used to build things. It shows what someone might say in everyday words and asks for the exact term, with an explanation after each answer. Missed terms come back later. Red and white, one question at a time. Also: flashcards, glossary quiz, trivia."
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;600&display=swap"
+    />
+    <link rel="stylesheet" href="assets/list.css" />
+    <link rel="stylesheet" href="assets/quiz.css" />
+  </head>
+  <body>
+    <header>
+      <h1>What's the word for this?</h1>
+      <p><a href="list.html">Open the list</a> &nbsp; <a href="index.html">Open the hologram</a></p>
+    </header>
+    <main>
+      <div class="bar">
+        <span id="score" role="status"></span>
+        <select id="field" aria-label="Field"></select>
+      </div>
+      <section id="card"></section>
+    </main>
+    <script src="assets/terms.js"></script>
+    <script src="assets/demos.js"></script>
+    <script src="assets/quiz.js"></script>
+  </body>
+</html>
