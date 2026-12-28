@@ -222,7 +222,10 @@
     lit = ns.map(([j, k]) => (L[k][0] === i ? [i, j] : [j, i]));
     rings = [[0, 0.62, 1]];
     const t = T[i];
-    panel(`<h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”<br>${esc(t.title)}</p><div id="demo"></div><p class="ask">${esc(t.ask)}</p>
+    const src = t.source
+      ? `<br>Source: <a href="${esc(t.source.url)}" target="_blank" rel="noopener noreferrer">${esc(t.source.title)}</a>`
+      : '';
+    panel(`<h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”<br>${esc(t.title)}${src}</p><div id="demo"></div><p class="ask">${esc(t.ask)}</p>
 <div class="act"><button class="main" data-copy="ask">Copy sentence</button><button data-act="from">Trace to another term</button></div>
 ${
   ns.length
