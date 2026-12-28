@@ -679,3 +679,21 @@ marketing-growth/UTM parameters | UTM parameters | https://en.wikipedia.org/wiki
 marketing-growth/Attribution | Attribution (marketing) | https://en.wikipedia.org/wiki/Attribution_(marketing)
 marketing-growth/UGC | User-generated content | https://en.wikipedia.org/wiki/User-generated_content
 marketing-growth/Affiliate marketing | Affiliate marketing | https://en.wikipedia.org/wiki/Affiliate_marketing
+mobile/Cross-platform | Cross-platform software | https://en.wikipedia.org/wiki/Cross-platform_software
+mobile/Simulator / emulator | Emulator | https://en.wikipedia.org/wiki/Emulator
+mobile/Tab bar | Navigation bar (Material Design 3) | https://m3.material.io/components/navigation-bar/overview
+mobile/Bottom sheet | Bottom sheets (Material Design 3) | https://m3.material.io/components/bottom-sheets/overview
+mobile/Pull to refresh | Pull-to-refresh | https://en.wikipedia.org/wiki/Pull-to-refresh
+mobile/Haptic feedback | Haptic technology | https://en.wikipedia.org/wiki/Haptic_technology
+mobile/Splash screen | Splash screen | https://en.wikipedia.org/wiki/Splash_screen
+mobile/Home screen widget | Software widget | https://en.wikipedia.org/wiki/Software_widget
+mobile/Push notification | Push technology | https://en.wikipedia.org/wiki/Push_technology
+mobile/App permissions | Application permissions | https://en.wikipedia.org/wiki/Application_permissions
+mobile/Universal link / App Link | Mobile deep linking | https://en.wikipedia.org/wiki/Mobile_deep_linking
+mobile/Biometric authentication | Biometrics | https://en.wikipedia.org/wiki/Biometrics
+mobile/Geofencing | Geofence | https://en.wikipedia.org/wiki/Geofence
+mobile/TestFlight | TestFlight | https://en.wikipedia.org/wiki/TestFlight
+mobile/ASO | App store optimization | https://en.wikipedia.org/wiki/App_store_optimization
+mobile/Code signing | Code signing | https://en.wikipedia.org/wiki/Code_signing
+mobile/OTA update | Over-the-air update | https://en.wikipedia.org/wiki/Over-the-air_update
+mobile/Crash reporting | Crash reporter | https://en.wikipedia.org/wiki/Crash_reporter
