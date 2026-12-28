@@ -1132,7 +1132,7 @@ events-planning/Certificate of insurance | Certificates of Insurance (Northweste
 events-planning/Banquet rounds | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
 events-planning/Breakout session | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
 events-planning/Registration desk | Day-of planning (Simon Fraser University) | https://www.sfu.ca/ceremonies/toolkit/planning/day-of-planning.html
-events-planning/Crowd flow | Best Practices Guide: Safety & Security (MPI) | https://www.mpi.org/docs/default-source/content-offers/mpisafety_security-best-practices-guide.pdf
+events-planning/Crowd flow | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
 events-planning/Strike | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
 events-planning/Post-event survey | Post event (Simon Fraser University) | https://www.sfu.ca/ceremonies/toolkit/Post-event.html
 fashion-apparel/Silhouette | Let's Make Wednesdays: Fashion (Victoria and Albert Museum) | https://www.vam.ac.uk/blog/museum-life/letsmakewednesdays-fashion
@@ -1145,4 +1145,4 @@ fashion-apparel/Alterations | Tailors, Dressmakers, and Custom Sewers (O*NET OnL
 fashion-apparel/MOQ | Glossary of Terms (Chartered Institute of Procurement & Supply) | https://www.cips.org/intelligence-hub/glossary-of-terms
 music-production/Piano roll | Piano roll (FL Studio Online Manual) | https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm
 music-production/Oscillator | Live Instrument Reference (Ableton Reference Manual) | https://www.ableton.com/en/manual/live-instrument-reference/
-architecture-construction/Rough-in | Common Building Inspection Turndown Reasons (Wake County Government) | https://www.wake.gov/departments-government/permits-inspections/inspection-guidance/common-building-inspection-turndown-reasons
+architecture-construction/Rough-in | Rough-in Work Standard (City of Philadelphia) | https://www.phila.gov/media/20230807091512/P_018_INF_Rough-in-Work-Standard-Elec-Plumb-FSS-Rev-8.2023.pdf
