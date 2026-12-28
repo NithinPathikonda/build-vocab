@@ -799,3 +799,58 @@ science-research/Feedback loop | Feedback | https://en.wikipedia.org/wiki/Feedba
 science-research/Half-life | Half-life | https://en.wikipedia.org/wiki/Half-life
 science-research/Catalyst | Catalysis | https://en.wikipedia.org/wiki/Catalysis
 science-research/Dimensional analysis | Dimensional analysis | https://en.wikipedia.org/wiki/Dimensional_analysis
+stocks-investing/Stock (share) | Stock | https://en.wikipedia.org/wiki/Stock
+stocks-investing/Bond | Bond (finance) | https://en.wikipedia.org/wiki/Bond_(finance)
+stocks-investing/ETF | Exchange-traded fund | https://en.wikipedia.org/wiki/Exchange-traded_fund
+stocks-investing/Index fund | Index fund | https://en.wikipedia.org/wiki/Index_fund
+stocks-investing/Ticker symbol | Ticker symbol | https://en.wikipedia.org/wiki/Ticker_symbol
+stocks-investing/Market capitalization | Market capitalization | https://en.wikipedia.org/wiki/Market_capitalization
+stocks-investing/Dividend | Dividend | https://en.wikipedia.org/wiki/Dividend
+stocks-investing/Portfolio | Portfolio (finance) | https://en.wikipedia.org/wiki/Portfolio_(finance)
+stocks-investing/Diversification | Diversification (finance) | https://en.wikipedia.org/wiki/Diversification_(finance)
+stocks-investing/Asset allocation | Asset allocation | https://en.wikipedia.org/wiki/Asset_allocation
+stocks-investing/Rebalancing | Rebalancing investments | https://en.wikipedia.org/wiki/Rebalancing_investments
+stocks-investing/Dollar-cost averaging | Dollar-cost averaging | https://en.wikipedia.org/wiki/Dollar-cost_averaging
+stocks-investing/Compound interest | Compound interest | https://en.wikipedia.org/wiki/Compound_interest
+stocks-investing/Liquidity | Market liquidity | https://en.wikipedia.org/wiki/Market_liquidity
+stocks-investing/Bull / bear market | Market trend | https://en.wikipedia.org/wiki/Market_trend
+stocks-investing/IPO | Initial public offering | https://en.wikipedia.org/wiki/Initial_public_offering
+stocks-investing/Stock split | Stock split | https://en.wikipedia.org/wiki/Stock_split
+stocks-investing/Fundamental analysis | Fundamental analysis | https://en.wikipedia.org/wiki/Fundamental_analysis
+stocks-investing/P/E ratio | Price–earnings ratio | https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio
+stocks-investing/EPS | Earnings per share | https://en.wikipedia.org/wiki/Earnings_per_share
+stocks-investing/Free cash flow | Free cash flow | https://en.wikipedia.org/wiki/Free_cash_flow
+stocks-investing/Operating margin | Operating margin | https://en.wikipedia.org/wiki/Operating_margin
+stocks-investing/Return on equity | Return on equity | https://en.wikipedia.org/wiki/Return_on_equity
+stocks-investing/Debt-to-equity | Debt-to-equity ratio | https://en.wikipedia.org/wiki/Debt-to-equity_ratio
+stocks-investing/DCF | Discounted cash flow | https://en.wikipedia.org/wiki/Discounted_cash_flow
+stocks-investing/Intrinsic value | Intrinsic value (finance) | https://en.wikipedia.org/wiki/Intrinsic_value_(finance)
+stocks-investing/10-K / 10-Q | Form 10-K | https://en.wikipedia.org/wiki/Form_10-K
+stocks-investing/Earnings guidance | Earnings guidance | https://en.wikipedia.org/wiki/Earnings_guidance
+stocks-investing/Market order | Order (exchange) (Market order) | https://en.wikipedia.org/wiki/Order_(exchange)#Market_order
+stocks-investing/Limit order | Order (exchange) (Limit order) | https://en.wikipedia.org/wiki/Order_(exchange)#Limit_order
+stocks-investing/Stop-loss | Order (exchange) (Stop orders) | https://en.wikipedia.org/wiki/Order_(exchange)#Stop_orders
+stocks-investing/Bid-ask spread | Bid–ask spread | https://en.wikipedia.org/wiki/Bid%E2%80%93ask_spread
+stocks-investing/Slippage | Slippage (finance) | https://en.wikipedia.org/wiki/Slippage_(finance)
+stocks-investing/Volume | Volume (finance) | https://en.wikipedia.org/wiki/Volume_(finance)
+stocks-investing/Volatility | Volatility (finance) | https://en.wikipedia.org/wiki/Volatility_(finance)
+stocks-investing/Technical analysis | Technical analysis | https://en.wikipedia.org/wiki/Technical_analysis
+stocks-investing/Candlestick chart | Candlestick chart | https://en.wikipedia.org/wiki/Candlestick_chart
+stocks-investing/Moving average | Moving average | https://en.wikipedia.org/wiki/Moving_average
+stocks-investing/RSI | Relative strength index | https://en.wikipedia.org/wiki/Relative_strength_index
+stocks-investing/Support / resistance | Support and resistance | https://en.wikipedia.org/wiki/Support_and_resistance
+stocks-investing/Short selling | Short (finance) | https://en.wikipedia.org/wiki/Short_(finance)
+stocks-investing/Leverage / margin | Leverage (finance) | https://en.wikipedia.org/wiki/Leverage_(finance)
+stocks-investing/Option | Option (finance) | https://en.wikipedia.org/wiki/Option_(finance)
+stocks-investing/Futures | Futures contract | https://en.wikipedia.org/wiki/Futures_contract
+stocks-investing/Hedge | Hedge (finance) | https://en.wikipedia.org/wiki/Hedge_(finance)
+stocks-investing/Backtest | Backtesting | https://en.wikipedia.org/wiki/Backtesting
+stocks-investing/Survivorship bias | Survivorship bias | https://en.wikipedia.org/wiki/Survivorship_bias
+stocks-investing/Paper trading | Stock market simulator | https://en.wikipedia.org/wiki/Stock_market_simulator
+stocks-investing/CAGR | Compound annual growth rate | https://en.wikipedia.org/wiki/Compound_annual_growth_rate
+stocks-investing/Drawdown | Drawdown (economics) | https://en.wikipedia.org/wiki/Drawdown_(economics)
+stocks-investing/Sharpe ratio | Sharpe ratio | https://en.wikipedia.org/wiki/Sharpe_ratio
+stocks-investing/Beta | Beta (finance) | https://en.wikipedia.org/wiki/Beta_(finance)
+stocks-investing/Alpha | Alpha (finance) | https://en.wikipedia.org/wiki/Alpha_(finance)
+stocks-investing/Correlation | Correlation | https://en.wikipedia.org/wiki/Correlation
+stocks-investing/Expense ratio | Expense ratio | https://en.wikipedia.org/wiki/Expense_ratio
