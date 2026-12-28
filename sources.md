@@ -994,3 +994,119 @@ writing-content/Foreshadowing | Foreshadowing | https://en.wikipedia.org/wiki/Fo
 writing-content/Subtext | Subtext | https://en.wikipedia.org/wiki/Subtext
 writing-content/Worldbuilding | Worldbuilding | https://en.wikipedia.org/wiki/Worldbuilding
 writing-content/Trope | Genre convention | https://en.wikipedia.org/wiki/Genre_convention
+music-production/Verse | Song structure (Verse) | https://en.wikipedia.org/wiki/Song_structure#Verse
+music-production/Chorus | Song structure (Chorus or refrain) | https://en.wikipedia.org/wiki/Song_structure#Chorus_or_refrain
+music-production/Pre-chorus | Song structure (Pre-chorus) | https://en.wikipedia.org/wiki/Song_structure#Pre-chorus
+music-production/Bridge | Bridge (music) | https://en.wikipedia.org/wiki/Bridge_(music)
+music-production/Drop | Drop (music) | https://en.wikipedia.org/wiki/Drop_(music)
+music-production/Time signature | Time signature | https://en.wikipedia.org/wiki/Time_signature
+music-production/Bar (measure) | Bar (music) | https://en.wikipedia.org/wiki/Bar_(music)
+music-production/Syncopation | Syncopation | https://en.wikipedia.org/wiki/Syncopation
+music-production/Melody | Melody | https://en.wikipedia.org/wiki/Melody
+music-production/Harmony | Harmony | https://en.wikipedia.org/wiki/Harmony
+music-production/Arpeggio | Arpeggio | https://en.wikipedia.org/wiki/Arpeggio
+music-production/Transpose | Transposition (music) | https://en.wikipedia.org/wiki/Transposition_(music)
+music-production/DAW | Digital audio workstation | https://en.wikipedia.org/wiki/Digital_audio_workstation
+music-production/MIDI | MIDI | https://en.wikipedia.org/wiki/MIDI
+music-production/Quantize | Quantization (music) | https://en.wikipedia.org/wiki/Quantization_(music)
+music-production/Swing | Swing time | https://en.wikipedia.org/wiki/Swing_time
+music-production/Note velocity | Keyboard expression (Velocity sensitivity) | https://en.wikipedia.org/wiki/Keyboard_expression#Velocity_sensitivity
+music-production/Audio interface | Audio interface | https://en.wikipedia.org/wiki/Audio_interface
+music-production/Gain staging | Gain stage | https://en.wikipedia.org/wiki/Gain_stage
+music-production/Overdub | Overdubbing | https://en.wikipedia.org/wiki/Overdubbing
+music-production/Comping | Post-production (Music) | https://en.wikipedia.org/wiki/Post-production#Music
+music-production/Click track | Click track | https://en.wikipedia.org/wiki/Click_track
+music-production/Synthesizer | Synthesizer | https://en.wikipedia.org/wiki/Synthesizer
+music-production/Low-pass filter | Low-pass filter | https://en.wikipedia.org/wiki/Low-pass_filter
+music-production/ADSR envelope | Envelope (music) | https://en.wikipedia.org/wiki/Envelope_(music)
+music-production/LFO | Low-frequency oscillation | https://en.wikipedia.org/wiki/Low-frequency_oscillation
+music-production/Sampling | Sampling (music) | https://en.wikipedia.org/wiki/Sampling_(music)
+music-production/Drum machine | Drum machine | https://en.wikipedia.org/wiki/Drum_machine
+music-production/Stem | Stem (audio) | https://en.wikipedia.org/wiki/Stem_(audio)
+music-production/Panning | Panning (audio) | https://en.wikipedia.org/wiki/Panning_(audio)
+music-production/Sidechain | Dynamic range compression (Side-chaining) | https://en.wikipedia.org/wiki/Dynamic_range_compression#Side-chaining
+music-production/Delay (echo) | Delay (audio effect) | https://en.wikipedia.org/wiki/Delay_(audio_effect)
+music-production/Automation lane | Mix automation | https://en.wikipedia.org/wiki/Mix_automation
+music-production/Clipping | Clipping (audio) | https://en.wikipedia.org/wiki/Clipping_(audio)
+music-production/Limiter | Limiter | https://en.wikipedia.org/wiki/Limiter
+music-production/LUFS | LUFS | https://en.wikipedia.org/wiki/LUFS
+events-planning/Hybrid event | Hybrid event | https://en.wikipedia.org/wiki/Hybrid_event
+events-planning/RSVP | RSVP | https://en.wikipedia.org/wiki/RSVP
+events-planning/Contingency plan | Contingency plan | https://en.wikipedia.org/wiki/Contingency_plan
+events-planning/Vendor | Vendor | https://en.wikipedia.org/wiki/Vendor
+events-planning/RFP | Request for proposal | https://en.wikipedia.org/wiki/Request_for_proposal
+events-planning/Technical rider | Rider (theater) (Technical) | https://en.wikipedia.org/wiki/Rider_(theater)#Technical
+events-planning/Keynote | Keynote | https://en.wikipedia.org/wiki/Keynote
+events-planning/Panel discussion | Panel discussion | https://en.wikipedia.org/wiki/Panel_discussion
+events-planning/Emcee (MC) | Master of ceremonies | https://en.wikipedia.org/wiki/Master_of_ceremonies
+events-planning/Icebreaker | Icebreaker (facilitation) | https://en.wikipedia.org/wiki/Icebreaker_(facilitation)
+events-planning/Green room | Green room | https://en.wikipedia.org/wiki/Green_room
+events-planning/Cue sheet | Cue (theatrical) (Cue sheet) | https://en.wikipedia.org/wiki/Cue_(theatrical)#Cue_sheet
+events-planning/AV | Audiovisual | https://en.wikipedia.org/wiki/Audiovisual
+events-planning/Day-of coordinator | Wedding planner | https://en.wikipedia.org/wiki/Wedding_planner
+architecture-construction/Site plan | Site plan | https://en.wikipedia.org/wiki/Site_plan
+architecture-construction/Elevation drawing | Multiview orthographic projection (Elevation) | https://en.wikipedia.org/wiki/Multiview_orthographic_projection#Elevation
+architecture-construction/Section drawing | Architectural drawing (Cross section) | https://en.wikipedia.org/wiki/Architectural_drawing#Cross_section
+architecture-construction/Blueprint | Blueprint | https://en.wikipedia.org/wiki/Blueprint
+architecture-construction/Drawing scale | Scale (ratio) | https://en.wikipedia.org/wiki/Scale_(ratio)
+architecture-construction/BIM | Building information modeling | https://en.wikipedia.org/wiki/Building_information_modeling
+architecture-construction/As-built drawings | Technical drawing (As-fitted drawings) | https://en.wikipedia.org/wiki/Technical_drawing#As-fitted_drawings
+architecture-construction/Massing | Massing | https://en.wikipedia.org/wiki/Massing
+architecture-construction/Circulation | Circulation (architecture) | https://en.wikipedia.org/wiki/Circulation_(architecture)
+architecture-construction/Open plan | Open plan | https://en.wikipedia.org/wiki/Open_plan
+architecture-construction/Vernacular architecture | Vernacular architecture | https://en.wikipedia.org/wiki/Vernacular_architecture
+architecture-construction/Adaptive reuse | Adaptive reuse | https://en.wikipedia.org/wiki/Adaptive_reuse
+architecture-construction/Foundation | Foundation (engineering) | https://en.wikipedia.org/wiki/Foundation_(engineering)
+architecture-construction/Footing | Shallow foundation | https://en.wikipedia.org/wiki/Shallow_foundation
+architecture-construction/Beam | Beam (structure) | https://en.wikipedia.org/wiki/Beam_(structure)
+architecture-construction/Joist | Joist | https://en.wikipedia.org/wiki/Joist
+architecture-construction/Truss | Truss | https://en.wikipedia.org/wiki/Truss
+architecture-construction/Cantilever | Cantilever | https://en.wikipedia.org/wiki/Cantilever
+architecture-construction/Dead load / live load | Structural load | https://en.wikipedia.org/wiki/Structural_load
+architecture-construction/Reinforced concrete | Reinforced concrete | https://en.wikipedia.org/wiki/Reinforced_concrete
+architecture-construction/Curing | Concrete (Curing) | https://en.wikipedia.org/wiki/Concrete#Curing
+architecture-construction/Drywall | Drywall | https://en.wikipedia.org/wiki/Drywall
+architecture-construction/Cladding | Cladding (construction) | https://en.wikipedia.org/wiki/Cladding_(construction)
+architecture-construction/Building envelope | Building envelope | https://en.wikipedia.org/wiki/Building_envelope
+architecture-construction/R-value | R-value (insulation) | https://en.wikipedia.org/wiki/R-value_(insulation)
+architecture-construction/Thermal bridge | Thermal bridge | https://en.wikipedia.org/wiki/Thermal_bridge
+architecture-construction/Vapor barrier | Vapor barrier | https://en.wikipedia.org/wiki/Vapor_barrier
+architecture-construction/Flashing | Flashing (weatherproofing) | https://en.wikipedia.org/wiki/Flashing_(weatherproofing)
+architecture-construction/HVAC | Heating, ventilation, and air conditioning | https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning
+architecture-construction/Passive solar design | Passive solar building design | https://en.wikipedia.org/wiki/Passive_solar_building_design
+architecture-construction/Daylighting | Daylighting (architecture) | https://en.wikipedia.org/wiki/Daylighting_(architecture)
+architecture-construction/General contractor | General contractor | https://en.wikipedia.org/wiki/General_contractor
+architecture-construction/Subcontractor | Subcontractor | https://en.wikipedia.org/wiki/Subcontractor
+architecture-construction/Building code | Building code | https://en.wikipedia.org/wiki/Building_code
+architecture-construction/Bid / tender | Construction bidding | https://en.wikipedia.org/wiki/Construction_bidding
+architecture-construction/Quantity takeoff | Takeoff (construction) | https://en.wikipedia.org/wiki/Takeoff_(construction)
+architecture-construction/Change order | Change order | https://en.wikipedia.org/wiki/Change_order
+architecture-construction/Punch list (snag list) | Punch list | https://en.wikipedia.org/wiki/Punch_list
+architecture-construction/Retainage | Retainage | https://en.wikipedia.org/wiki/Retainage
+fashion-apparel/Capsule wardrobe | Capsule wardrobe | https://en.wikipedia.org/wiki/Capsule_wardrobe
+fashion-apparel/Haute couture | Haute couture | https://en.wikipedia.org/wiki/Haute_couture
+fashion-apparel/Ready-to-wear | Ready-to-wear | https://en.wikipedia.org/wiki/Ready-to-wear
+fashion-apparel/Lookbook | Lookbook | https://en.wikipedia.org/wiki/Lookbook
+fashion-apparel/Fast fashion | Fast fashion | https://en.wikipedia.org/wiki/Fast_fashion
+fashion-apparel/Trend forecasting | Fashion forecasting | https://en.wikipedia.org/wiki/Fashion_forecasting
+fashion-apparel/Dress code | Dress code | https://en.wikipedia.org/wiki/Dress_code
+fashion-apparel/Woven / knit | Woven fabric | https://en.wikipedia.org/wiki/Woven_fabric
+fashion-apparel/GSM (fabric weight) | Units of textile measurement (Grams per square metre g/m2) | https://en.wikipedia.org/wiki/Units_of_textile_measurement#Grams_per_square_metre_g/m2
+fashion-apparel/Grainline | Grain (textile) | https://en.wikipedia.org/wiki/Grain_(textile)
+fashion-apparel/Bias cut | Grain (textile) (Bias) | https://en.wikipedia.org/wiki/Grain_(textile)#Bias
+fashion-apparel/Selvage | Selvage | https://en.wikipedia.org/wiki/Selvage
+fashion-apparel/Denier | Units of textile measurement (Denier) | https://en.wikipedia.org/wiki/Units_of_textile_measurement#Denier
+fashion-apparel/Interfacing | Interfacing | https://en.wikipedia.org/wiki/Interfacing
+fashion-apparel/Sewing pattern | Pattern (sewing) | https://en.wikipedia.org/wiki/Pattern_(sewing)
+fashion-apparel/Seam allowance | Seam allowance | https://en.wikipedia.org/wiki/Seam_allowance
+fashion-apparel/Dart | Dart (sewing) | https://en.wikipedia.org/wiki/Dart_(sewing)
+fashion-apparel/Pleat | Pleat | https://en.wikipedia.org/wiki/Pleat
+fashion-apparel/Hem | Hem | https://en.wikipedia.org/wiki/Hem
+fashion-apparel/Serger (overlock machine) | Overlock | https://en.wikipedia.org/wiki/Overlock
+fashion-apparel/Ease | Ease (sewing) | https://en.wikipedia.org/wiki/Ease_(sewing)
+fashion-apparel/Grading | Pattern grading | https://en.wikipedia.org/wiki/Pattern_grading
+fashion-apparel/Size chart | Clothing sizes | https://en.wikipedia.org/wiki/Clothing_sizes
+fashion-apparel/Fit model | Fit model | https://en.wikipedia.org/wiki/Fit_model
+fashion-apparel/Cut and sew | Cut and sew | https://en.wikipedia.org/wiki/Cut_and_sew
+fashion-apparel/Sell-through rate | Sell-through | https://en.wikipedia.org/wiki/Sell-through
+fashion-apparel/Markdown (price) | Price markdown | https://en.wikipedia.org/wiki/Price_markdown
