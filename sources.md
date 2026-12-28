@@ -178,3 +178,39 @@ devops-cloud/Uptime | Uptime | https://en.wikipedia.org/wiki/Uptime
 devops-cloud/SLA | Service-level agreement | https://en.wikipedia.org/wiki/Service-level_agreement
 devops-cloud/Runbook | Runbook | https://en.wikipedia.org/wiki/Runbook
 devops-cloud/Postmortem | Postmortem documentation | https://en.wikipedia.org/wiki/Postmortem_documentation
+security-privacy/Threat model | Threat model | https://en.wikipedia.org/wiki/Threat_model
+security-privacy/Vulnerability | Vulnerability (computer security) | https://en.wikipedia.org/wiki/Vulnerability_(computer_security)
+security-privacy/OWASP Top 10 | OWASP Top 10 | https://owasp.org/projects/top-ten
+security-privacy/SQL injection | SQL injection | https://en.wikipedia.org/wiki/SQL_injection
+security-privacy/XSS | Cross-site scripting | https://en.wikipedia.org/wiki/Cross-site_scripting
+security-privacy/CSRF | Cross-site request forgery | https://en.wikipedia.org/wiki/Cross-site_request_forgery
+security-privacy/IDOR | Insecure direct object reference | https://en.wikipedia.org/wiki/Insecure_direct_object_reference
+security-privacy/Input sanitization | Input Validation Cheat Sheet (OWASP) | https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html
+security-privacy/Prompt injection | Prompt injection | https://en.wikipedia.org/wiki/Prompt_injection
+security-privacy/Least privilege | Principle of least privilege | https://en.wikipedia.org/wiki/Principle_of_least_privilege
+security-privacy/Secrets management | Secrets Management Cheat Sheet (OWASP) | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+security-privacy/Key rotation | Key Rotation (NIST CSRC) | https://csrc.nist.gov/glossary/term/key_rotation
+security-privacy/Brute force | Brute-force attack | https://en.wikipedia.org/wiki/Brute-force_attack
+security-privacy/Dependency vulnerability | Vulnerable Dependency Management Cheat Sheet (OWASP) | https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html
+security-privacy/Hashing | Cryptographic hash function | https://en.wikipedia.org/wiki/Cryptographic_hash_function
+security-privacy/Salt | Salt (cryptography) | https://en.wikipedia.org/wiki/Salt_(cryptography)
+security-privacy/Encryption at rest | Default encryption at rest (Google Cloud) | https://docs.cloud.google.com/docs/security/encryption/default-encryption
+security-privacy/Encryption in transit | Encryption in transit (Google Cloud) | https://docs.cloud.google.com/docs/security/encryption-in-transit
+security-privacy/End-to-end encryption | End-to-end encryption | https://en.wikipedia.org/wiki/End-to-end_encryption
+security-privacy/MFA | Multi-factor authentication | https://en.wikipedia.org/wiki/Multi-factor_authentication
+security-privacy/Passkey | Passkey | https://en.wikipedia.org/wiki/Passkey
+security-privacy/RBAC | Role-based access control | https://en.wikipedia.org/wiki/Role-based_access_control
+security-privacy/PII | Personal data | https://en.wikipedia.org/wiki/Personal_data
+security-privacy/Data minimization | Data minimization | https://en.wikipedia.org/wiki/Data_minimization
+security-privacy/Data retention | Data retention | https://en.wikipedia.org/wiki/Data_retention
+security-privacy/Terms of service | Terms of service | https://en.wikipedia.org/wiki/Terms_of_service
+security-privacy/Privacy policy | Privacy policy | https://en.wikipedia.org/wiki/Privacy_policy
+security-privacy/GDPR | General Data Protection Regulation | https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
+security-privacy/Consent | Art. 7 GDPR – Conditions for consent | https://gdpr-info.eu/art-7-gdpr/
+security-privacy/Copyright | Copyright | https://en.wikipedia.org/wiki/Copyright
+security-privacy/Trademark | Trademark | https://en.wikipedia.org/wiki/Trademark
+security-privacy/Open-source license | Open-source license | https://en.wikipedia.org/wiki/Open-source_license
+security-privacy/MIT license | MIT License | https://en.wikipedia.org/wiki/MIT_License
+security-privacy/Copyleft | Copyleft | https://en.wikipedia.org/wiki/Copyleft
+security-privacy/NDA | Non-disclosure agreement | https://en.wikipedia.org/wiki/Non-disclosure_agreement
+security-privacy/Indemnity | Indemnity | https://en.wikipedia.org/wiki/Indemnity
