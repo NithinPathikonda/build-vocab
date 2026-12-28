@@ -1185,7 +1185,7 @@ Cut and sew | starts from a | Sewing pattern
 Sell-through rate | shows when to take a | Markdown (price)
 Markdown (price) | lowers | Gross margin
 Text-to-video | starts from a | Prompt
-Text-to-video | can work from a | Storyboard
+Text-to-video | can draft clips for a | Storyboard
 Image-to-video | animates a frame from a | Storyboard
 First and last frame | works like two | Keyframe
 Reference image | helps maintain | Character consistency
@@ -1196,9 +1196,9 @@ Random seed | lets you repeat a | Text-to-video
 Temporal consistency | keeps motion smooth across | Frame rate
 Establishing shot | opens a scene as a | Wide / medium / close-up shot
 Rack focus | shifts a shallow | Depth of field
-Blocking | guides placement in the | Shot list
+Blocking | is planned before the | Shot list
 Over-the-shoulder shot | pairs with | Shot/reverse shot
-POV shot | shows visual | Point of view
+POV shot | puts the viewer in a character's | Point of view
 Whip pan | acts as a fast | 3d-motion-graphics/Transition
 180-degree rule | preserves direction across | Shot/reverse shot
 Match on action | complements a | Match cut
