@@ -84,6 +84,8 @@ Aim for **10 to 20 words**. A short, sharp list beats a long glossary dump.
 
 Open and read every source page yourself before keeping a word. Never write a definition or URL from memory. Write the meaning in your own words, and mark anything you could not open and confirm as **unconfirmed**.
 
+Check that the page is current too. A page can open normally and still describe a tool that has been shut down, so look for warnings and dates, especially in guides for AI tools.
+
 ### 9. Hand over in the right shape
 
 Format the final output for the tool that will use it:
@@ -143,7 +145,7 @@ Find 10 to 20 exact professional terms for this work by following these steps:
 1. Name the professionals who do this job and split the work into 4 to 7 key decisions.
 2. Search authoritative sources first: Wikipedia glossaries/outlines, trade bodies, standards, university or museum glossaries, official software manuals, and the target tool's prompt guide. Do not use marketing blogs or social media for definitions.
 3. Cover three angles: the stages of the work, the settings or units you can tune, and what usually goes wrong.
-4. Keep a term only if using it instead of plain words would change the result, and only if you opened and verified a source page (mark anything you could not open as UNCONFIRMED; never invent URLs).
+4. Keep a term only if using it instead of plain words would change the result, and only if you opened and verified a source page (mark anything you could not open as UNCONFIRMED; never invent URLs; skip guides for tools that have been shut down).
 5. Return:
    - The 10 to 20 terms grouped by decision, each with a plain meaning under 12 words and its verified source link.
    - One ready-to-paste request formatted for my target tool:
