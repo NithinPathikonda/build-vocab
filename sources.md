@@ -112,3 +112,33 @@ design-ui-ux/Usability testing | Usability testing | https://en.wikipedia.org/wi
 design-ui-ux/Heuristic evaluation | Heuristic evaluation | https://en.wikipedia.org/wiki/Heuristic_evaluation
 design-ui-ux/Accessibility (a11y) | Web accessibility | https://en.wikipedia.org/wiki/Web_accessibility
 design-ui-ux/Design system | Design system | https://en.wikipedia.org/wiki/Design_system
+databases/Schema | Database schema | https://en.wikipedia.org/wiki/Database_schema
+databases/Relational database | Relational database | https://en.wikipedia.org/wiki/Relational_database
+databases/NoSQL | NoSQL | https://en.wikipedia.org/wiki/NoSQL
+databases/Primary key | Primary key | https://en.wikipedia.org/wiki/Primary_key
+databases/Foreign key | Foreign key | https://en.wikipedia.org/wiki/Foreign_key
+databases/One-to-many | One-to-many (data model) | https://en.wikipedia.org/wiki/One-to-many_(data_model)
+databases/Many-to-many | Many-to-many (data model) | https://en.wikipedia.org/wiki/Many-to-many_(data_model)
+databases/Normalization | Database normalization | https://en.wikipedia.org/wiki/Database_normalization
+databases/Denormalization | Denormalization | https://en.wikipedia.org/wiki/Denormalization
+databases/Constraint | Constraints (PostgreSQL) | https://www.postgresql.org/docs/current/ddl-constraints.html
+databases/Enum | Enumerated type | https://en.wikipedia.org/wiki/Enumerated_type
+databases/Migration | Schema migration | https://en.wikipedia.org/wiki/Schema_migration
+databases/Audit log | Audit trail | https://en.wikipedia.org/wiki/Audit_trail
+databases/CRUD | Create, read, update and delete | https://en.wikipedia.org/wiki/Create,_read,_update_and_delete
+databases/Query | Query language | https://en.wikipedia.org/wiki/Query_language
+databases/Join | Join (SQL) | https://en.wikipedia.org/wiki/Join_(SQL)
+databases/Aggregation | Aggregate function | https://en.wikipedia.org/wiki/Aggregate_function
+databases/Index | Database index | https://en.wikipedia.org/wiki/Database_index
+databases/Query plan | Query plan | https://en.wikipedia.org/wiki/Query_plan
+databases/Transaction | Database transaction | https://en.wikipedia.org/wiki/Database_transaction
+databases/ACID | ACID | https://en.wikipedia.org/wiki/ACID
+databases/Deadlock | Deadlock (computer science) | https://en.wikipedia.org/wiki/Deadlock_(computer_science)
+databases/Full-text search | Full-text search | https://en.wikipedia.org/wiki/Full-text_search
+databases/Vector database | Vector database | https://en.wikipedia.org/wiki/Vector_database
+databases/ORM | Object–relational mapping | https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping
+databases/Connection pool | Connection pool | https://en.wikipedia.org/wiki/Connection_pool
+databases/Replication | Replication (computing) | https://en.wikipedia.org/wiki/Replication_(computing)
+databases/Sharding | Shard (database architecture) | https://en.wikipedia.org/wiki/Shard_(database_architecture)
+databases/Row-level security | Row Security Policies (PostgreSQL) | https://www.postgresql.org/docs/current/ddl-rowsecurity.html
+databases/Backup and restore | Backup | https://en.wikipedia.org/wiki/Backup
