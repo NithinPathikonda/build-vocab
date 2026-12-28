@@ -492,3 +492,42 @@ food-cooking/Menu engineering | Menu engineering | https://en.wikipedia.org/wiki
 food-cooking/POS system | Point of sale | https://en.wikipedia.org/wiki/Point_of_sale
 food-cooking/86'd | 86 (term) | https://en.wikipedia.org/wiki/86_(term)
 food-cooking/Ghost kitchen | Virtual restaurant | https://en.wikipedia.org/wiki/Virtual_restaurant
+gaming/Game mechanic | Game mechanics | https://en.wikipedia.org/wiki/Game_mechanics
+gaming/Game feel (juice) | Game feel | https://en.wikipedia.org/wiki/Game_feel
+gaming/Balancing | Game balance | https://en.wikipedia.org/wiki/Game_balance
+gaming/Game economy | Virtual economy | https://en.wikipedia.org/wiki/Virtual_economy
+gaming/Level design | Level (video games) | https://en.wikipedia.org/wiki/Level_(video_games)
+gaming/GDD | Game design document | https://en.wikipedia.org/wiki/Game_design_document
+gaming/Vertical slice | Vertical slice | https://en.wikipedia.org/wiki/Vertical_slice
+gaming/Permadeath | Permadeath | https://en.wikipedia.org/wiki/Permadeath
+gaming/Roguelike | Roguelike | https://en.wikipedia.org/wiki/Roguelike
+gaming/Metroidvania | Metroidvania | https://en.wikipedia.org/wiki/Metroidvania
+gaming/Platformer | Platformer | https://en.wikipedia.org/wiki/Platformer
+gaming/Tower defense | Tower defense | https://en.wikipedia.org/wiki/Tower_defense
+gaming/Idle game | Incremental game | https://en.wikipedia.org/wiki/Incremental_game
+gaming/Battle royale | Battle royale game | https://en.wikipedia.org/wiki/Battle_royale_game
+gaming/Sandbox | Sandbox game | https://en.wikipedia.org/wiki/Sandbox_game
+gaming/Deckbuilder | Deck-building game | https://en.wikipedia.org/wiki/Deck-building_game
+gaming/Game engine | Game engine | https://en.wikipedia.org/wiki/Game_engine
+gaming/Delta time | Delta timing | https://en.wikipedia.org/wiki/Delta_timing
+gaming/Sprite sheet | Sprite (computer graphics) | https://en.wikipedia.org/wiki/Sprite_(computer_graphics)
+gaming/Tilemap | Tile-based video game | https://en.wikipedia.org/wiki/Tile-based_video_game
+gaming/Collision detection | Collision detection | https://en.wikipedia.org/wiki/Collision_detection
+gaming/Rigid body | Rigid body | https://en.wikipedia.org/wiki/Rigid_body
+gaming/Raycast | Ray casting | https://en.wikipedia.org/wiki/Ray_casting
+gaming/Finite state machine | Finite-state machine | https://en.wikipedia.org/wiki/Finite-state_machine
+gaming/Pathfinding | Pathfinding | https://en.wikipedia.org/wiki/Pathfinding
+gaming/Behavior tree | Behavior tree (artificial intelligence, robotics and control) | https://en.wikipedia.org/wiki/Behavior_tree_(artificial_intelligence,_robotics_and_control)
+gaming/Procedural generation | Procedural generation | https://en.wikipedia.org/wiki/Procedural_generation
+gaming/Object pooling | Object pool pattern | https://en.wikipedia.org/wiki/Object_pool_pattern
+gaming/HUD | HUD (video games) | https://en.wikipedia.org/wiki/HUD_(video_games)
+gaming/Parallax | Parallax scrolling | https://en.wikipedia.org/wiki/Parallax_scrolling
+gaming/Netcode | Netcode | https://en.wikipedia.org/wiki/Netcode
+gaming/Client-side prediction | Client-side prediction | https://en.wikipedia.org/wiki/Client-side_prediction
+gaming/Matchmaking | Matchmaking (video games) | https://en.wikipedia.org/wiki/Matchmaking_(video_games)
+gaming/Frame rate (FPS) | Frame rate | https://en.wikipedia.org/wiki/Frame_rate
+gaming/Free-to-play | Free-to-play | https://en.wikipedia.org/wiki/Free-to-play
+gaming/Battle pass | Battle pass | https://en.wikipedia.org/wiki/Battle_pass
+gaming/Meta | Metagame | https://en.wikipedia.org/wiki/Metagame
+gaming/NPC | Non-player character | https://en.wikipedia.org/wiki/Non-player_character
+gaming/Early access | Early access | https://en.wikipedia.org/wiki/Early_access
