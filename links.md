@@ -436,3 +436,588 @@ Reduced motion | is part of | Accessibility
 WebGL / Three.js | can show a | Virtual tour
 Floor plan | becomes a | Greybox
 Prototype | is tested in a | Pilot study
+Mesh | is wrapped with a texture by | UV mapping
+UV mapping | places the | Texture
+Topology | decides how well a mesh bends during | Rigging
+Normal map | fakes detail without raising the | Polygon count
+Ray tracing | computes true | Global illumination
+Ambient occlusion | is a cheap stand-in for | Global illumination
+Field of view | is the 3D version of | Focal length
+Spring animation | replaces fixed | Easing
+Stagger | spreads out a | 3d-motion-graphics/Transition
+Anticipation | is a cartoon principle like | Squash and stretch
+Squash and stretch | adds | Game feel
+Scroll-triggered animation | must respect | Reduced motion
+Lottie | plays back exported | Keyframe
+Morphing | is easiest with an | SVG
+SVG | stays sharper than a | Sprite sheet
+LLM | is steered by a | Prompt
+LLM | is a very large | Neural network
+Temperature | changes how varied an answer is from an | LLM
+Multimodal | combines text with | Computer vision
+Supervised learning | needs a | Label
+Unsupervised learning | includes | Clustering
+Reinforcement learning | can train an | NPC
+Regression model | predicts a | Forecast
+Clustering | can automate | Segmentation
+Feature | is an input to | Supervised learning
+Train/validation/test split | reveals | Overfitting
+Hyperparameter | is tuned on the validation part of a | Train/validation/test split
+Inference | adds | Latency
+ai-ml/Bias | often comes from | Selection bias
+Action | runs after a | Trigger
+Conditional logic | chooses which | Action
+Batch processing | often runs as a | Cron job
+Regex | is one tool for | Parsing
+Parsing | turns raw text into | JSON
+Browser automation | runs an | End-to-end test
+Browser automation | can do | Web scraping
+No-code / low-code | speeds up an | MVP
+Bot | replies through an | API
+Browser extension | asks for | App permissions
+YAML | often configures | CI/CD
+Markdown | is used to write | CLAUDE.md
+Import / export | often uses | CSV
+Integration | connects through an | API
+Error notification | is the automation version of | Alerting
+Log | is a simple form of | Logging
+API | is made of many | Endpoint
+SDK | wraps an | API
+API versioning | follows ideas from | Semantic versioning
+CORS | is often set in | Middleware
+Middleware | is a common place for | Authorization
+Timeout | triggers | Exponential backoff
+Error handling | covers everything outside the | Happy path
+Monolith | can be split into | Microservices
+Microservices | often communicate in an | Event-driven
+Serverless | can suffer a | Cold start
+Event-driven | systems often rely on a | Queue
+Separation of concerns | guides a | Refactor
+Dependency injection | makes it easy to use a | Mock
+Business model canvas | includes the | Value proposition
+Competitive advantage | protects | Operating margin
+SWOT | helps choose a | Competitive advantage
+Pivot | follows failed | Validation
+ARPU | is used to estimate | LTV
+Term sheet | states the | Valuation
+Term sheet | is a kind of | Letter of intent
+LLC / limited company | limits personal | Liability
+B2B / B2C | changes the | Go-to-market
+Stakeholder | gets a role in a | RACI
+Economies of scale | lower the unit | COGS
+Outsourcing | is managed with a | SLA
+Blockchain | agrees on new records through a | Consensus mechanism
+Wallet | holds a | Private key
+Gas fee | is lowered by a | Layer 2
+crypto-web3/Token | has its supply set by | Tokenomics
+Stablecoin | reduces | Volatility
+NFT | is a unique kind of | crypto-web3/Token
+Testnet | is the blockchain version of | devops-cloud/Staging
+Consensus mechanism | can reward | Staking
+DeFi | is built from | Smart contract
+Slippage tolerance | limits | Slippage
+Rug pull | is a risk in new | DeFi
+Multisig | protects a | Wallet
+Cold storage | keeps offline a | Private key
+Missing values | are handled during | Data cleaning
+Web scraping | feeds a | Data pipeline
+Data warehouse | is filled by | ETL
+Data dictionary | describes the | Schema
+Pivot table | does | Aggregation
+Mean vs median | differ when there is an | Outlier
+Percentile | describes a | Distribution
+Percentile | is used to report | Latency
+Distribution | is drawn as a | Histogram
+Box plot | shows each | Outlier
+Confidence interval | narrows with a larger | Sample size
+Seasonality | is a pattern in a | Time series
+Seasonality | creates the | Shoulder season
+Data visualization | fills a | Dashboard
+Scatter plot | shows | stocks-investing/Correlation
+Heatmap | shows patterns in | Event tracking
+Sankey diagram | can draw a | Cash flow statement
+NoSQL | is often chosen for easy | Sharding
+One-to-many | is stored with a | Foreign key
+Many-to-many | needs a join table with two of a | Foreign key
+Denormalization | reverses | Normalization
+Denormalization | avoids a slow | Join
+databases/Constraint | enforces rules in the | Schema
+Enum | is a kind of | databases/Constraint
+Seed data | is the database version of a | Fixture
+Deadlock | can block a | Transaction
+ORM | can cause an | N+1 query
+Connection pool | helps databases survive | Serverless
+databases/Replication | improves | Uptime
+databases/Replication | does not replace | Backup and restore
+Sharding | is a form of | Horizontal scaling
+White space | improves | Visual hierarchy
+Typography | begins with a | Type scale
+Line height | affects | Reading level
+Kerning | adjusts pairs, unlike | Tracking
+Accent color | belongs on the | CTA
+Saturation | affects the | Color palette
+Grid system | is often built with | CSS Grid
+8-point spacing | is stored as | Design tokens
+Alignment | follows the | Grid system
+Corner radius | is stored as | Design tokens
+Elevation | separates a | Modal
+Negative space | is another name for | White space
+Minimalism | relies on | White space
+Brutalism | is the opposite of | Glassmorphism
+Skeuomorphism | is the opposite of | Flat design
+Skeuomorphism | uses familiar | Affordance
+Bento grid | is built with | CSS Grid
+Editorial layout | depends on | Typography
+User flow | is drawn before the | Wireframe
+Information architecture | shapes the | Navbar
+Microcopy | follows the | Brand voice
+Dark pattern | breaks genuine | Consent
+Heuristic evaluation | is cheaper than | Usability testing
+Repository | stores every | Commit
+Commit | lives on a | Branch
+Branch | is merged through a | Pull request
+Merge conflict | blocks a | Pull request
+Revert | undoes a | Commit
+Semantic versioning | numbers each release in a | Changelog
+Monorepo | holds many projects in one | Repository
+Environment | is configured by an | Environment variable
+Build | runs inside | CI/CD
+Blue-green deployment | makes instant the | Rollback
+Preview deployment | shows the result of a | Pull request
+Domain and DNS | must be set before an | SSL/TLS certificate
+SSL/TLS certificate | provides | Encryption in transit
+Reverse proxy | can act as a | Load balancer
+Infrastructure as code | can recreate an | Environment
+Edge function | runs close to the user, like a | CDN
+Logging | is one part of | Observability
+Cross-sell | raises | AOV
+Dropshipping | avoids holding stock but weakens | Gross margin
+Last-mile delivery | finishes the | Fulfillment
+RMA | leads to a | Refund
+Authorization and capture | is handled by the | Payment gateway
+Proration | adjusts | Recurring billing
+3-D Secure | reduces a | Chargeback
+Usage-based pricing | depends on accurate | Event tracking
+Syllabus | summarizes the | Curriculum
+Lesson plan | serves a | Learning objective
+Prerequisite | is the learning version of a | Dependency
+Backward design | starts from a | Learning objective
+Backward design | is the teaching version of writing first the | Acceptance criteria
+Bloom's taxonomy | helps write a | Learning objective
+Differentiation | is part of good | Pedagogy
+Microlearning | lowers | Cognitive load
+Interleaving | strengthens | Active recall
+Deliberate practice | depends on quick feedback, like a | Core loop
+Feynman technique | exposes a | Misconception
+Socratic method | builds | Metacognition
+Worked example | is the first step of | Scaffolding
+Mnemonic | speeds up | Active recall
+Summative assessment | is scored with a | Rubric
+Distractor | is built from a | Misconception
+Question bank | supplies a | Formative assessment
+Mastery learning | unlocks topics like a | Skill tree
+LMS | imports courses as | SCORM
+Cohort-based course | raises | Completion rate
+Asynchronous learning | is the opposite of a live | Cohort-based course
+Balance sheet | lists | Assets / liabilities
+Cash flow statement | shows | Free cash flow
+Revenue | is the top line of the | Income statement
+EBITDA | starts from | Net profit
+Chart of accounts | organizes the | General ledger
+Accrual vs cash basis | changes when you record | Revenue
+Accounts payable | affects | Working capital
+Invoice | creates an | Accounts receivable
+Budget | is checked against the | Forecast
+ROI | ignores time, unlike | IRR
+IRR | is the rate that makes zero the | NPV
+Opportunity cost | is weighed in every | Trade-off
+Emergency fund | is the personal version of | Runway
+Tax deduction / credit | raises | Net profit
+Sear | starts a | Braise
+Sear | causes the | Maillard reaction
+Saute | leaves browned bits to | Deglaze
+Blanch | is often done ahead during | Meal prep
+Deglaze | comes before you | Reduce
+Emulsify | improves | Mouthfeel
+Umami | is boosted by the | Maillard reaction
+Proofing | depends on dough set by | Baker's percentage
+Al dente | describes a | Mouthfeel
+Baker's percentage | makes easy | Recipe scaling
+Substitution | helps with a | Dietary restriction
+Pantry staples | simplify a | Meal plan
+Dietary restriction | may involve an | Allergen
+Food safety temperature | limits the risk from | Cross-contamination
+Covers | decide the | Prep list
+Covers | are the restaurant version of | Occupancy rate
+Front / back of house | are linked by the | Kitchen display system
+86'd | is the restaurant version of a | Backorder
+Ghost kitchen | removes the limit of | Table turnover
+GDD | is the game version of a | PRD
+Permadeath | defines a | Roguelike
+Metroidvania | gates areas by | Player progression
+Platformer | feels fairer with | Coyote time
+Tower defense | relies on enemy | Pathfinding
+Idle game | is built around a | Game economy
+Battle royale | depends on | Matchmaking
+Sandbox | often uses | Procedural generation
+Deckbuilder | needs careful | Balancing
+Game engine | provides the | Game loop
+Tilemap | speeds up | Level design
+Rigid body | needs | Collision detection
+Raycast | checks what an enemy sees in a | Behavior tree
+Coyote time | improves | Game feel
+HUD | needs clear | Visual hierarchy
+Parallax | adds depth to a | Platformer
+Pay-to-win | damages | Balancing
+gaming/Meta | shifts after a | Nerf / buff
+AFK | players are removed during | Matchmaking
+Early access | is the game version of a | product-project/Beta
+Single-board computer | is more powerful than a | Microcontroller
+GPIO | connects a | Sensor
+Actuator | is the output partner of a | Sensor
+Breadboard | tests a | Schematic
+Pull-up resistor | steadies a | GPIO
+Voltage regulator | is chosen from its | Datasheet
+IoT | devices send | Telemetry
+BLE | saves power for | IoT
+I2C / SPI / UART | connect chips to a | Microcontroller
+Edge computing | lowers | Latency
+Parametric design | is done in | CAD
+Tolerance | is set in | CAD
+Infill | affects strength of a part that is | Load-bearing
+Overhang and supports | are avoided through better | CAD
+Degrees of freedom | are controlled one by one with an | Actuator
+Sets and reps | are adjusted for | Progressive overload
+1RM | sets the weight for | Sets and reps
+Compound exercise | works more muscles than an | Isolation exercise
+Hypertrophy | needs steady | Progressive overload
+Training split | organizes each | Compound exercise
+HIIT | pushes you into higher | Heart rate zones
+HIIT | can improve | VO2 max
+Mobility | work fits well into a | Deload
+BMI | ignores muscle gained through | Hypertrophy
+Micronutrients | complete the picture given by | Macros
+Glycemic index | describes carbohydrates, one of the | Macros
+Sleep hygiene | supports the | Circadian rhythm
+Jet lag | disrupts the | Circadian rhythm
+Chronic / acute | guides | Triage
+Contraindication | is checked before setting a | Dosage
+Dosage | is tracked for | Adherence
+Triage | is the medical version of | Prioritization
+Evidence-based | advice relies on a | Systematic review
+Screening call | is an early stage of the | Talent pipeline
+Work sample test | supports a | Structured interview
+Culture add | helps avoid | Unconscious bias
+Time to hire | is a | KPI
+Offer letter | states the | Total compensation
+Reference check | comes before the | Offer letter
+Employee onboarding | is the workplace version of | Onboarding
+One-on-one | is a good place for | SBI feedback
+Performance review | can include | 360 feedback
+Performance review | may lead to a | PIP
+Employee engagement | reduces | Attrition
+Headcount | drives the | Burn rate
+Span of control | is visible in the | Org chart
+Total compensation | can include | Equity
+Exempt / non-exempt | affects the | Salary band
+Contractor vs employee | matters when | Outsourcing
+At-will employment | affects | Severance
+PTO | is part of | Total compensation
+Severance | may require a | Settlement
+Transferable skills | belong in a | Tailored resume
+Portfolio of work | gives proof, like | Social proof
+Informational interview | is the career version of | Customer discovery
+Negotiation anchor | shifts the final | Salary band
+Offer, acceptance, consideration | form a | Contract
+Clause | is one part of a | Contract
+Party | signs a | Contract
+Remedy | follows a | Breach
+Warranty | can be limited by | Limitation of liability
+Force majeure | excuses a | Breach
+Governing law | works together with | Jurisdiction
+Non-compete | may appear in an | Offer letter
+Assignment | transfers a | Contract
+Severability | is one of the | Boilerplate clauses
+Redline | is the contract version of a | Diff
+Letter of intent | comes before a | Contract
+Liability | can come from | Negligence
+Negligence | can lead to | Damages
+Plaintiff / defendant | exchange evidence in | Discovery
+Burden of proof | usually falls on the plaintiff in | Plaintiff / defendant
+Statute of limitations | sets a legal | Timebox
+Jurisdiction | decides which | Precedent
+Injunction | can stop a | Breach
+Settlement | can be reached through | Mediation
+Cease and desist | often protects a | Trademark
+Compliance | may include | GDPR
+Compliance | is supported by an | Audit log
+Due process | makes fair a | PIP
+Fiduciary duty | requires avoiding a | Conflict of interest
+Power of attorney | is a kind of | Authorization
+USP | sharpens the | Positioning
+Segmentation | improves a | Drip campaign
+Omnichannel | depends on one consistent | Brand voice
+Referral program | creates a | Viral loop
+Viral loop | lowers | CAC
+North star metric | sits above every | KPI
+AARRR | describes a | Funnel
+Long-tail keyword | comes from | Keyword research
+Meta description | affects | CTR
+Backlink | improves | SEO
+Schema markup | changes how a page looks in the | SERP
+Sitemap | helps | SEO
+Canonical URL | prevents duplicates in the | SERP
+CPC / CPM | affect | ROAS
+Lookalike audience | is based on your | ICP
+Content calendar | schedules each | Content pillar
+UGC | works as | Social proof
+Affiliate marketing | pays for sales tracked with | UTM parameters
+Native app | can feel smoother than a | Hybrid app
+Cross-platform | shares code across apps, like a | Monorepo
+Hybrid app | wraps a web app, unlike a | PWA
+Simulator / emulator | can't fully test | Haptic feedback
+Bundle ID | is required for | Code signing
+Minimum OS version | limits the | Target market
+Tab bar | is the mobile version of a | Navbar
+Bottom sheet | is the mobile version of a | Drawer
+Navigation stack | works like | Breadcrumbs
+Swipe action | needs another way in for | Accessibility
+Pull to refresh | triggers a new | Query
+Safe area | keeps clear every | Touch target
+Touch target | is part of | Accessibility
+Splash screen | covers a | Cold start
+Home screen widget | stays fresh through | Background sync
+Universal link / App Link | is the mobile version of a | Deep link
+Biometric authentication | unlocks a | Passkey
+Geofencing | triggers a | Local notification
+Background sync | supports | Offline-first
+TestFlight | runs a | product-project/Beta
+Code signing | comes before | App review
+OTA update | avoids waiting for | App review
+Crash reporting | collects each | Stack trace
+MoSCoW | is a method of | Prioritization
+Persona | is used in a | Customer journey map
+Customer journey map | marks each | Pain point
+NPS | can warn of | Churn
+product-project/Beta | is planned on the | Roadmap
+Changelog | announces each | Deploy
+Sunset | can cause | Churn
+Agile | plans work in a | Sprint
+Kanban | makes visible each | Blocker
+Deliverable | is listed in a | Statement of work
+Story points | measure | Velocity
+RACI | names who owns each | Deliverable
+Risk register | is the project version of a | Threat model
+Timebox | limits a | Sprint
+Listing | is shared through an | MLS
+Listing | looks better after | real-estate/Staging
+Fixed / adjustable rate | changes the monthly cost of a | Mortgage
+Pre-approval | comes before a | Mortgage
+Home equity | grows along the | Amortization schedule
+Contingency | protects the buyer during | Due diligence
+Due diligence | includes a | Title search
+Closing costs | are paid on top of the | Down payment
+Title search | comes before transferring the | Deed
+Escrow (property) | holds the | Down payment
+Security deposit | is defined in the | Lease
+Tenant screening | must avoid | Unconscious bias
+Cash-on-cash return | is a property version of | ROI
+Rent roll | supports the | NOI
+House flipping | depends on the | ARV
+ARV | is estimated from | Comps
+Short-term rental | earns by | Occupancy rate
+Short-term rental | may be limited by | Zoning
+Building permit | must respect | Zoning
+Square footage | is used to adjust | Comps
+Easement | is found during a | Title search
+HOA | can restrict a | Short-term rental
+Research question | leads to a | Hypothesis
+Independent / dependent variable | are named in the | Hypothesis
+Controlled variable | reduces the effect of a | Confounder
+Randomization | creates a fair | Control group
+Double-blind | limits the | Placebo effect
+Falsifiable | is what a scientist requires of a | Hypothesis
+Observational study | can't prove cause, see | Correlation vs causation
+Longitudinal study | works like a | Cohort analysis
+Qualitative / quantitative | data come from | Usability testing
+Statistical power | depends on | Sample size
+Error bars | can show a | Confidence interval
+Accuracy vs precision | separates | Systematic / random error
+Significant figures | should match the | Tolerance
+Publication bias | distorts a | Meta-analysis
+Meta-analysis | combines results found by a | Systematic review
+Preprint | has not passed | Peer review
+Abstract | is the paper version of an | Elevator pitch
+Methodology | makes possible | science-research/Replication
+Citation style | formats each | Primary source
+DOI | is a permanent | Deep link
+Conflict of interest | is checked in | Peer review
+Informed consent | is required for | Ethics approval (IRB)
+Equilibrium | is held by a | Feedback loop
+Half-life | affects the timing of a | Dosage
+Catalyst | removes a chemical | Bottleneck
+Dimensional analysis | works like | Type checking
+Vulnerability | is found with a | Threat model
+CSRF | abuses a logged-in | Session
+Key rotation | is part of | Secrets management
+Dependency vulnerability | is a kind of | Vulnerability
+Encryption at rest | protects a | Backup and restore
+End-to-end encryption | goes further than | Encryption in transit
+MFA | strengthens | Authentication
+Data retention | limits stored | PII
+Privacy policy | explains | Data retention
+Open-source license | grants rights under | Copyright
+MIT license | is a permissive | Open-source license
+Copyleft | is a stricter kind of | Open-source license
+Indemnity | shifts | Liability
+Stock (share) | represents | Equity
+Bond | is often less risky than a | Stock (share)
+ETF | often tracks the same market as an | Index fund
+Ticker symbol | identifies a | Stock (share)
+Market capitalization | is the public version of | Valuation
+Portfolio | is spread out by | Diversification
+Dollar-cost averaging | softens | Volatility
+Liquidity | narrows the | Bid-ask spread
+Bull / bear market | changes the | Drawdown
+IPO | causes | Dilution
+Stock split | changes the price but not the | Market capitalization
+Revenue growth | is a key input to a | DCF
+Operating margin | is read from the | Income statement
+Return on equity | is part of | Fundamental analysis
+Debt-to-equity | measures financial | Leverage
+Earnings guidance | is a company's own | Forecast
+Market order | can suffer | Slippage
+Limit order | avoids | Slippage
+Bid-ask spread | is a hidden trading cost, like | Expense ratio
+Volume | signals | Liquidity
+Technical analysis | reads a | Candlestick chart
+RSI | is an indicator in | Technical analysis
+Support / resistance | is an idea from | Technical analysis
+Short selling | uses | Leverage
+Futures | can be used as a | Hedge
+CAGR | measures | Compound interest
+stocks-investing/Beta | compares a stock with a | Benchmark
+Alpha | is return beyond | stocks-investing/Beta
+Integration test | sits between a | Unit test
+Integration test | is narrower than an | End-to-end test
+TDD | starts with a | Unit test
+Mock | isolates a | Unit test
+Fixture | prepares data for a | Unit test
+Assertion | checks | Expected vs actual
+Flaky test | is often caused by a | Race condition
+Snapshot test | catches a | Regression
+Visual regression | catches a | Layout shift
+UAT | checks the | Acceptance criteria
+QA | follows | Reproduction steps
+Minimal reproducible example | helps find the | Root cause
+Stack trace | points toward the | Root cause
+testing-debugging/Breakpoint | pauses inside an | Infinite loop
+Null / undefined error | is prevented by | Type checking
+Off-by-one error | is caught by testing each | Edge case
+Memory leak | slowly lowers the | Frame rate (FPS)
+Profiling | finds the | Bottleneck
+Linter | runs in a | vibecoding/Hook
+Linter | enforces | Codebase conventions
+Heisenbug | may disappear at a | testing-debugging/Breakpoint
+Layover / stopover | is a gap in the | Itinerary
+Open-jaw ticket | suits | Slow travel
+Codeshare | flights appear in a | GDS
+Red-eye | worsens | Jet lag
+Visa on arrival | is checked along with the | Travel advisory
+Shoulder season | brings lower prices through | Dynamic pricing
+Carry-on allowance | limits packing for an | Itinerary
+Off the beaten path | describes quieter | Points of interest
+Per diem | is a daily | Budget
+OTA (travel) | is a travel | Marketplace
+PMS | connects to a | Channel manager
+Minimum stay | is set in the | Availability calendar
+No-show | is discouraged by a | Cancellation policy
+Turnover (rooms) | is the hotel version of | Table turnover
+Amenities | work as filters in | Faceted search
+Concierge | improves the | Guest experience
+Guest experience | is measured with | NPS
+All-inclusive / half board | works like a | Bundle
+Upselling at check-in | is a kind of | Upsell
+Ground handler (DMC) | is a form of | Outsourcing
+Sustainable tourism | often favors | Slow travel
+vibecoding/Constraint | shapes the | Spec
+Trade-off | is explained in a good | Spec
+Prompt | is clearer with | Few-shot examples
+Output format | can be guaranteed with | Structured output
+Prompt chaining | is a simple form of | Workflow automation
+Plan mode | protects the | Scope
+vibecoding/Hook | is a coding-tool | Trigger
+Boilerplate | is generated by a | Scaffold
+Codebase conventions | are written in | CLAUDE.md
+Hardcoded | values belong in an | Environment variable
+Placeholder | is acceptable in a | Wireframe
+Idiomatic | code follows | Codebase conventions
+Aspect ratio | is chosen before drawing the | Storyboard
+Low angle / high angle | is noted in the | Shot list
+Dutch angle | signals | Conflict
+Leading lines | support | Visual hierarchy
+Focal length | affects | Depth of field
+Exposure | is affected by | ISO
+Shutter speed | affects | Exposure
+Chiaroscuro | relies on strong | Contrast ratio
+Jump cut | speeds up | Pacing
+Match cut | is the film version of | Morphing
+J-cut / L-cut | smooth a | writing-content/Transition
+Montage | compresses | Pacing
+Tracking shot | is planned in the | Storyboard
+Dolly / pan / tilt | is the camera version of | Degrees of freedom
+Frame rate | limits usable | Shutter speed
+Lower third | follows the | Style guide
+BPM | sets the speed of a | Montage
+Key and scale | limit the choice of | Chord progression
+Mixing | comes before | Mastering
+EQ | is a tool for | Mixing
+Compression | is a tool for | Mixing
+Reverb | is added during | Mixing
+Foley | is added under | B-roll
+Sample rate | affects audio like | Bitrate
+Navbar | collapses into a | Hamburger menu
+Drawer | can hold a | Hamburger menu
+Toast | confirms an | Optimistic UI
+Tooltip | explains an icon with | Microcopy
+Popover | holds more than a | Tooltip
+Accordion | is a form of | Progressive disclosure
+Carousel | often hides content, unlike a | Bento grid
+Breadcrumbs | reflect the | Information architecture
+Tabs | keep the open view in a | Deep link
+Combobox | should | Debounce
+web-frontend/Badge | draws the eye with an | Accent color
+Command palette | gives keyboard users better | Accessibility
+Form validation | is not a substitute for | Input sanitization
+Drag and drop | moves cards on a | Kanban
+Sticky positioning | keeps in view the | Navbar
+Props | configure a | Component
+State | is shared through | State management
+SSG | pairs well with a | CDN
+Flexbox | handles one direction, unlike | CSS Grid
+Z-index | decides what covers a | Modal
+Overflow | often breaks | Responsive design
+Voice | is steadier than | Tone
+Register | is chosen for the | Audience
+Audience | decides the | Reading level
+Thesis | anchors the | Outline
+Inverted pyramid | begins with the | Lede
+Active voice | makes writing more | Concise
+Jargon | raises the | Reading level
+Paraphrase | still needs a | Citation style
+Copyediting | applies the | Style guide
+Developmental edit | comes before | Copyediting
+Angle | shapes the | Headline
+AIDA | follows the stages of a | Funnel
+PAS | starts with a | Pain point
+Objection handling | belongs on a | Landing page
+Tagline | condenses the | Positioning
+Elevator pitch | condenses the | Pitch deck
+Boilerplate (company) | closes a press text in the | Brand voice
+Premise | is the story version of a | Value proposition
+Conflict | raises the | Stakes
+Point of view | limits what the reader knows, like | Field of view
+Show, don't tell | creates | Subtext
+Pacing | controls attention like a | Difficulty curve
+Foreshadowing | prepares the reader, like | Anticipation
+Trope | is a story | Boilerplate

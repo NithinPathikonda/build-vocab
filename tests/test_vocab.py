@@ -70,6 +70,12 @@ def test_generated_file_is_current(real: vocab.Vocabulary) -> None:
     assert (vocab.ROOT / vocab.OUTPUT).read_text(encoding="utf-8") == vocab.render(real)
 
 
+def test_every_term_is_connected(real: vocab.Vocabulary) -> None:
+    linked = {position for link in real.links for position in (link.source, link.target)}
+    missing = [t.term for position, t in enumerate(real.terms) if position not in linked]
+    assert missing == []
+
+
 def test_small_vocabulary_loads(root: Path) -> None:
     loaded = vocab.load(root)
     assert loaded.errors == []

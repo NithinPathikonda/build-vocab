@@ -30,6 +30,7 @@ Churn | lowers | LTV
 - Prefer links between different fields. They're the ones people don't expect.
 - Use a verb that says something: lowers, needs, is tested with. Avoid "relates to".
 - If a name is used in two fields, write the field first: `ai-ml/Token`.
+- Connect every new term to at least one other. A test checks this.
 - Add each pair once, in one direction.
 
 ## Blueprints
