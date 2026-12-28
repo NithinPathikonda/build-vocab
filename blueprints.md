@@ -215,6 +215,15 @@ Also: developer platform, backend service, rest endpoint, let other apps connect
 - Test: Integration test; Load test; Mock
 - Run: Observability; SLA; Changelog; Usage-based pricing
 
+## AI short film
+Also: short movie, ai movie, ai video, generated video, generative film
+- Story: Storyboard; Shot list; Blocking; Pacing
+- Look: Aspect ratio; Establishing shot; Chiaroscuro; Color grading
+- Consistency: Reference image; Character consistency; Random seed; Temporal consistency
+- Generate: Text-to-video; Image-to-video; First and last frame; Negative prompt
+- Camera: Rack focus; Over-the-shoulder shot; POV shot; Dolly / pan / tilt
+- Cut and sound: 180-degree rule; Match on action; Lip sync; Diegetic sound
+
 ## Something else
 Also: anything, any project, any idea, not listed, general, other
 - Decide: Problem statement; Audience; MVP; Non-goals

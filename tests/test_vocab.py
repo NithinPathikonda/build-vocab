@@ -284,7 +284,7 @@ def test_pages_and_terminal_pick_the_same_blueprint(real: vocab.Vocabulary) -> N
     assert json.loads(result.stdout) == list(picked.values())
     assert picked["dog walking app"] is None, "a general word such as 'app' isn't a fit"
     assert picked["farming irrigation planner"] is None
-    assert picked["ai generated short movie"] != "AI assistant for your documents"
+    assert picked["ai generated short movie"] == "AI short film"
     assert picked["game design for a horror game"] is not None
     assert picked["designer portfolio"] is not None
 
