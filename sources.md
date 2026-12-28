@@ -386,3 +386,26 @@ data-analytics/Heatmap | Heat map | https://en.wikipedia.org/wiki/Heat_map
 data-analytics/Box plot | Box plot | https://en.wikipedia.org/wiki/Box_plot
 data-analytics/Sankey diagram | Sankey diagram | https://en.wikipedia.org/wiki/Sankey_diagram
 data-analytics/Drill-down | Data drilling | https://en.wikipedia.org/wiki/Data_drilling
+ecommerce-payments/SKU | Stock keeping unit | https://en.wikipedia.org/wiki/Stock_keeping_unit
+ecommerce-payments/Faceted search | Faceted search | https://en.wikipedia.org/wiki/Faceted_search
+ecommerce-payments/Cart abandonment | Abandonment rate | https://en.wikipedia.org/wiki/Abandonment_rate
+ecommerce-payments/Upsell | Upselling | https://en.wikipedia.org/wiki/Upselling
+ecommerce-payments/Cross-sell | Cross-selling | https://en.wikipedia.org/wiki/Cross-selling
+ecommerce-payments/Bundle | Product bundling | https://en.wikipedia.org/wiki/Product_bundling
+ecommerce-payments/Fulfillment | Order fulfillment | https://en.wikipedia.org/wiki/Order_fulfillment
+ecommerce-payments/Dropshipping | Drop shipping | https://en.wikipedia.org/wiki/Drop_shipping
+ecommerce-payments/3PL | Third-party logistics | https://en.wikipedia.org/wiki/Third-party_logistics
+ecommerce-payments/Last-mile delivery | Last mile (transportation) | https://en.wikipedia.org/wiki/Last_mile_(transportation)
+ecommerce-payments/RMA | Return merchandise authorization | https://en.wikipedia.org/wiki/Return_merchandise_authorization
+ecommerce-payments/Marketplace | Online marketplace | https://en.wikipedia.org/wiki/Online_marketplace
+ecommerce-payments/Payment gateway | Payment gateway | https://en.wikipedia.org/wiki/Payment_gateway
+ecommerce-payments/PCI DSS | Payment Card Industry Data Security Standard | https://en.wikipedia.org/wiki/Payment_Card_Industry_Data_Security_Standard
+ecommerce-payments/Authorization and capture | Authorization hold | https://en.wikipedia.org/wiki/Authorization_hold
+ecommerce-payments/Recurring billing | Subscription business model | https://en.wikipedia.org/wiki/Subscription_business_model
+ecommerce-payments/Proration | Pro rata | https://en.wikipedia.org/wiki/Pro_rata
+ecommerce-payments/Dunning | Dunning (process) | https://en.wikipedia.org/wiki/Dunning_(process)
+ecommerce-payments/Chargeback | Chargeback | https://en.wikipedia.org/wiki/Chargeback
+ecommerce-payments/Escrow | Escrow | https://en.wikipedia.org/wiki/Escrow
+ecommerce-payments/3-D Secure | 3-D Secure | https://en.wikipedia.org/wiki/3-D_Secure
+ecommerce-payments/KYC | Know your customer | https://en.wikipedia.org/wiki/Know_your_customer
+ecommerce-payments/Freemium | Freemium | https://en.wikipedia.org/wiki/Freemium
