@@ -8,5 +8,6 @@
 - [Hologram](hologram.md): how the 3D page works and how to change it
 - [Development](development.md): setup, checks, commits and releases
 - [Evaluation](evaluation.md): blind test results for blueprint briefs
+- [Word log](word-log.md): real-world log of which words made a difference
 
 New here? Start with the [README](../README.md). AI agents start with [AGENTS.md](../AGENTS.md).

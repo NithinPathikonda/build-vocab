@@ -98,7 +98,7 @@ Format the final output for the tool that will use it:
 
 Do not add new terms to `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks you to. Instead, list any terms that are not in the repository under **"Not in the vocabulary yet"**.
 
-Earlier automatic drafts picked up weak or nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md).
+Earlier automatic drafts picked up weak or nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). After a project, you can record which words actually made a difference in [word-log.md](word-log.md).
 
 ## Worked example: one moody rain scene for an AI video generator
 
