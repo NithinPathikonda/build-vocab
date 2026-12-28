@@ -613,3 +613,38 @@ hr-hiring-careers/STAR method | Situation, task, action, result | https://en.wik
 hr-hiring-careers/Transferable skills | Transferable skill | https://en.wikipedia.org/wiki/Transferable_skill
 hr-hiring-careers/Informational interview | Informational interview | https://en.wikipedia.org/wiki/Informational_interview
 hr-hiring-careers/Negotiation anchor | Anchoring effect | https://en.wikipedia.org/wiki/Anchoring_effect
+law-contracts/Contract | Contract | https://en.wikipedia.org/wiki/Contract
+law-contracts/Offer, acceptance, consideration | Offer and acceptance | https://en.wikipedia.org/wiki/Offer_and_acceptance
+law-contracts/Clause | Contractual term | https://en.wikipedia.org/wiki/Contractual_term
+law-contracts/Party | Party (law) | https://en.wikipedia.org/wiki/Party_(law)
+law-contracts/Breach | Breach of contract | https://en.wikipedia.org/wiki/Breach_of_contract
+law-contracts/Remedy | Legal remedy | https://en.wikipedia.org/wiki/Legal_remedy
+law-contracts/Warranty | Warranty | https://en.wikipedia.org/wiki/Warranty
+law-contracts/Force majeure | Force majeure | https://en.wikipedia.org/wiki/Force_majeure
+law-contracts/Governing law | Choice of law clause | https://en.wikipedia.org/wiki/Choice_of_law_clause
+law-contracts/Non-compete | Non-compete clause | https://en.wikipedia.org/wiki/Non-compete_clause
+law-contracts/Assignment | Assignment (law) | https://en.wikipedia.org/wiki/Assignment_(law)
+law-contracts/Severability | Severability | https://en.wikipedia.org/wiki/Severability
+law-contracts/Boilerplate clauses | Boilerplate text | https://en.wikipedia.org/wiki/Boilerplate_text
+law-contracts/Letter of intent | Letter of intent | https://en.wikipedia.org/wiki/Letter_of_intent
+law-contracts/Liability | Legal liability | https://en.wikipedia.org/wiki/Legal_liability
+law-contracts/Negligence | Negligence | https://en.wikipedia.org/wiki/Negligence
+law-contracts/Plaintiff / defendant | Plaintiff | https://en.wikipedia.org/wiki/Plaintiff
+law-contracts/Damages | Damages | https://en.wikipedia.org/wiki/Damages
+law-contracts/Burden of proof | Burden of proof (law) | https://en.wikipedia.org/wiki/Burden_of_proof_(law)
+law-contracts/Statute of limitations | Statute of limitations | https://en.wikipedia.org/wiki/Statute_of_limitations
+law-contracts/Jurisdiction | Jurisdiction | https://en.wikipedia.org/wiki/Jurisdiction
+law-contracts/Precedent | Precedent | https://en.wikipedia.org/wiki/Precedent
+law-contracts/Injunction | Injunction | https://en.wikipedia.org/wiki/Injunction
+law-contracts/Mediation | Mediation | https://en.wikipedia.org/wiki/Mediation
+law-contracts/Arbitration | Arbitration | https://en.wikipedia.org/wiki/Arbitration
+law-contracts/Settlement | Settlement (litigation) | https://en.wikipedia.org/wiki/Settlement_(litigation)
+law-contracts/Cease and desist | Cease and desist | https://en.wikipedia.org/wiki/Cease_and_desist
+law-contracts/Discovery | Discovery (law) | https://en.wikipedia.org/wiki/Discovery_(law)
+law-contracts/Compliance | Regulatory compliance | https://en.wikipedia.org/wiki/Regulatory_compliance
+law-contracts/Due process | Due process | https://en.wikipedia.org/wiki/Due_process
+law-contracts/Fiduciary duty | Fiduciary | https://en.wikipedia.org/wiki/Fiduciary
+law-contracts/Power of attorney | Power of attorney | https://en.wikipedia.org/wiki/Power_of_attorney
+law-contracts/Intellectual property | Intellectual property | https://en.wikipedia.org/wiki/Intellectual_property
+law-contracts/Patent | Patent | https://en.wikipedia.org/wiki/Patent
+law-contracts/Work for hire | Work for hire | https://en.wikipedia.org/wiki/Work_for_hire
