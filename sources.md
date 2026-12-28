@@ -697,3 +697,28 @@ mobile/ASO | App store optimization | https://en.wikipedia.org/wiki/App_store_op
 mobile/Code signing | Code signing | https://en.wikipedia.org/wiki/Code_signing
 mobile/OTA update | Over-the-air update | https://en.wikipedia.org/wiki/Over-the-air_update
 mobile/Crash reporting | Crash reporter | https://en.wikipedia.org/wiki/Crash_reporter
+product-project/Problem statement | Problem statement | https://en.wikipedia.org/wiki/Problem_statement
+product-project/Roadmap | Technology roadmap | https://en.wikipedia.org/wiki/Technology_roadmap
+product-project/Backlog | Product backlog | https://en.wikipedia.org/wiki/Product_backlog
+product-project/Prioritization | Prioritization | https://en.wikipedia.org/wiki/Prioritization
+product-project/MoSCoW | MoSCoW method | https://en.wikipedia.org/wiki/MoSCoW_method
+product-project/Feature creep | Feature creep | https://en.wikipedia.org/wiki/Feature_creep
+product-project/Persona | Persona (user experience) | https://en.wikipedia.org/wiki/Persona_(user_experience)
+product-project/Customer journey map | User journey | https://en.wikipedia.org/wiki/User_journey
+product-project/NPS | Net promoter score | https://en.wikipedia.org/wiki/Net_promoter_score
+product-project/Beta | Software release life cycle | https://en.wikipedia.org/wiki/Software_release_life_cycle
+product-project/Changelog | Changelog | https://en.wikipedia.org/wiki/Changelog
+product-project/Agile | Agile software development | https://en.wikipedia.org/wiki/Agile_software_development
+product-project/Kanban | Kanban (development) | https://en.wikipedia.org/wiki/Kanban_(development)
+product-project/Milestone | Milestone (project management) | https://en.wikipedia.org/wiki/Milestone_(project_management)
+product-project/Deliverable | Deliverable | https://en.wikipedia.org/wiki/Deliverable
+product-project/Dependency | Dependency (project management) | https://en.wikipedia.org/wiki/Dependency_(project_management)
+product-project/Critical path | Critical path method | https://en.wikipedia.org/wiki/Critical_path_method
+product-project/Gantt chart | Gantt chart | https://en.wikipedia.org/wiki/Gantt_chart
+product-project/Velocity | Velocity (software development) | https://en.wikipedia.org/wiki/Velocity_(software_development)
+product-project/Scope creep | Scope creep | https://en.wikipedia.org/wiki/Scope_creep
+product-project/RACI | Responsibility assignment matrix | https://en.wikipedia.org/wiki/Responsibility_assignment_matrix
+product-project/Statement of work | Statement of work | https://en.wikipedia.org/wiki/Statement_of_work
+product-project/Risk register | Risk register | https://en.wikipedia.org/wiki/Risk_register
+product-project/Retrospective | Retrospective | https://en.wikipedia.org/wiki/Retrospective
+product-project/Timebox | Timeboxing | https://en.wikipedia.org/wiki/Timeboxing
