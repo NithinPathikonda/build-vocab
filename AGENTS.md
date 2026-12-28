@@ -18,6 +18,7 @@ For any coding agent: Claude Code, Antigravity or another. Several may work here
 4. No dependencies and no build tools. Both pages must open by double-clicking, offline.
 
 5. The project is all rights reserved (see `LICENSE`). Don't add an open-source license, and don't copy in text, code or images from elsewhere.
+6. Commit as the repo owner, using the owner's Git name and email. Never set an AI tool as author, and never add an AI co-author line, session link or "generated with" line.
 
 ## Writing entries
 
