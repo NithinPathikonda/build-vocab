@@ -107,3 +107,24 @@ Earlier automatic drafts picked up weak or nonsense terms, so saving stays a del
   - **Establishing shot** (*not in the vocabulary yet*): opening wide shot that shows where the scene takes place.
 - **Handover (video generator shape)**:
   > Subject: a tired detective in a wet trench coat. Action: pauses under a streetlamp and looks down a narrow alley. Shot: establishing wide shot, then a rack focus from rain on the foreground railing to his face, shallow depth of field. Camera movement: slow dolly in from a low angle. Light: chiaroscuro streetlamp with a cool rim light on wet shoulders. Style: 35mm noir color grading with deep shadows, realistic rain foley. Avoid: sudden cuts, drifting facial features, extra limbs.
+
+## Starting pages for four areas
+
+Every page below was opened, read and checked with `curl` (HTTP 200). No vendor marketing blogs or AI-written pages.
+
+Area | Starting page | What it is good for
+---|---|---
+AI video and film | [Glossary of motion picture terms (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms) | Broad list of camera, lighting, editing and production terms
+AI video and film | [Film Analysis (Yale Film Studies)](https://filmanalysis.yale.edu/) | University guide to mise-en-scène, cinematography, editing and sound
+AI video and film | [Video generation docs (Google AI Studio)](https://aistudio.google.com/docs/video) | Official Veo prompt structure, camera movement and style controls
+Games | [Glossary of video game terms (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms) | Broad map of game mechanics, genres and player-facing concepts
+Games | [Key concepts overview (Godot Engine Docs)](https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html) | Official manual explaining scenes, nodes, signals and game structure
+Games | [Unity User Manual (Unity Docs)](https://docs.unity.com/en-us/engine/6000.7/manual) | Official engine manual for physics, rendering, animation, UI and audio
+Games | [Game development (MDN)](https://developer.mozilla.org/en-US/docs/Games) | Official browser game guides covering loops, input and rendering
+Trading and finance | [Futures Glossary (CFTC)](https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm) | U.S. regulator definitions for orders, margin, derivatives and market structure
+Trading and finance | [Outline of finance (Wikipedia)](https://en.wikipedia.org/wiki/Outline_of_finance) | Top-down map of markets, instruments, risk and corporate finance
+Trading and finance | [Glossary of economics (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_economics) | Concise definitions of macro, micro and market terms
+Image, animation and art | [Art & Architecture Thesaurus (Getty)](https://www.getty.edu/research/vocabularies/aat) | Museum and research standard vocabulary for styles, media and visual techniques
+Image, animation and art | [Blender Manual (Blender)](https://docs.blender.org/manual/en/latest/) | Official 3D manual for cameras, lighting, shaders, rigging and animation
+Image, animation and art | [Glossary of computer graphics (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_computer_graphics) | Broad reference for rendering, shading and image-synthesis terms
+Image, animation and art | [Imagen docs (Google AI Studio)](https://aistudio.google.com/docs/imagen) | Official AI image prompt guide for composition, lighting and style
