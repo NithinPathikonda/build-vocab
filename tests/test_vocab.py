@@ -13,6 +13,7 @@ import vocab
 
 HEADER = "Term | Meaning | Without it | Say this\n---|---|---|---\n"
 LINK_HEADER = "Term | How it connects | Term\n---|---|---\n"
+SOURCE_HEADER = "field/Term | Source title | URL\n---|---|---\n"
 
 # Everyday descriptions and the term that must come first.
 LOOKUPS = {
@@ -59,6 +60,10 @@ def root(tmp_path: Path) -> Path:
     (tmp_path / "blueprints.md").write_text(
         "## Login page\nAlso: sign in\n- Build: Modal; ai/Token\n", encoding="utf-8"
     )
+    (tmp_path / "sources.md").write_text(
+        f"{SOURCE_HEADER}web/Modal | Modal window | https://en.wikipedia.org/wiki/Modal_window\n",
+        encoding="utf-8",
+    )
     return tmp_path
 
 
@@ -82,6 +87,14 @@ def test_small_vocabulary_loads(root: Path) -> None:
     assert [t.term for t in loaded.terms] == ["Token", "Modal", "Token (auth)"]
     assert loaded.links == [vocab.Link(1, "can show a", 2)]
     assert loaded.blueprints[0].stages == [vocab.Stage("Build", [1, 0])]
+    assert loaded.sources == {
+        1: vocab.Source("Modal window", "https://en.wikipedia.org/wiki/Modal_window")
+    }
+    rendered = vocab.render(loaded)
+    assert (
+        '"source": {"title": "Modal window", "url": "https://en.wikipedia.org/wiki/Modal_window"}'
+        in rendered
+    )
 
 
 @pytest.mark.parametrize(
@@ -100,6 +113,27 @@ def test_bad_links_are_reported(root: Path, row: str, problem: str) -> None:
     assert len(errors) == 1
     assert problem in errors[0]
     assert errors[0].startswith("links.md:4")
+
+
+@pytest.mark.parametrize(
+    ("row", "problem"),
+    [
+        ("web/Modal | Only two", "needs 3 filled columns"),
+        ("Modal | Missing field | https://example.com/modal", "written as field/Term"),
+        ("nope/Modal | Bad field | https://example.com/modal", "written as field/Term"),
+        ("web/Missing | No term | https://example.com/missing", "'web/Missing' is not in fields/"),
+        ("web/Modal | Duplicate | https://example.com/modal", "already has a source"),
+        ("ai/Token | Bad scheme | http://example.com/token", "valid https address"),
+        ("ai/Token | Space in url | https://example.com/a b", "valid https address"),
+    ],
+)
+def test_bad_sources_are_reported(root: Path, row: str, problem: str) -> None:
+    with (root / "sources.md").open("a", encoding="utf-8") as file:
+        file.write(row + "\n")
+    errors = vocab.load(root).errors
+    assert len(errors) == 1
+    assert problem in errors[0]
+    assert errors[0].startswith("sources.md:4")
 
 
 def test_bad_terms_are_reported(root: Path) -> None:

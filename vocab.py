@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Search and build the vocabulary.
 
-The Markdown tables in fields/, links.md and blueprints.md are the only sources.
+The Markdown tables in fields/, links.md, blueprints.md and sources.md are the only sources.
 assets/terms.js is generated from them.
 
     python3 vocab.py find "box that pops up over the page"
@@ -22,12 +22,14 @@ import sys
 from collections import Counter
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = Path("assets") / "terms.js"
 
 TERM_COLUMNS = 4
 LINK_COLUMNS = 3
+SOURCE_COLUMNS = 3
 SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
@@ -84,6 +86,14 @@ class Blueprint:
     stages: list[Stage] = field(default_factory=list)
 
 
+@dataclass(frozen=True)
+class Source:
+    """A verified reference link for one term."""
+
+    title: str
+    url: str
+
+
 @dataclass
 class Vocabulary:
     """Everything read from the Markdown files, with any problems found on the way."""
@@ -91,6 +101,7 @@ class Vocabulary:
     terms: list[Term]
     links: list[Link]
     blueprints: list[Blueprint]
+    sources: dict[int, Source]
     errors: list[str]
 
 
@@ -104,7 +115,7 @@ def split_row(line: str) -> list[str]:
 
 def is_data_row(line: str) -> bool:
     """Tell a table row from a heading, a divider or prose."""
-    return "|" in line and not line.startswith(("---", "Term |"))
+    return "|" in line and not line.startswith(("---", "Term |", "field/Term |"))
 
 
 def load_field(path: Path, errors: list[str]) -> list[Term]:
@@ -210,6 +221,43 @@ def load_blueprints(path: Path, resolve: Resolver) -> list[Blueprint]:
     return blueprints
 
 
+def is_valid_url(url: str) -> bool:
+    """Tell whether a source link is a well-formed https URL."""
+    parsed = urlparse(url)
+    return parsed.scheme == "https" and bool(parsed.netloc) and not any(c.isspace() for c in url)
+
+
+def load_sources(path: Path, resolve: Resolver) -> dict[int, Source]:
+    """Read sources.md, checking field/Term names, duplicates and https URLs."""
+    sources: dict[int, Source] = {}
+    if not path.exists():
+        return sources
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not is_data_row(line):
+            continue
+        where = f"{path.name}:{number}"
+        cells = split_row(line)
+        if len(cells) != SOURCE_COLUMNS or not all(cells):
+            resolve.errors.append(f"{where}: needs {SOURCE_COLUMNS} filled columns")
+            continue
+        name, title, url = cells
+        prefix, _, rest = name.partition("/")
+        if not rest or prefix not in resolve.fields:
+            resolve.errors.append(f"{where}: term must be written as field/Term, got '{name}'")
+            continue
+        position = resolve(name, where)
+        if position is None:
+            continue
+        if position in sources:
+            resolve.errors.append(f"{where}: '{name}' already has a source")
+            continue
+        if not is_valid_url(url):
+            resolve.errors.append(f"{where}: URL must be a valid https address, got '{url}'")
+            continue
+        sources[position] = Source(title, url)
+    return sources
+
+
 def load(root: Path = ROOT) -> Vocabulary:
     """Read and check the whole vocabulary."""
     errors: list[str] = []
@@ -217,7 +265,9 @@ def load(root: Path = ROOT) -> Vocabulary:
     terms = [term for path in paths for term in load_field(path, errors)]
     resolve = Resolver(terms, errors)
     links = load_links(root / "links.md", resolve)
-    return Vocabulary(terms, links, load_blueprints(root / "blueprints.md", resolve), errors)
+    blueprints = load_blueprints(root / "blueprints.md", resolve)
+    sources = load_sources(root / "sources.md", resolve)
+    return Vocabulary(terms, links, blueprints, sources, errors)
 
 
 # ---- Searching. assets/search.js does the same for the pages, and the tests compare the two.
@@ -283,8 +333,14 @@ def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
 
 def render(vocabulary: Vocabulary) -> str:
     """Return the contents of assets/terms.js, one record per line."""
+    term_rows = []
+    for position, term in enumerate(vocabulary.terms):
+        row = asdict(term)
+        if position in vocabulary.sources:
+            row["source"] = asdict(vocabulary.sources[position])
+        term_rows.append(row)
     tables = {
-        "TERMS": [asdict(term) for term in vocabulary.terms],
+        "TERMS": term_rows,
         "LINKS": [[link.source, link.how, link.target] for link in vocabulary.links],
         "BLUEPRINTS": [asdict(blueprint) for blueprint in vocabulary.blueprints],
     }
@@ -304,7 +360,10 @@ def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     if not hits:
         sys.exit("No match. Try other everyday words, or add the term to a file in fields/.")
     for term in hits:
-        print(f"{term.term}  [{term.field}]\n  Means: {term.means}\n  Say:   {term.ask}\n")
+        position = vocabulary.terms.index(term)
+        source = vocabulary.sources.get(position)
+        extra = f"\n  Source: {source.title} ({source.url})" if source else ""
+        print(f"{term.term}  [{term.field}]\n  Means: {term.means}\n  Say:   {term.ask}{extra}\n")
 
 
 def command_connect(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
@@ -347,8 +406,9 @@ def command_build(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
         sys.exit("\n".join(vocabulary.errors))
     (ROOT / OUTPUT).write_text(render(vocabulary), encoding="utf-8")
     print(
-        f"{len(vocabulary.terms)} entries, {len(vocabulary.links)} connections and "
-        f"{len(vocabulary.blueprints)} blueprints written to {OUTPUT.as_posix()}"
+        f"{len(vocabulary.terms)} entries, {len(vocabulary.links)} connections, "
+        f"{len(vocabulary.blueprints)} blueprints and {len(vocabulary.sources)} sources "
+        f"written to {OUTPUT.as_posix()}"
     )
 
 
