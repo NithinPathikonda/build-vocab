@@ -1123,3 +1123,26 @@ events-planning/Walkthrough | Events (El Camino College) | https://www.elcamino.
 fashion-apparel/Draping | Adrian gallery guide and glossary (The Museum at FIT) | https://www.fitnyc.edu/museum/documents/adrian-gallery-guide-and-glossary.pdf
 fashion-apparel/Tech pack | How to create a tech pack (Shopify) | https://www.shopify.com/blog/how-to-create-a-tech-pack
 music-production/Reference track | What is a reference track (iZotope) | https://izotope.com/community/blog/what-is-a-reference-track
+events-planning/Sponsorship package | Sponsorship Package Toolkit (University of British Columbia) | https://experience.apsc.ubc.ca/sites/default/files/2024-11/Sponsorship%20Package%20Toolkit.pdf
+events-planning/Early bird pricing | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
+events-planning/Save the date | Invitations (Arizona State University) | https://eventguide.engineering.asu.edu/promoting-your-event/invitations-and-promotion/
+events-planning/Capacity | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
+events-planning/Load-in / load-out | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
+events-planning/Certificate of insurance | Certificates of Insurance (Northwestern University) | https://www.northwestern.edu/risk/insurance-programs/certificates-of-insurance/
+events-planning/Banquet rounds | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
+events-planning/Breakout session | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
+events-planning/Registration desk | Day-of planning (Simon Fraser University) | https://www.sfu.ca/ceremonies/toolkit/planning/day-of-planning.html
+events-planning/Crowd flow | Best Practices Guide: Safety & Security (MPI) | https://www.mpi.org/docs/default-source/content-offers/mpisafety_security-best-practices-guide.pdf
+events-planning/Strike | Event Industry Glossary (MPI) | https://www.mpi.org/education/event-industry-terminology-definitions
+events-planning/Post-event survey | Post event (Simon Fraser University) | https://www.sfu.ca/ceremonies/toolkit/Post-event.html
+fashion-apparel/Silhouette | Let's Make Wednesdays: Fashion (Victoria and Albert Museum) | https://www.vam.ac.uk/blog/museum-life/letsmakewednesdays-fashion
+fashion-apparel/Colorway | Sketching the Surface (New York School of Interior Design) | https://www.nysid.edu/exhibitions/sketching-the-surface-exploring-the-new-york-school-of-interior-design-archives-and-contemporary-pattern-design
+fashion-apparel/Drape | Fabric Science for Designers: Drape, Hand, and Stretch Explained (Rocky Mountain College of Art + Design) | https://www.rmcad.edu/blog/fabric-science-for-designers-drape-hand-and-stretch-explained/
+fashion-apparel/Fiber content | Textile labelling (GOV.UK) | https://www.gov.uk/guidance/textile-labelling
+fashion-apparel/Deadstock fabric | Textiles & Waste (Healthy Materials Lab, Parsons School of Design) | https://healthymaterialslab.org/tool-guides/textiles-waste
+fashion-apparel/Muslin (toile) | muslin (Fashion History Timeline, FIT) | https://fashionhistory.fitnyc.edu/muslin/
+fashion-apparel/Alterations | Tailors, Dressmakers, and Custom Sewers (O*NET OnLine) | https://www.onetonline.org/link/summary/51-6052.00
+fashion-apparel/MOQ | Glossary of Terms (Chartered Institute of Procurement & Supply) | https://www.cips.org/intelligence-hub/glossary-of-terms
+music-production/Piano roll | Piano roll (FL Studio Online Manual) | https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm
+music-production/Oscillator | Live Instrument Reference (Ableton Reference Manual) | https://www.ableton.com/en/manual/live-instrument-reference/
+architecture-construction/Rough-in | Common Building Inspection Turndown Reasons (Wake County Government) | https://www.wake.gov/departments-government/permits-inspections/inspection-guidance/common-building-inspection-turndown-reasons
