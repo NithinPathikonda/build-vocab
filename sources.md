@@ -75,15 +75,15 @@ web-frontend/SSG | Static site generator | https://en.wikipedia.org/wiki/Static_
 web-frontend/Hydration | Hydration (web development) | https://en.wikipedia.org/wiki/Hydration_(web_development)
 web-frontend/Flexbox | Flexbox | https://en.wikipedia.org/wiki/Flexbox
 web-frontend/CSS Grid | CSS grid layout | https://en.wikipedia.org/wiki/CSS_grid_layout
-web-frontend/Z-index | z-index CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/z-index
-web-frontend/Overflow | overflow CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/overflow
+web-frontend/Z-index | z-index CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/z-index
+web-frontend/Overflow | overflow CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow
 web-frontend/Core Web Vitals | Web Vitals (web.dev) | https://web.dev/articles/vitals
 web-frontend/Layout shift | Cumulative Layout Shift (web.dev) | https://web.dev/articles/cls
 web-frontend/PWA | Progressive web app | https://en.wikipedia.org/wiki/Progressive_web_app
 design-ui-ux/Visual hierarchy | Visual hierarchy | https://en.wikipedia.org/wiki/Visual_hierarchy
 design-ui-ux/White space | White space (visual arts) | https://en.wikipedia.org/wiki/White_space_(visual_arts)
 design-ui-ux/Typography | Typography | https://en.wikipedia.org/wiki/Typography
-design-ui-ux/Line height | line-height CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/line-height
+design-ui-ux/Line height | line-height CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height
 design-ui-ux/Kerning | Kerning | https://en.wikipedia.org/wiki/Kerning
 design-ui-ux/Tracking | Letter spacing | https://en.wikipedia.org/wiki/Letter_spacing
 design-ui-ux/Contrast ratio | Understanding SC 1.4.3: Contrast (Minimum) (W3C) | https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
@@ -91,16 +91,14 @@ design-ui-ux/Color palette | Color scheme | https://en.wikipedia.org/wiki/Color_
 design-ui-ux/Saturation | Colorfulness | https://en.wikipedia.org/wiki/Colorfulness
 design-ui-ux/Grid system | Grid (graphic design) | https://en.wikipedia.org/wiki/Grid_(graphic_design)
 design-ui-ux/Alignment | Typographic alignment | https://en.wikipedia.org/wiki/Typographic_alignment
-design-ui-ux/Corner radius | border-radius CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius
+design-ui-ux/Corner radius | border-radius CSS property (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-radius
 design-ui-ux/Elevation | Elevation (Material Design 3) | https://m3.material.io/styles/elevation/overview
 design-ui-ux/Negative space | Negative space | https://en.wikipedia.org/wiki/Negative_space
-design-ui-ux/Minimalism | Minimalism | https://en.wikipedia.org/wiki/Minimalism
 design-ui-ux/Glassmorphism | Glassmorphism | https://en.wikipedia.org/wiki/Glassmorphism
 design-ui-ux/Skeuomorphism | Skeuomorph | https://en.wikipedia.org/wiki/Skeuomorph
 design-ui-ux/Flat design | Flat design | https://en.wikipedia.org/wiki/Flat_design
 design-ui-ux/Moodboard | Mood board | https://en.wikipedia.org/wiki/Mood_board
 design-ui-ux/Wireframe | Website wireframe | https://en.wikipedia.org/wiki/Website_wireframe
-design-ui-ux/Mockup | Mockup | https://en.wikipedia.org/wiki/Mockup
 design-ui-ux/Prototype | Software prototyping | https://en.wikipedia.org/wiki/Software_prototyping
 design-ui-ux/Information architecture | Information architecture | https://en.wikipedia.org/wiki/Information_architecture
 design-ui-ux/Affordance | Affordance | https://en.wikipedia.org/wiki/Affordance
@@ -171,7 +169,6 @@ devops-cloud/Autoscaling | Autoscaling | https://en.wikipedia.org/wiki/Autoscali
 devops-cloud/Object storage | Object storage | https://en.wikipedia.org/wiki/Object_storage
 devops-cloud/Cold start | Cold start (computing) | https://en.wikipedia.org/wiki/Cold_start_(computing)
 devops-cloud/Logging | Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing)
-devops-cloud/Monitoring | Website monitoring | https://en.wikipedia.org/wiki/Website_monitoring
 devops-cloud/Alerting | Alerting overview (Prometheus) | https://prometheus.io/docs/alerting/latest/overview/
 devops-cloud/Observability | Observability primer (OpenTelemetry) | https://opentelemetry.io/docs/concepts/observability-primer/
 devops-cloud/Uptime | Uptime | https://en.wikipedia.org/wiki/Uptime
