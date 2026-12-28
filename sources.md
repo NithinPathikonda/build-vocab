@@ -409,3 +409,30 @@ ecommerce-payments/Escrow | Escrow | https://en.wikipedia.org/wiki/Escrow
 ecommerce-payments/3-D Secure | 3-D Secure | https://en.wikipedia.org/wiki/3-D_Secure
 ecommerce-payments/KYC | Know your customer | https://en.wikipedia.org/wiki/Know_your_customer
 ecommerce-payments/Freemium | Freemium | https://en.wikipedia.org/wiki/Freemium
+education-learning/Learning objective | Educational aims and objectives | https://en.wikipedia.org/wiki/Educational_aims_and_objectives
+education-learning/Curriculum | Curriculum | https://en.wikipedia.org/wiki/Curriculum
+education-learning/Syllabus | Syllabus | https://en.wikipedia.org/wiki/Syllabus
+education-learning/Lesson plan | Lesson plan | https://en.wikipedia.org/wiki/Lesson_plan
+education-learning/Backward design | Backward design | https://en.wikipedia.org/wiki/Backward_design
+education-learning/Bloom's taxonomy | Bloom's taxonomy | https://en.wikipedia.org/wiki/Bloom%27s_taxonomy
+education-learning/Scaffolding | Instructional scaffolding | https://en.wikipedia.org/wiki/Instructional_scaffolding
+education-learning/Differentiation | Differentiated instruction | https://en.wikipedia.org/wiki/Differentiated_instruction
+education-learning/Learning path | Learning pathway | https://en.wikipedia.org/wiki/Learning_pathway
+education-learning/Microlearning | Microlearning | https://en.wikipedia.org/wiki/Microlearning
+education-learning/Pedagogy | Pedagogy | https://en.wikipedia.org/wiki/Pedagogy
+education-learning/Active recall | Testing effect | https://en.wikipedia.org/wiki/Testing_effect
+education-learning/Spaced repetition | Spaced repetition | https://en.wikipedia.org/wiki/Spaced_repetition
+education-learning/Socratic method | Socratic method | https://en.wikipedia.org/wiki/Socratic_method
+education-learning/Worked example | Worked-example effect | https://en.wikipedia.org/wiki/Worked-example_effect
+education-learning/Mnemonic | Mnemonic | https://en.wikipedia.org/wiki/Mnemonic
+education-learning/Metacognition | Metacognition | https://en.wikipedia.org/wiki/Metacognition
+education-learning/Formative assessment | Formative assessment | https://en.wikipedia.org/wiki/Formative_assessment
+education-learning/Summative assessment | Summative assessment | https://en.wikipedia.org/wiki/Summative_assessment
+education-learning/Rubric | Rubric (academic) | https://en.wikipedia.org/wiki/Rubric_(academic)
+education-learning/Question bank | Item bank | https://en.wikipedia.org/wiki/Item_bank
+education-learning/Adaptive learning | Adaptive learning | https://en.wikipedia.org/wiki/Adaptive_learning
+education-learning/Mastery learning | Mastery learning | https://en.wikipedia.org/wiki/Mastery_learning
+education-learning/Gamification | Gamification | https://en.wikipedia.org/wiki/Gamification
+education-learning/LMS | Learning management system | https://en.wikipedia.org/wiki/Learning_management_system
+education-learning/SCORM | Sharable Content Object Reference Model | https://en.wikipedia.org/wiki/Sharable_Content_Object_Reference_Model
+education-learning/Asynchronous learning | Asynchronous learning | https://en.wikipedia.org/wiki/Asynchronous_learning
