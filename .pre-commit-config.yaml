@@ -42,7 +42,7 @@ repos:
     hooks:
       - id: vocab-build
         name: vocabulary is valid and terms.js is current
-        entry: python3 vocab.py build
+        entry: python3.15 vocab.py build
         language: system
         pass_filenames: false
         files: ^(fields/.*|links|blueprints|sources)\.md$|^vocab\.py$|^assets/terms\.js$
