@@ -1,6 +1,6 @@
 # Writing entries
 
-Run `python3 vocab.py build` after every change. It names the file and line of anything wrong.
+Run `python3.15 vocab.py build` after every change. It names the file and line of anything wrong.
 
 ## Terms
 
@@ -15,7 +15,7 @@ Say this to Claude | One specific request that uses the term correctly | Make th
 
 The third column matters most, because it's how people find a word they don't know.
 
-Before adding a term, search for it with `python3 vocab.py find "..."`. The same name may appear in two fields if it means different things, such as Token in AI and in crypto.
+Before adding a term, search for it with `python3.15 vocab.py find "..."`. The same name may appear in two fields if it means different things, such as Token in AI and in crypto.
 
 To add a field, create `fields/<name>.md` with one `#` title and at least one `##` section, then give it a color group in `GROUPS` in `assets/hologram.js`.
 

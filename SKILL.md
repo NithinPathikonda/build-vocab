@@ -7,7 +7,7 @@ description: Looks up the exact professional term for something described vaguel
 
 The entries are tables in `fields/*.md` next to this file. Each has a term, its meaning, what people say without it, and a sentence to give Claude.
 
-1. Search with everyday words: `python3 <this folder>/vocab.py find "<words>"`. Add `--field gaming` to narrow it, and run `vocab.py fields` to list the fields.
+1. Search with everyday words: `python3.15 <this folder>/vocab.py find "<words>"`. Add `--field gaming` to narrow it, and run `vocab.py fields` to list the fields.
 2. If the results are weak, try different words or read the matching file in `fields/`.
 3. For "what is it called?", give the best term, a plain meaning and one example sentence. Mention a close alternative only if it could be the one they mean.
 4. For a vague build request, restate it in one short paragraph using the right terms, explain any the user may not know in a few words, then carry on with the work. Pick only terms that change the result.

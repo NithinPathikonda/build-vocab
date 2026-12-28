@@ -4,12 +4,12 @@
 The Markdown tables in fields/, links.md, blueprints.md and sources.md are the only sources.
 assets/terms.js is generated from them.
 
-    python3 vocab.py find "box that pops up over the page"
-    python3 vocab.py find "lag" --field gaming
-    python3 vocab.py connect "churn"            what a term is linked to, and how
-    python3 vocab.py blueprint "online store"   the terms for building something, by stage
-    python3 vocab.py fields
-    python3 vocab.py build                      check every entry, then regenerate terms.js
+    python3.15 vocab.py find "box that pops up over the page"
+    python3.15 vocab.py find "lag" --field gaming
+    python3.15 vocab.py connect "churn"            what a term is linked to, and how
+    python3.15 vocab.py blueprint "online store"   the terms for building something, by stage
+    python3.15 vocab.py fields
+    python3.15 vocab.py build                      check every entry, then regenerate terms.js
 """
 
 from __future__ import annotations

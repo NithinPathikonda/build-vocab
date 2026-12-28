@@ -44,18 +44,18 @@ git clone https://github.com/NithinPathikonda/build-vocab.git ~/.gemini/config/s
 
 ## Use it in a terminal
 
-Needs Python 3 only.
+Needs Python 3.15 only.
 
 ```bash
-python3 vocab.py find "box that pops up over the page"
+python3.15 vocab.py find "box that pops up over the page"
 ```
 
 ```bash
-python3 vocab.py connect "churn"
+python3.15 vocab.py connect "churn"
 ```
 
 ```bash
-python3 vocab.py blueprint "clothing brand"
+python3.15 vocab.py blueprint "clothing brand"
 ```
 
 ## Fields

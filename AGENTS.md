@@ -13,9 +13,9 @@ For any coding agent: Claude Code, Antigravity or another. Several may work here
 
 ## Rules
 
-1. Run `python3 vocab.py build` after any content change and commit `assets/terms.js` with it. Then run `pre-commit run --all-files` and `pytest`. All must pass.
+1. Run `python3.15 vocab.py build` after any content change and commit `assets/terms.js` with it. Then run `pre-commit run --all-files` and `pytest`. All must pass.
 2. Pull before you start. Use one branch per piece of work, named for the tool and topic, such as `antigravity/fashion-terms`.
-3. Search before adding a term: `python3 vocab.py find "..."`. Don't add a second name for something already here.
+3. Search before adding a term: `python3.15 vocab.py find "..."`. Don't add a second name for something already here.
 4. No runtime dependencies. Both pages must open by double-clicking, offline. Development tools are listed in `pyproject.toml`.
 5. The project is all rights reserved (see `LICENSE`). Don't add an open-source license, and don't copy in text, code or images from elsewhere.
 6. Write scoped Conventional Commits with a body that says why, as described in `docs/development.md`.
