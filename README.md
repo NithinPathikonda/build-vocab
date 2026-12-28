@@ -99,12 +99,6 @@ This is for the owner and invited contributors. Have an idea for a term? Open an
 - **A connection:** add a row to `links.md`. It has to read as a true sentence, left to right.
 - **A blueprint:** add a section to `blueprints.md`.
 
-Then check your work, which also refreshes the pages:
-
-```bash
-python3 vocab.py build
-```
-
-Working with an AI agent? It should read [AGENTS.md](AGENTS.md) first.
+Setup, checks and commit rules are in the [docs](docs/README.md). AI agents should read [AGENTS.md](AGENTS.md) first.
 
 The health, property, stocks, finance, crypto and legal entries explain vocabulary. They are not advice.

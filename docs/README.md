@@ -1,0 +1,9 @@
+# Build Vocab docs
+
+- [Architecture](architecture.md): the parts, how data flows and why it's built this way
+- [Writing entries](writing-entries.md): the format and standard for terms, connections and blueprints
+- [Search](search.md): how a vague description finds the right term
+- [Hologram](hologram.md): how the 3D page works and how to change it
+- [Development](development.md): setup, checks, commits and releases
+
+New here? Start with the [README](../README.md). AI agents start with [AGENTS.md](../AGENTS.md).

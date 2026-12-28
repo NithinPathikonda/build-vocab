@@ -1,0 +1,20 @@
+name: Suggest a term
+description: A word that's missing, wrong or hard to find
+labels: [terms]
+body:
+  - type: input
+    id: said
+    attributes:
+      label: What did you type or say?
+      placeholder: the little red number on the bell
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: What should it find?
+      placeholder: Badge
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
