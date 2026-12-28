@@ -10,11 +10,13 @@ You think | The term | You tell your AI
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
 "remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-1,200+ terms, 32 fields, 430+ explained connections, 12 blueprints. No install, no account, no dependencies.
+1,200+ terms, 32 fields, 430+ explained connections, 12 blueprints. No account, no dependencies.
+
+**© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
 ## The hologram
 
-Download the repo and open `index.html`. It works offline.
+Open `index.html`. It works offline.
 
 - **Assemble a blueprint.** Pick a SaaS app, a game, a store or a smart device. The terms you need fly into stages, and one click copies a brief for your AI.
 - **Open a term.** See what it touches and why, in sentences like "Churn lowers LTV".
@@ -24,7 +26,7 @@ Prefer a plain searchable page? Open `list.html`.
 
 ## Use it from your AI tool
 
-This folder is a skill, so your assistant can look up terms while it works.
+This folder is a skill, so an assistant can look up terms while it works. These steps are for the owner and people with permission.
 
 Claude Code:
 
@@ -91,7 +93,7 @@ python3 vocab.py blueprint "clothing brand"
 
 ## Add to it
 
-Everything is a plain table, so a good first contribution is one row.
+This is for the owner and invited contributors. Have an idea for a term? Open an issue.
 
 - **A term:** add a row to a file in `fields/`. The third column matters most: write what someone would really say when they don't know the word.
 - **A connection:** add a row to `links.md`. It has to read as a true sentence, left to right.

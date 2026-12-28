@@ -17,6 +17,8 @@ For any coding agent: Claude Code, Antigravity or another. Several may work here
 3. Search before adding a term: `python3 vocab.py find "..."`. Don't add a second name for something already here.
 4. No dependencies and no build tools. Both pages must open by double-clicking, offline.
 
+5. The project is all rights reserved (see `LICENSE`). Don't add an open-source license, and don't copy in text, code or images from elsewhere.
+
 ## Writing entries
 
 - **What it means:** under 12 words, no jargon.
