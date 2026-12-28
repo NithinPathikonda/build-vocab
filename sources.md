@@ -142,3 +142,39 @@ databases/Replication | Replication (computing) | https://en.wikipedia.org/wiki/
 databases/Sharding | Shard (database architecture) | https://en.wikipedia.org/wiki/Shard_(database_architecture)
 databases/Row-level security | Row Security Policies (PostgreSQL) | https://www.postgresql.org/docs/current/ddl-rowsecurity.html
 databases/Backup and restore | Backup | https://en.wikipedia.org/wiki/Backup
+devops-cloud/Repository | Repository (version control) | https://en.wikipedia.org/wiki/Repository_(version_control)
+devops-cloud/Commit | Commit (version control) | https://en.wikipedia.org/wiki/Commit_(version_control)
+devops-cloud/Branch | Branching (version control) | https://en.wikipedia.org/wiki/Branching_(version_control)
+devops-cloud/Merge conflict | Merge conflicts (GitHub Docs) | https://docs.github.com/en/pull-requests/reference/merge-conflicts
+devops-cloud/Pull request | Pull requests (GitHub Docs) | https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests
+devops-cloud/Revert | git-revert (Git) | https://git-scm.com/docs/git-revert
+devops-cloud/Semantic versioning | Semantic Versioning 2.0.0 | https://semver.org/
+devops-cloud/Monorepo | Monorepo | https://en.wikipedia.org/wiki/Monorepo
+devops-cloud/Deploy | Software deployment | https://en.wikipedia.org/wiki/Software_deployment
+devops-cloud/Environment | Deployment environment | https://en.wikipedia.org/wiki/Deployment_environment
+devops-cloud/Staging | Deployment environment (Staging) | https://en.wikipedia.org/wiki/Deployment_environment#Staging
+devops-cloud/Environment variable | Environment variable | https://en.wikipedia.org/wiki/Environment_variable
+devops-cloud/CI/CD | CI/CD | https://en.wikipedia.org/wiki/CI/CD
+devops-cloud/Build | Software build | https://en.wikipedia.org/wiki/Software_build
+devops-cloud/Feature flag | Feature toggle | https://en.wikipedia.org/wiki/Feature_toggle
+devops-cloud/Canary release | Feature toggle (Canary release) | https://en.wikipedia.org/wiki/Feature_toggle#Canary_release
+devops-cloud/Blue-green deployment | Blue–green deployment | https://en.wikipedia.org/wiki/Blue%E2%80%93green_deployment
+devops-cloud/Domain and DNS | Domain Name System | https://en.wikipedia.org/wiki/Domain_Name_System
+devops-cloud/SSL/TLS certificate | Public key certificate | https://en.wikipedia.org/wiki/Public_key_certificate
+devops-cloud/CDN | Content delivery network | https://en.wikipedia.org/wiki/Content_delivery_network
+devops-cloud/Load balancer | Load balancing (computing) | https://en.wikipedia.org/wiki/Load_balancing_(computing)
+devops-cloud/Reverse proxy | Reverse proxy | https://en.wikipedia.org/wiki/Reverse_proxy
+devops-cloud/Container | OS-level virtualization | https://en.wikipedia.org/wiki/OS-level_virtualization
+devops-cloud/Orchestration | Orchestration (computing) | https://en.wikipedia.org/wiki/Orchestration_(computing)
+devops-cloud/Infrastructure as code | Infrastructure as code | https://en.wikipedia.org/wiki/Infrastructure_as_code
+devops-cloud/Autoscaling | Autoscaling | https://en.wikipedia.org/wiki/Autoscaling
+devops-cloud/Object storage | Object storage | https://en.wikipedia.org/wiki/Object_storage
+devops-cloud/Cold start | Cold start (computing) | https://en.wikipedia.org/wiki/Cold_start_(computing)
+devops-cloud/Logging | Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing)
+devops-cloud/Monitoring | Website monitoring | https://en.wikipedia.org/wiki/Website_monitoring
+devops-cloud/Alerting | Alerting overview (Prometheus) | https://prometheus.io/docs/alerting/latest/overview/
+devops-cloud/Observability | Observability primer (OpenTelemetry) | https://opentelemetry.io/docs/concepts/observability-primer/
+devops-cloud/Uptime | Uptime | https://en.wikipedia.org/wiki/Uptime
+devops-cloud/SLA | Service-level agreement | https://en.wikipedia.org/wiki/Service-level_agreement
+devops-cloud/Runbook | Runbook | https://en.wikipedia.org/wiki/Runbook
+devops-cloud/Postmortem | Postmortem documentation | https://en.wikipedia.org/wiki/Postmortem_documentation
