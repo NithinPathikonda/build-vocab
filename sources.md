@@ -881,3 +881,25 @@ testing-debugging/Git bisect | Bisection (software engineering) | https://en.wik
 testing-debugging/Linter | Lint (software) | https://en.wikipedia.org/wiki/Lint_(software)
 testing-debugging/Type checking | Type system | https://en.wikipedia.org/wiki/Type_system
 testing-debugging/Heisenbug | Heisenbug | https://en.wikipedia.org/wiki/Heisenbug
+travel-hospitality/Itinerary | Travel itinerary | https://en.wikipedia.org/wiki/Travel_itinerary
+travel-hospitality/Layover / stopover | Layover | https://en.wikipedia.org/wiki/Layover
+travel-hospitality/Open-jaw ticket | Open-jaw ticket | https://en.wikipedia.org/wiki/Open-jaw_ticket
+travel-hospitality/Codeshare | Codeshare agreement | https://en.wikipedia.org/wiki/Codeshare_agreement
+travel-hospitality/Red-eye | Red-eye flight | https://en.wikipedia.org/wiki/Red-eye_flight
+travel-hospitality/Travel advisory | Travel warning | https://en.wikipedia.org/wiki/Travel_warning
+travel-hospitality/Carry-on allowance | Hand luggage | https://en.wikipedia.org/wiki/Hand_luggage
+travel-hospitality/Points of interest | Point of interest | https://en.wikipedia.org/wiki/Point_of_interest
+travel-hospitality/Slow travel | Slow tourism | https://en.wikipedia.org/wiki/Slow_tourism
+travel-hospitality/Per diem | Per diem | https://en.wikipedia.org/wiki/Per_diem
+travel-hospitality/Jet lag | Jet lag | https://en.wikipedia.org/wiki/Jet_lag
+travel-hospitality/PMS | Property management system | https://en.wikipedia.org/wiki/Property_management_system
+travel-hospitality/GDS | Global distribution system | https://en.wikipedia.org/wiki/Global_distribution_system
+travel-hospitality/Dynamic pricing | Dynamic pricing | https://en.wikipedia.org/wiki/Dynamic_pricing
+travel-hospitality/Overbooking | Overselling | https://en.wikipedia.org/wiki/Overselling
+travel-hospitality/ADR | Average daily rate | https://en.wikipedia.org/wiki/Average_daily_rate
+travel-hospitality/RevPAR | RevPAR | https://en.wikipedia.org/wiki/RevPAR
+travel-hospitality/Amenities | Hotel amenity | https://en.wikipedia.org/wiki/Hotel_amenity
+travel-hospitality/Concierge | Concierge | https://en.wikipedia.org/wiki/Concierge
+travel-hospitality/All-inclusive / half board | All-inclusive resort | https://en.wikipedia.org/wiki/All-inclusive_resort
+travel-hospitality/Ground handler (DMC) | Destination management | https://en.wikipedia.org/wiki/Destination_management
+travel-hospitality/Sustainable tourism | Sustainable tourism | https://en.wikipedia.org/wiki/Sustainable_tourism
