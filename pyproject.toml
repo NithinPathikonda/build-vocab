@@ -1,0 +1,34 @@
+[project]
+name = "build-vocab"
+version = "0.1.0"
+description = "Describe it badly, get the exact term, and see how it connects to what you're building."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Nithin Pathikonda" }]
+
+[dependency-groups]
+dev = ["pre-commit>=4", "pytest>=9", "ruff==0.17.8"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["ANN", "B", "C4", "D", "E", "F", "I", "N", "PL", "PTH", "RUF", "SIM", "UP", "W"]
+ignore = [
+    "SIM905", # a split string of stop words is easier to read than fifty list items
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = [
+    "D103",    # test names say what they check
+    "PLR2004", # plain numbers are fine in assertions
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
