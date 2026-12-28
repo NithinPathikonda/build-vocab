@@ -275,3 +275,24 @@ ai-ml/Inference | Machine Learning Glossary: Generative AI (Google for Developer
 ai-ml/Neural network | Neural network (machine learning) | https://en.wikipedia.org/wiki/Neural_network_(machine_learning)
 ai-ml/Computer vision | Computer vision | https://en.wikipedia.org/wiki/Computer_vision
 ai-ml/Bias | Algorithmic bias | https://en.wikipedia.org/wiki/Algorithmic_bias
+automation-integration/Workflow automation | Workflow | https://en.wikipedia.org/wiki/Workflow
+automation-integration/Conditional logic | Conditional (computer programming) | https://en.wikipedia.org/wiki/Conditional_(computer_programming)
+automation-integration/Batch processing | Batch processing | https://en.wikipedia.org/wiki/Batch_processing
+automation-integration/Dry run | Dry run (testing) | https://en.wikipedia.org/wiki/Dry_run_(testing)
+automation-integration/Script | Scripting language | https://en.wikipedia.org/wiki/Scripting_language
+automation-integration/CLI | Command-line interface | https://en.wikipedia.org/wiki/Command-line_interface
+automation-integration/Regex | Regular expression | https://en.wikipedia.org/wiki/Regular_expression
+automation-integration/Parsing | Parsing | https://en.wikipedia.org/wiki/Parsing
+automation-integration/No-code / low-code | Low-code development platform | https://en.wikipedia.org/wiki/Low-code_development_platform
+automation-integration/Bot | Internet bot | https://en.wikipedia.org/wiki/Internet_bot
+automation-integration/Browser extension | Browser extension | https://en.wikipedia.org/wiki/Browser_extension
+automation-integration/JSON | JSON | https://en.wikipedia.org/wiki/JSON
+automation-integration/CSV | Comma-separated values | https://en.wikipedia.org/wiki/Comma-separated_values
+automation-integration/YAML | YAML | https://en.wikipedia.org/wiki/YAML
+automation-integration/Markdown | Markdown | https://en.wikipedia.org/wiki/Markdown
+automation-integration/Data mapping | Data mapping | https://en.wikipedia.org/wiki/Data_mapping
+automation-integration/Two-way sync | Data synchronization | https://en.wikipedia.org/wiki/Data_synchronization
+automation-integration/Import / export | Import and export of data | https://en.wikipedia.org/wiki/Import_and_export_of_data
+automation-integration/Integration | System integration | https://en.wikipedia.org/wiki/System_integration
+automation-integration/OCR | Optical character recognition | https://en.wikipedia.org/wiki/Optical_character_recognition
+automation-integration/Log | Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing)
