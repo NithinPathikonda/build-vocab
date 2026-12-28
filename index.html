@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Build vocab</title>
+<meta name="claude:search" content="A searchable dictionary of the exact terms used to build things with Claude, across tech, design, gaming, business, marketing, stocks and more. Describe something in everyday words to find its real name, then copy a ready sentence or collect several into one brief. Red dictionary cover with a large search box. Also: glossary, reverse dictionary, prompt vocabulary.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Work+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191314);--ink:light-dark(#1b1416,#f5ecec);--dim:light-dark(#66585b,#b9a8aa);--line:light-dark(#e4dadb,#3b2e30);--red:light-dark(#c4122f,#a30f27);--mark:light-dark(#b00f29,#ff8b98);--soft:light-dark(#fdeceb,#2c1d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(5vw,16px)}
+header>*,main>*{max-width:1100px;margin-inline:auto}
+header{background:var(--red);color:#fff;padding-block:clamp(28px,5vw,60px) 0}
+h1,h2{font-family:"Zilla Slab",Rockwell,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:10px auto 22px}
+input{display:block;width:100%;min-height:64px;padding:0 20px;border:0;border-radius:6px;background:#fff;color:#1b1416;font:20px "Work Sans",system-ui,sans-serif}
+input::placeholder{color:#75666a}
+button,select{font:inherit;min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}header :focus-visible{outline-color:#ffd9dd}
+.try{display:flex;flex-wrap:wrap;gap:0 18px;padding-block:8px 14px}
+.try button{background:none;border:0;color:#fff;padding:0;text-decoration:underline;text-underline-offset:4px;text-align:start}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:18px}
+select{max-width:100%;padding:0 12px;border:1px solid var(--dim);border-radius:6px;background:var(--bg);color:var(--ink);font-size:16px}
+article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 40px;padding-block:22px;border-top:1px solid var(--line)}
+h2{font-size:26px}
+article p{margin:6px 0 0}.dim{color:var(--dim);font-size:14px}
+.ask{background:var(--soft);border-radius:6px;padding:14px 16px;align-self:start}
+.ask p{margin:0 0 6px}
+.ask button,.more,#brief button{background:none;border:0;color:var(--mark);font-weight:600;padding:0;margin-right:20px}
+.more{display:block;margin:10px auto 40px;padding:0 20px}
+#brief{position:sticky;bottom:0;background:var(--ink);color:var(--bg);padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:0 20px;align-items:center}
+#brief button{color:inherit;text-decoration:underline;text-underline-offset:4px;margin:0}
+[hidden]{display:none!important}
+@media(max-width:640px){article{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header>
+<h1>What's the word for that?</h1>
+<p>Describe it badly. Get the exact term, and a sentence to give Claude.</p>
+<input id="q" type="search" aria-label="Describe what you mean" placeholder="Describe what you mean" autocomplete="off">
+<div class="try" id="try"></div>
+</header>
+<main>
+<div class="bar"><span id="count" role="status"></span><select id="field" aria-label="Field"></select></div>
+<div id="list"></div>
+<button class="more" id="more">Show more</button>
+</main>
+<div id="brief" hidden><span id="n"></span><button id="copyall">Copy as a brief</button><button id="clear">Clear</button></div>
+<script src="terms.js"></script>
+<script>
+{
+const T=window.TERMS||[],$=i=>document.getElementById(i),q=$('q'),field=$('field');
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const STOP=new Set('a an and are as at be but by can do for from how i in is it its me my of on or so that the then there this to up want was what when with you your thing something make need get over too many people'.split(' '));
+const words=s=>(s.toLowerCase().match(/[a-z0-9]+/g)||[]).map(w=>w.replace(/(?<=[a-z]{2}[^su\W])s$/,''));
+const W=[['term',6],['said',5],['means',3],['ask',1]];
+T.forEach((t,i)=>{t.id=t.field+'/'+t.term;t.i=i;t.w=W.map(([k])=>words(t[k]))});
+const match=(q,w)=>w===q||(q.length>2&&w.startsWith(q))||(w.length>3&&q.startsWith(w));
+// Same scoring as find() in vocab.py: keep the two in step.
+function search(text){
+  const all=words(text),kept=all.filter(w=>!STOP.has(w)),qs=kept.length?kept:all,ph=text.toLowerCase().trim();
+  const inField=t=>!field.value||t.field===field.value;
+  if(!ph)return T.filter(inField);
+  const score=T.map(()=>0);
+  for(const x of qs){
+    const f=T.map(t=>Math.max(...W.map(([,n],k)=>t.w[k].some(w=>match(x,w))?n:0)));
+    const rarity=Math.log(1+T.length/(1+f.filter(Boolean).length));
+    f.forEach((n,i)=>score[i]+=n*rarity);
+  }
+  return T.filter(t=>score[t.i]&&inField(t)).map(t=>{
+    const name=t.term.toLowerCase();
+    return[score[t.i]+(name.includes(ph)?30:0)+(name===ph?60:0)+(t.said.toLowerCase().includes(ph)?20:0),t]}).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+}
+let picked=[],shown=40;
+try{picked=JSON.parse(localStorage.getItem('build-vocab')||'[]')}catch{}
+picked=picked.filter(id=>T.some(t=>t.id===id));
+const keep=()=>{try{localStorage.setItem('build-vocab',JSON.stringify(picked))}catch{}};
+function draw(){
+  const r=search(q.value);
+  $('count').textContent=r.length?r.length+(r.length===1?' term':' terms'):'No match. Try other everyday words.';
+  $('list').innerHTML=r.slice(0,shown).map(t=>`<article><div><h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”</p><p class="dim">${esc(t.title)}</p></div><div class="ask"><p>${esc(t.ask)}</p><button data-copy="${t.i}">Copy</button><button data-pick="${t.i}" aria-pressed="${picked.includes(t.id)}">${picked.includes(t.id)?'Remove from brief':'Add to brief'}</button></div></article>`).join('');
+  $('more').hidden=r.length<=shown;
+  $('brief').hidden=!picked.length;
+  $('n').textContent=picked.length+(picked.length===1?' term in your brief':' terms in your brief');
+}
+async function copy(b,text){
+  const old=b.textContent;
+  try{await navigator.clipboard.writeText(text);b.textContent='Copied'}catch{b.textContent='Copy was blocked'}
+  setTimeout(()=>b.textContent=old,1400);
+}
+field.innerHTML='<option value="">All fields</option>'+[...new Map(T.map(t=>[t.field,t.title]))].map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('');
+$('try').innerHTML=['dropdown I can type in','hits feel weak','it charged twice','sell if it drops','blurry background'].map(s=>`<button>${s}</button>`).join('');
+const route=()=>{const h=location.hash.slice(1);field.value=[...field.options].some(o=>o.value===h)?h:'';shown=40;draw()};
+q.oninput=()=>{shown=40;draw()};
+field.onchange=()=>{location.hash=field.value;shown=40;draw()};
+addEventListener('hashchange',route);
+$('try').onclick=e=>{if(e.target.matches('button')){q.value=e.target.textContent;field.value='';shown=40;draw()}};
+$('more').onclick=()=>{shown+=40;draw()};
+$('list').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.copy)return copy(b,T[b.dataset.copy].ask);
+  const i=b.dataset.pick,id=T[i].id;
+  picked=picked.includes(id)?picked.filter(x=>x!==id):[...picked,id];
+  keep();draw();document.querySelector(`[data-pick="${i}"]`)?.focus();
+};
+$('copyall').onclick=e=>copy(e.target,'Use these terms in what we build. The examples show how each is used, so adapt them to my project.\n\n'+picked.map(id=>T.find(t=>t.id===id)).map(t=>`- ${t.term}: ${t.means}. Example: ${t.ask}`).join('\n'));
+$('clear').onclick=()=>{picked=[];keep();draw()};
+window.claude?.hot?.snapshot?.(()=>({q:q.value}));
+const start=d=>{if(d?.q)q.value=d.q;route()};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start();
+}
+</script></body></html>
