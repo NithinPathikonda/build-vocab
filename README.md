@@ -10,7 +10,7 @@ You think | The term | You tell your AI
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
 "remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-1,374 terms, 36 fields, 1,180 explained connections, 25 blueprints and 66 live demos. 207 terms link to a source so far, and more are on the way. No account, no dependencies.
+1,374 terms, 36 fields, 1,180 explained connections, 25 blueprints and 66 live demos. 1,119 terms link to a source. No account, no dependencies.
 
 **© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
@@ -62,6 +62,7 @@ python3 vocab.py blueprint "clothing brand"
 
 - [3D, animation and motion](fields/3d-motion-graphics.md)
 - [AI and machine learning](fields/ai-ml.md)
+- [Architecture and construction](fields/architecture-construction.md)
 - [Automation and integrations](fields/automation-integration.md)
 - [Backend and APIs](fields/backend-api.md)
 - [Business and startups](fields/business-startup.md)
@@ -72,6 +73,8 @@ python3 vocab.py blueprint "clothing brand"
 - [Deployment, DevOps and cloud](fields/devops-cloud.md)
 - [Ecommerce and payments](fields/ecommerce-payments.md)
 - [Education and learning](fields/education-learning.md)
+- [Events and planning](fields/events-planning.md)
+- [Fashion and apparel](fields/fashion-apparel.md)
 - [Finance and accounting](fields/finance-accounting.md)
 - [Food, cooking and restaurants](fields/food-cooking.md)
 - [Gaming and game development](fields/gaming.md)
@@ -81,6 +84,7 @@ python3 vocab.py blueprint "clothing brand"
 - [Law and contracts](fields/law-contracts.md)
 - [Marketing, SEO and growth](fields/marketing-growth.md)
 - [Mobile apps](fields/mobile.md)
+- [Music production](fields/music-production.md)
 - [Product and project management](fields/product-project.md)
 - [Real estate and property](fields/real-estate.md)
 - [Science and research](fields/science-research.md)
