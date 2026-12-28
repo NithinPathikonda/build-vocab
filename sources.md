@@ -436,3 +436,37 @@ education-learning/Gamification | Gamification | https://en.wikipedia.org/wiki/G
 education-learning/LMS | Learning management system | https://en.wikipedia.org/wiki/Learning_management_system
 education-learning/SCORM | Sharable Content Object Reference Model | https://en.wikipedia.org/wiki/Sharable_Content_Object_Reference_Model
 education-learning/Asynchronous learning | Asynchronous learning | https://en.wikipedia.org/wiki/Asynchronous_learning
+finance-accounting/Income statement (P&L) | Income statement | https://en.wikipedia.org/wiki/Income_statement
+finance-accounting/Balance sheet | Balance sheet | https://en.wikipedia.org/wiki/Balance_sheet
+finance-accounting/Cash flow statement | Cash flow statement | https://en.wikipedia.org/wiki/Cash_flow_statement
+finance-accounting/Revenue | Revenue | https://en.wikipedia.org/wiki/Revenue
+finance-accounting/COGS | Cost of goods sold | https://en.wikipedia.org/wiki/Cost_of_goods_sold
+finance-accounting/Gross margin | Gross margin | https://en.wikipedia.org/wiki/Gross_margin
+finance-accounting/Net profit | Net income | https://en.wikipedia.org/wiki/Net_income
+finance-accounting/EBITDA | Earnings before interest, taxes, depreciation and amortization | https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization
+finance-accounting/Operating expenses | Operating expense | https://en.wikipedia.org/wiki/Operating_expense
+finance-accounting/Assets / liabilities | Asset | https://en.wikipedia.org/wiki/Asset
+finance-accounting/Double-entry | Double-entry bookkeeping | https://en.wikipedia.org/wiki/Double-entry_bookkeeping
+finance-accounting/General ledger | General ledger | https://en.wikipedia.org/wiki/General_ledger
+finance-accounting/Chart of accounts | Chart of accounts | https://en.wikipedia.org/wiki/Chart_of_accounts
+finance-accounting/Accrual vs cash basis | Basis of accounting | https://en.wikipedia.org/wiki/Basis_of_accounting
+finance-accounting/Accounts receivable | Accounts receivable | https://en.wikipedia.org/wiki/Accounts_receivable
+finance-accounting/Accounts payable | Accounts payable | https://en.wikipedia.org/wiki/Accounts_payable
+finance-accounting/Reconciliation | Reconciliation (accounting) | https://en.wikipedia.org/wiki/Reconciliation_(accounting)
+finance-accounting/Depreciation | Depreciation | https://en.wikipedia.org/wiki/Depreciation
+finance-accounting/Invoice | Invoice | https://en.wikipedia.org/wiki/Invoice
+finance-accounting/Budget | Budget | https://en.wikipedia.org/wiki/Budget
+finance-accounting/Forecast | Financial forecast | https://en.wikipedia.org/wiki/Financial_forecast
+finance-accounting/Break-even point | Break-even point | https://en.wikipedia.org/wiki/Break-even_point
+finance-accounting/Fixed / variable costs | Fixed cost | https://en.wikipedia.org/wiki/Fixed_cost
+finance-accounting/Working capital | Working capital | https://en.wikipedia.org/wiki/Working_capital
+finance-accounting/ROI | Return on investment | https://en.wikipedia.org/wiki/Return_on_investment
+finance-accounting/NPV | Net present value | https://en.wikipedia.org/wiki/Net_present_value
+finance-accounting/IRR | Internal rate of return | https://en.wikipedia.org/wiki/Internal_rate_of_return
+finance-accounting/Opportunity cost | Opportunity cost | https://en.wikipedia.org/wiki/Opportunity_cost
+finance-accounting/Sensitivity analysis | Sensitivity analysis | https://en.wikipedia.org/wiki/Sensitivity_analysis
+finance-accounting/Financial model | Financial modeling | https://en.wikipedia.org/wiki/Financial_modeling
+finance-accounting/Amortization schedule | Amortization schedule | https://en.wikipedia.org/wiki/Amortization_schedule
+finance-accounting/APR / APY | Annual percentage rate | https://en.wikipedia.org/wiki/Annual_percentage_rate
+finance-accounting/Emergency fund | Emergency fund | https://en.wikipedia.org/wiki/Emergency_fund
+finance-accounting/Tax deduction / credit | Tax deduction | https://en.wikipedia.org/wiki/Tax_deduction
