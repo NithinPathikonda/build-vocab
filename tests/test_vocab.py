@@ -191,6 +191,33 @@ def test_weak_match_warning(real: vocab.Vocabulary, capsys: pytest.CaptureFixtur
         vocab.command_find(real, args_miss)
 
 
+def test_pack_output(real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]) -> None:
+    packed = vocab.format_pack(
+        real, ["video-audio-photo", "3d-motion-graphics", "video-audio-photo"]
+    )
+    assert packed.startswith(vocab.PACK_INSTRUCTION)
+    assert "Video, audio, photo and image prompts" in packed
+    assert "3D, animation and motion" in packed
+    assert packed.count("\nVideo, audio, photo and image prompts\n") == 1
+    assert "[Camera and photo]" in packed
+    assert "- Aspect ratio: Width compared to height" in packed
+    assert "https://" not in packed
+    assert "Say:" not in packed
+
+    args_bad = vocab.make_parser().parse_args(["pack", "no-such-field"])
+    with pytest.raises(SystemExit, match=r"Unknown field: no-such-field\. Valid fields:"):
+        vocab.command_pack(real, args_bad)
+    try:
+        vocab.format_pack(real, ["no-such-field"])
+    except ValueError as error:
+        assert "video-audio-photo" in str(error)
+        assert "backend-api" in str(error)
+
+    args_ok = vocab.make_parser().parse_args(["pack", "video-audio-photo"])
+    vocab.command_pack(real, args_ok)
+    assert "- Aspect ratio: Width compared to height" in capsys.readouterr().out
+
+
 def test_blueprint_lookup(real: vocab.Vocabulary) -> None:
     best = vocab.find_blueprint(real.blueprints, "a clothing brand website")
     assert best is not None

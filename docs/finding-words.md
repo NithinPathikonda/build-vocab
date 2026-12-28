@@ -133,7 +133,13 @@ Image, animation and art | [Image generation guide (Google AI Studio)](https://a
 
 ## Copy-paste version for chat apps
 
-Use this prompt in ChatGPT, Gemini or Claude when the app cannot read this repository. Replace the bracketed lines at the top before sending.
+If your project fits fields already in this repository, print a compact word list to paste directly into any chat app:
+
+```bash
+python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
+```
+
+When a project needs words outside this repository, use this prompt in ChatGPT, Gemini or Claude. Replace the bracketed lines at the top before sending.
 
 ```text
 I am starting a project:

@@ -58,6 +58,10 @@ python3.15 vocab.py connect "churn"
 python3.15 vocab.py blueprint "clothing brand"
 ```
 
+```bash
+python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
+```
+
 ## Fields
 
 - [3D, animation and motion](fields/3d-motion-graphics.md)

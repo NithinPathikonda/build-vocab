@@ -9,6 +9,7 @@ assets/terms.js is generated from them.
     python3.15 vocab.py connect "churn"            what a term is linked to, and how
     python3.15 vocab.py blueprint "online store"   the terms for building something, by stage
     python3.15 vocab.py fields
+    python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
     python3.15 vocab.py build                      check every entry, then regenerate terms.js
 """
 
@@ -446,6 +447,47 @@ def command_blueprint(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
             print(f"  {term.term}: {term.means}")
 
 
+PACK_INSTRUCTION = (
+    "Use these words only where they make the request more exact. "
+    "Explain any unfamiliar word briefly, do not force words in, "
+    "and say clearly when a needed word is not in this list."
+)
+
+
+def format_pack(vocabulary: Vocabulary, field_names: list[str]) -> str:
+    """Build a compact plain-text word list for pasting into a chat app."""
+    valid = sorted({term.field for term in vocabulary.terms})
+    unknown = [name for name in field_names if name not in valid]
+    if unknown:
+        bad = ", ".join(unknown)
+        choices = ", ".join(valid)
+        raise ValueError(f"Unknown field: {bad}. Valid fields: {choices}")
+
+    seen: set[str] = set()
+    lines = [PACK_INSTRUCTION]
+    for name in field_names:
+        if name in seen:
+            continue
+        seen.add(name)
+        field_terms = [term for term in vocabulary.terms if term.field == name]
+        lines.append(f"\n{field_terms[0].title}")
+        current_section = ""
+        for term in field_terms:
+            if term.section != current_section:
+                current_section = term.section
+                lines.append(f"\n[{current_section}]")
+            lines.append(f"- {term.term}: {term.means}")
+    return "\n".join(lines)
+
+
+def command_pack(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
+    """Print a compact word list for one or more fields."""
+    try:
+        print(format_pack(vocabulary, args.fields))
+    except ValueError as error:
+        sys.exit(str(error))
+
+
 def command_fields(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
     """Print how many terms each field has."""
     for name, count in sorted(Counter(term.field for term in vocabulary.terms).items()):
@@ -485,6 +527,10 @@ def make_parser() -> argparse.ArgumentParser:
     blueprint_parser = commands.add_parser("blueprint", help="show the terms for a project")
     blueprint_parser.add_argument("query", nargs="*")
     blueprint_parser.set_defaults(run=command_blueprint)
+
+    pack_parser = commands.add_parser("pack", help="print a compact word list for chat apps")
+    pack_parser.add_argument("fields", nargs="+", help="one or more field names")
+    pack_parser.set_defaults(run=command_pack)
 
     commands.add_parser("fields", help="count the terms").set_defaults(run=command_fields)
     commands.add_parser("build", help="check and regenerate").set_defaults(run=command_build)
