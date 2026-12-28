@@ -51,6 +51,14 @@ GENERAL_WORDS = frozenset(
 
 GENERAL_BLUEPRINT = "Something else"
 """The blueprint to offer when no other one fits."""
+WEAK_MATCH_MESSAGE = (
+    "Weak match. This may not be in the vocabulary. "
+    "Read the matching file in fields/, or follow docs/finding-words.md."
+)
+NO_MATCH_MESSAGE = (
+    "No match. Try other everyday words, read the matching file in fields/, "
+    "or follow docs/finding-words.md."
+)
 SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
@@ -379,11 +387,27 @@ def render(vocabulary: Vocabulary) -> str:
 # ---- Commands
 
 
+def is_weak_match(query: str, term: Term) -> bool:
+    """Tell whether a top match covers one third or fewer of a query's meaningful words.
+
+    Queries with fewer than two meaningful words are never flagged as weak.
+    """
+    meaningful = {word for word in words(query) if word not in STOP_WORDS}
+    if len(meaningful) < 2:  # noqa: PLR2004
+        return False
+    haystack = {word for key in WEIGHTS for word in words(getattr(term, key))}
+    matched = sum(1 for query_word in meaningful if any(matches(query_word, w) for w in haystack))
+    return matched * 3 <= len(meaningful)
+
+
 def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the best matches for a description."""
-    hits = find(vocabulary.terms, " ".join(args.query), args.field)[: args.n]
+    query = " ".join(args.query)
+    hits = find(vocabulary.terms, query, args.field)[: args.n]
     if not hits:
-        sys.exit("No match. Try other everyday words, or add the term to a file in fields/.")
+        sys.exit(NO_MATCH_MESSAGE)
+    if is_weak_match(query, hits[0]):
+        print(f"{WEAK_MATCH_MESSAGE}\n")
     for term in hits:
         position = vocabulary.terms.index(term)
         source = vocabulary.sources.get(position)

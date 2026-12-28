@@ -170,6 +170,27 @@ def test_field_filter(real: vocab.Vocabulary) -> None:
     assert {t.field for t in vocab.find(real.terms, "lag", "gaming")} == {"gaming"}
 
 
+def test_weak_match_warning(real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]) -> None:
+    args = vocab.make_parser().parse_args(["find", "farming", "irrigation", "planner"])
+    vocab.command_find(real, args)
+    out = capsys.readouterr().out
+    assert out.startswith(vocab.WEAK_MATCH_MESSAGE)
+    assert "Site plan" in out
+
+    args_good = vocab.make_parser().parse_args(["find", "it", "charged", "twice"])
+    vocab.command_find(real, args_good)
+    out_good = capsys.readouterr().out
+    assert vocab.WEAK_MATCH_MESSAGE not in out_good
+    assert out_good.startswith("Idempotency")
+
+    seo = vocab.find(real.terms, "SEO")[0]
+    assert not vocab.is_weak_match("SEO", seo)
+
+    args_miss = vocab.make_parser().parse_args(["find", "zzzyyyxxx"])
+    with pytest.raises(SystemExit, match=r"docs/finding-words\.md"):
+        vocab.command_find(real, args_miss)
+
+
 def test_blueprint_lookup(real: vocab.Vocabulary) -> None:
     best = vocab.find_blueprint(real.blueprints, "a clothing brand website")
     assert best is not None
