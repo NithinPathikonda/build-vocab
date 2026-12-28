@@ -5,5 +5,6 @@
 - [Search](search.md): how a vague description finds the right term
 - [Hologram](hologram.md): how the 3D page works and how to change it
 - [Development](development.md): setup, checks, commits and releases
+- [Evaluation](evaluation.md): blind test results for blueprint briefs
 
 New here? Start with the [README](../README.md). AI agents start with [AGENTS.md](../AGENTS.md).
