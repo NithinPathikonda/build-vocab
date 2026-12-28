@@ -591,3 +591,25 @@ health-fitness/EHR | Electronic health record | https://en.wikipedia.org/wiki/El
 health-fitness/FHIR | Fast Healthcare Interoperability Resources | https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources
 health-fitness/HIPAA | Health Insurance Portability and Accountability Act | https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act
 health-fitness/Evidence-based | Evidence-based medicine | https://en.wikipedia.org/wiki/Evidence-based_medicine
+hr-hiring-careers/Job description | Job description | https://en.wikipedia.org/wiki/Job_description
+hr-hiring-careers/Sourcing | Sourcing (personnel) | https://en.wikipedia.org/wiki/Sourcing_(personnel)
+hr-hiring-careers/Applicant tracking system (ATS) | Applicant tracking system | https://en.wikipedia.org/wiki/Applicant_tracking_system
+hr-hiring-careers/Unconscious bias | Implicit stereotype | https://en.wikipedia.org/wiki/Implicit_stereotype
+hr-hiring-careers/Employee onboarding | Onboarding | https://en.wikipedia.org/wiki/Onboarding
+hr-hiring-careers/Performance review | Performance appraisal | https://en.wikipedia.org/wiki/Performance_appraisal
+hr-hiring-careers/360 feedback | 360-degree feedback | https://en.wikipedia.org/wiki/360-degree_feedback
+hr-hiring-careers/Career ladder | Career ladder | https://en.wikipedia.org/wiki/Career_ladder
+hr-hiring-careers/Attrition | Employee turnover | https://en.wikipedia.org/wiki/Employee_turnover
+hr-hiring-careers/Employee engagement | Employee engagement | https://en.wikipedia.org/wiki/Employee_engagement
+hr-hiring-careers/Span of control | Span of control | https://en.wikipedia.org/wiki/Span_of_control
+hr-hiring-careers/Org chart | Organizational chart | https://en.wikipedia.org/wiki/Organizational_chart
+hr-hiring-careers/Total compensation | Remuneration | https://en.wikipedia.org/wiki/Remuneration
+hr-hiring-careers/Salary band | Pay grade | https://en.wikipedia.org/wiki/Pay_grade
+hr-hiring-careers/Exempt / non-exempt | Fair Labor Standards Act of 1938 | https://en.wikipedia.org/wiki/Fair_Labor_Standards_Act_of_1938
+hr-hiring-careers/At-will employment | At-will employment | https://en.wikipedia.org/wiki/At-will_employment
+hr-hiring-careers/PTO | Annual leave | https://en.wikipedia.org/wiki/Annual_leave
+hr-hiring-careers/Severance | Severance package | https://en.wikipedia.org/wiki/Severance_package
+hr-hiring-careers/STAR method | Situation, task, action, result | https://en.wikipedia.org/wiki/Situation,_task,_action,_result
+hr-hiring-careers/Transferable skills | Transferable skill | https://en.wikipedia.org/wiki/Transferable_skill
+hr-hiring-careers/Informational interview | Informational interview | https://en.wikipedia.org/wiki/Informational_interview
+hr-hiring-careers/Negotiation anchor | Anchoring effect | https://en.wikipedia.org/wiki/Anchoring_effect
