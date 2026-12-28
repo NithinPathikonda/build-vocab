@@ -36,7 +36,7 @@ repos:
           - --strict
           - --force-scope
           - --scopes
-          - terms,links,blueprints,cli,search,hologram,list,quiz,demos,skill,docs,ci,deps,repo
+          - terms,links,blueprints,sources,cli,search,hologram,list,quiz,demos,skill,docs,ci,deps,repo
 
   - repo: local
     hooks:
@@ -45,4 +45,4 @@ repos:
         entry: python3 vocab.py build
         language: system
         pass_filenames: false
-        files: ^(fields/.*|links|blueprints)\.md$|^vocab\.py$|^assets/terms\.js$
+        files: ^(fields/.*|links|blueprints|sources)\.md$|^vocab\.py$|^assets/terms\.js$
