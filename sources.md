@@ -1110,3 +1110,16 @@ fashion-apparel/Fit model | Fit model | https://en.wikipedia.org/wiki/Fit_model
 fashion-apparel/Cut and sew | Cut and sew | https://en.wikipedia.org/wiki/Cut_and_sew
 fashion-apparel/Sell-through rate | Sell-through | https://en.wikipedia.org/wiki/Sell-through
 fashion-apparel/Markdown (price) | Price markdown | https://en.wikipedia.org/wiki/Price_markdown
+events-planning/Event brief | Event brief (Simon Fraser University) | https://www.sfu.ca/ceremonies/toolkit/conceptualization/event-brief.html
+events-planning/Event format | Planning your event (UMBC) | https://eventservices.umbc.edu/resources/planning-your-event/
+events-planning/Run of show | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
+events-planning/Attrition clause | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
+events-planning/Site visit | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
+events-planning/Room block | Events Management Glossary (University of South Alabama) | https://www.southalabama.edu/departments/specialevents/glossary.html
+events-planning/Catering headcount | Glossary of Terms: Guarantee (IEEE) | https://events.ieee.org/planning-basics/event-planning-logistics/glossary-terms/
+events-planning/Event permit | Special Events (City of Seattle) | https://www.seattle.gov/special-events
+events-planning/Theater / classroom seating | Room Setup (University of Oregon) | https://conferences.uoregon.edu/room-setup
+events-planning/Walkthrough | Events (El Camino College) | https://www.elcamino.edu/departments/marketing-and-communications/events/index.php
+fashion-apparel/Draping | Adrian gallery guide and glossary (The Museum at FIT) | https://www.fitnyc.edu/museum/documents/adrian-gallery-guide-and-glossary.pdf
+fashion-apparel/Tech pack | How to create a tech pack (Shopify) | https://www.shopify.com/blog/how-to-create-a-tech-pack
+music-production/Reference track | What is a reference track (iZotope) | https://izotope.com/community/blog/what-is-a-reference-track
