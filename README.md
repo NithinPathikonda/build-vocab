@@ -33,15 +33,23 @@ python3 vocab.py find "box that pops up over the page"
 - [UI, UX and visual design](fields/design-ui-ux.md)
 - [Deployment, DevOps and cloud](fields/devops-cloud.md)
 - [Ecommerce and payments](fields/ecommerce-payments.md)
+- [Education and learning](fields/education-learning.md)
 - [Finance and accounting](fields/finance-accounting.md)
+- [Food, cooking and restaurants](fields/food-cooking.md)
 - [Gaming and game development](fields/gaming.md)
 - [Hardware, IoT and making](fields/hardware-iot-robotics.md)
+- [Health and fitness](fields/health-fitness.md)
+- [HR, hiring and careers](fields/hr-hiring-careers.md)
+- [Law and contracts](fields/law-contracts.md)
 - [Marketing, SEO and growth](fields/marketing-growth.md)
 - [Mobile apps](fields/mobile.md)
 - [Product and project management](fields/product-project.md)
+- [Real estate and property](fields/real-estate.md)
+- [Science and research](fields/science-research.md)
 - [Security, privacy and legal](fields/security-privacy.md)
 - [Stocks, trading and investing](fields/stocks-investing.md)
 - [Testing and debugging](fields/testing-debugging.md)
+- [Travel and hospitality](fields/travel-hospitality.md)
 - [Vibecoding and working with Claude](fields/vibecoding.md)
 - [Video, audio, photo and image prompts](fields/video-audio-photo.md)
 - [Web and frontend](fields/web-frontend.md)
@@ -63,4 +71,4 @@ python3 vocab.py build
 
 The third column matters most, because it is how people find a word they don't know yet. Write what someone would really say.
 
-The stocks, finance, crypto and legal entries explain vocabulary. They are not advice.
+The health, property, stocks, finance, crypto and legal entries explain vocabulary. They are not advice.

@@ -1,6 +1,6 @@
 ---
 name: build-vocab
-description: Looks up the exact professional term for something described vaguely, across tech, design, gaming, AI, business, marketing, stocks, finance, media, hardware and more. Use when the user describes a thing without its name ("the box that pops up"), asks what something is called, asks for vocabulary for a project, or gives a vague build request that precise terms would sharpen.
+description: Looks up the exact professional term for something described vaguely, across tech, design, gaming, AI, business, marketing, stocks, finance, law, health, education, property, HR, food, travel, science, media, hardware and more. Use when the user describes a thing without its name ("the box that pops up"), asks what something is called, asks for vocabulary for a project, or gives a vague build request that precise terms would sharpen.
 ---
 
 # Build vocabulary
