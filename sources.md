@@ -854,3 +854,30 @@ stocks-investing/Beta | Beta (finance) | https://en.wikipedia.org/wiki/Beta_(fin
 stocks-investing/Alpha | Alpha (finance) | https://en.wikipedia.org/wiki/Alpha_(finance)
 stocks-investing/Correlation | Correlation | https://en.wikipedia.org/wiki/Correlation
 stocks-investing/Expense ratio | Expense ratio | https://en.wikipedia.org/wiki/Expense_ratio
+testing-debugging/Unit test | Unit testing | https://en.wikipedia.org/wiki/Unit_testing
+testing-debugging/Integration test | Integration testing | https://en.wikipedia.org/wiki/Integration_testing
+testing-debugging/End-to-end test | System testing | https://en.wikipedia.org/wiki/System_testing
+testing-debugging/Regression test | Regression testing | https://en.wikipedia.org/wiki/Regression_testing
+testing-debugging/Smoke test | Smoke testing (software) | https://en.wikipedia.org/wiki/Smoke_testing_(software)
+testing-debugging/Load test | Load testing | https://en.wikipedia.org/wiki/Load_testing
+testing-debugging/Test coverage | Code coverage | https://en.wikipedia.org/wiki/Code_coverage
+testing-debugging/TDD | Test-driven development | https://en.wikipedia.org/wiki/Test-driven_development
+testing-debugging/Mock | Mock object | https://en.wikipedia.org/wiki/Mock_object
+testing-debugging/Fixture | Test fixture | https://en.wikipedia.org/wiki/Test_fixture
+testing-debugging/Assertion | Assertion (software development) | https://en.wikipedia.org/wiki/Assertion_(software_development)
+testing-debugging/A/B test | A/B testing | https://en.wikipedia.org/wiki/A/B_testing
+testing-debugging/UAT | Acceptance testing | https://en.wikipedia.org/wiki/Acceptance_testing
+testing-debugging/QA | Software quality assurance | https://en.wikipedia.org/wiki/Software_quality_assurance
+testing-debugging/Minimal reproducible example | Minimal reproducible example | https://en.wikipedia.org/wiki/Minimal_reproducible_example
+testing-debugging/Stack trace | Stack trace | https://en.wikipedia.org/wiki/Stack_trace
+testing-debugging/Breakpoint | Breakpoint | https://en.wikipedia.org/wiki/Breakpoint
+testing-debugging/Null / undefined error | Null pointer | https://en.wikipedia.org/wiki/Null_pointer
+testing-debugging/Off-by-one error | Off-by-one error | https://en.wikipedia.org/wiki/Off-by-one_error
+testing-debugging/Memory leak | Memory leak | https://en.wikipedia.org/wiki/Memory_leak
+testing-debugging/Infinite loop | Infinite loop | https://en.wikipedia.org/wiki/Infinite_loop
+testing-debugging/Bottleneck | Bottleneck (software) | https://en.wikipedia.org/wiki/Bottleneck_(software)
+testing-debugging/Profiling | Profiling (computer programming) | https://en.wikipedia.org/wiki/Profiling_(computer_programming)
+testing-debugging/Git bisect | Bisection (software engineering) | https://en.wikipedia.org/wiki/Bisection_(software_engineering)
+testing-debugging/Linter | Lint (software) | https://en.wikipedia.org/wiki/Lint_(software)
+testing-debugging/Type checking | Type system | https://en.wikipedia.org/wiki/Type_system
+testing-debugging/Heisenbug | Heisenbug | https://en.wikipedia.org/wiki/Heisenbug
