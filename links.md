@@ -1021,3 +1021,166 @@ Show, don't tell | creates | Subtext
 Pacing | controls attention like a | Difficulty curve
 Foreshadowing | prepares the reader, like | Anticipation
 Trope | is a story | Boilerplate
+Verse | tells the story that leads to the | Chorus
+Chorus | often carries the song's | marketing-growth/Hook
+Pre-chorus | builds tension before the | Chorus
+Bridge | gives contrast before the final | Chorus
+Drop | pays off the listener's | Anticipation
+Time signature | sets how many beats fill a | Bar (measure)
+Bar (measure) | lasts a time set by the | BPM
+Syncopation | plays against the pulse of the | Time signature
+Melody | is usually built from a | Key and scale
+Harmony | supports the | Melody
+Arpeggio | spreads out one chord of a | Chord progression
+Transpose | changes the | Key and scale
+DAW | records and edits | MIDI
+DAW | exports audio at a chosen | Sample rate
+MIDI | is edited in a | Piano roll
+Quantize | tightens the timing of | MIDI
+Swing | loosens a beat after you | Quantize
+Note velocity | is stored for every note in | MIDI
+Audio interface | sends microphone sound to the | DAW
+Gain staging | prevents | Clipping
+Overdub | stays in time with a | Click track
+Comping | comes before | Mixing
+Click track | ticks at the song's | BPM
+Synthesizer | makes its raw tone with an | Oscillator
+Oscillator | is shaped by a | Low-pass filter
+Low-pass filter | cuts treble like a simple | EQ
+ADSR envelope | shapes each note of a | Synthesizer
+LFO | can sweep a | Low-pass filter
+Sampling | can require permission because of | Copyright
+Drum machine | loops a pattern at a set | BPM
+Stem | gives a remixer separate parts for | Mixing
+Panning | separates instruments during | Mixing
+Sidechain | often triggers | video-audio-photo/Compression
+Delay (echo) | adds depth alongside | Reverb
+Automation lane | works like a | Keyframe
+Clipping | is held back by a | Limiter
+Limiter | is a common last step in | Mastering
+LUFS | gives a loudness target for | Mastering
+Reference track | gives your mix a | Benchmark
+Event brief | sets the event's | Budget
+Event brief | plays the same role as a | PRD
+Event format | is chosen in the | Event brief
+Hybrid event | depends on good | AV
+Run of show | is an event's version of a | Runbook
+Sponsorship package | often uses | Tiered pricing
+Early bird pricing | is a simple kind of | Dynamic pricing
+Save the date | goes out before asking for an | RSVP
+RSVP | decides the | Catering headcount
+RSVP | reduces the surprise of a | No-show
+Attrition clause | applies to a hotel | Room block
+Contingency plan | answers each item in the | Risk register
+Site visit | confirms a venue's | Capacity
+Capacity | limits the number of | Banquet rounds
+Room block | uses up a hotel's | Occupancy rate
+Vendor | may have to show a | Certificate of insurance
+RFP | invites a price from each | Vendor
+Technical rider | lists a performer's | AV
+Load-in / load-out | is timed in the | Run of show
+Catering headcount | drives | Recipe scaling
+Certificate of insurance | gives a venue evidence of cover for | Liability
+Event permit | is part of legal | Compliance
+Seating chart | starts from each | RSVP
+Theater / classroom seating | changes a room's | Capacity
+Banquet rounds | are numbered on the | Seating chart
+Breakout session | suits | Theater / classroom seating
+Keynote | needs a clear | Thesis
+Panel discussion | often follows the | Keynote
+Emcee (MC) | keeps the audience on the | Run of show
+Icebreaker | warms people up for a | Breakout session
+Green room | is where speakers wait before the | Keynote
+Registration desk | shapes the first | Guest experience
+Walkthrough | tests the | Run of show
+Walkthrough | is an event's | Dry run
+Cue sheet | adds exact light and sound cues to the | Run of show
+AV | is operated from a | Cue sheet
+Crowd flow | improves by removing the | Bottleneck
+Day-of coordinator | puts into action the | Contingency plan
+Strike | is scheduled at the end of the | Run of show
+Post-event survey | can measure | NPS
+Post-event survey | feeds the | Retrospective
+Site plan | must respect | Zoning
+Elevation drawing | is one sheet of a | Blueprint
+Section drawing | reveals heights missing from a | Floor plan
+Blueprint | is drawn to a | Drawing scale
+Drawing scale | turns paper lengths into real | Square footage
+BIM | adds building data to | CAD
+As-built drawings | record every | Change order
+Massing | is the building version of a | Greybox
+Circulation | should follow a natural path, like a | User flow
+Open plan | often requires replacing a wall with a | Beam
+Vernacular architecture | often relies on | Passive solar design
+Adaptive reuse | may need a change of | Zoning
+Foundation | carries the weight of every wall that is | Load-bearing
+Footing | is the lowest part of a | Foundation
+Beam | can hold up each | Joist
+Joist | carries the floor's | Dead load / live load
+Truss | spans further than a simple | Joist
+Cantilever | is often held up by a one-ended | Beam
+Dead load / live load | determines the size of a | Footing
+Reinforced concrete | reaches its strength through | Curing
+Curing | adds waiting time to the | Critical path
+Drywall | goes up after inspection of the | Rough-in
+Cladding | is the outer layer of the | Building envelope
+Building envelope | fails at a | Thermal bridge
+R-value | is undermined by a | Thermal bridge
+Vapor barrier | controls moisture in the | Building envelope
+Flashing | seals joints in the | Cladding
+HVAC | works less when the walls have a high | R-value
+Passive solar design | reduces the need for | HVAC
+Daylighting | works best when planned with | Passive solar design
+General contractor | hires each | Subcontractor
+General contractor | often applies for the | Building permit
+Subcontractor | is usually paid as a business, as in | Contractor vs employee
+Building code | is enforced through the | Building permit
+Bid / tender | is priced from a | Quantity takeoff
+Bid / tender | often answers an | RFP
+Quantity takeoff | produces a | BOM
+Change order | controls | Scope creep
+Rough-in | is checked against the | Building code
+Punch list (snag list) | is finished before release of the | Retainage
+Punch list (snag list) | works like a final | Backlog
+Retainage | protects the owner like a | Security deposit
+Silhouette | is the clothing version of | Massing
+Capsule wardrobe | is an outfit form of | Minimalism
+Haute couture | often shapes cloth by | Draping
+Ready-to-wear | relies on a | Size chart
+Collection | is presented in a | Lookbook
+Collection | often begins with a | Moodboard
+Lookbook | is photographed from a | Shot list
+Colorway | is sold as a | Product variant
+Colorway | applies a | Color palette
+Fast fashion | depends on short | Lead time
+Trend forecasting | informs the next | Collection
+Dress code | belongs on the invitation with the | RSVP
+Woven / knit | affects how much garment | Ease
+GSM (fabric weight) | affects | Drape
+Drape | changes a garment's | Silhouette
+Grainline | is marked on a | Sewing pattern
+Bias cut | runs diagonal to the | Grainline
+Selvage | runs parallel to the | Grainline
+Fiber content | is listed in the | Tech pack
+Denier | measures yarn, while cloth is measured by | GSM (fabric weight)
+Interfacing | reduces a fabric's | Drape
+Deadstock fabric | can help a small brand avoid a mill's | MOQ
+Sewing pattern | includes a | Seam allowance
+Seam allowance | leaves room for later | Alterations
+Dart | removes extra | Ease
+Pleat | adds fullness to a | Silhouette
+Hem | is one of the most common | Alterations
+Serger (overlock machine) | finishes the edge of a | Seam allowance
+Muslin (toile) | is a garment's | Prototype
+Draping | can produce a | Sewing pattern
+Tech pack | is a garment's | Spec
+Tech pack | includes a | BOM
+Tech pack | states each measurement's | Tolerance
+Grading | turns one size into a full | Size chart
+Size chart | helps prevent a | RMA
+Fit model | tries on the | Pre-production sample
+Pre-production sample | protects the full run, like | UAT
+MOQ | ties up | Working capital
+Cut and sew | starts from a | Sewing pattern
+Sell-through rate | shows when to take a | Markdown (price)
+Markdown (price) | lowers | Gross margin

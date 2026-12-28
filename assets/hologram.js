@@ -23,14 +23,17 @@
       '#57dcff',
       'vibecoding web-frontend backend-api databases devops-cloud security-privacy mobile testing-debugging ai-ml automation-integration hardware-iot-robotics data-analytics',
     ],
-    ['#ff8fb1', 'design-ui-ux 3d-motion-graphics gaming writing-content video-audio-photo'],
+    [
+      '#ff8fb1',
+      'design-ui-ux 3d-motion-graphics gaming writing-content video-audio-photo music-production architecture-construction fashion-apparel',
+    ],
     [
       '#ffd166',
       'business-startup marketing-growth stocks-investing finance-accounting crypto-web3 ecommerce-payments product-project real-estate hr-hiring-careers law-contracts',
     ],
     [
       '#7df0b2',
-      'health-fitness education-learning food-cooking travel-hospitality science-research',
+      'health-fitness education-learning food-cooking travel-hospitality science-research events-planning',
     ],
   ];
   const groupOf = (f) =>
