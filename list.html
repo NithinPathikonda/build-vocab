@@ -28,12 +28,17 @@
         placeholder="Describe what you mean"
         autocomplete="off"
       />
+      <p class="keys">Press <kbd>/</kbd> to search and <kbd>Esc</kbd> to clear.</p>
       <div class="try" id="try"></div>
     </header>
     <main>
       <div class="bar">
-        <span id="count" role="status"></span
-        ><select id="field" aria-label="Field"></select>
+        <span id="count" role="status"></span><button id="all" hidden>Show all terms</button>
+        <div class="filters">
+          <label><input type="checkbox" id="hasdemo" />Has a demo</label>
+          <label><input type="checkbox" id="hassource" />Has a source</label>
+          <select id="field" aria-label="Field"></select>
+        </div>
       </div>
       <div id="list"></div>
       <button class="more" id="more">Show more</button>

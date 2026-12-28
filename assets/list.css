@@ -54,6 +54,19 @@ h1 {
 header a {
   color: inherit;
 }
+header .keys {
+  margin-block: 8px 0;
+  font-size: 14px;
+}
+kbd {
+  font: inherit;
+  font-weight: 600;
+}
+@media (hover: none) {
+  .keys {
+    display: none;
+  }
+}
 header p {
   margin: 10px auto 22px;
 }
@@ -109,6 +122,34 @@ header :focus-visible {
   align-items: center;
   justify-content: space-between;
   padding-block: 18px;
+}
+#all {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-right: auto;
+  color: var(--mark);
+  font-weight: 600;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  align-items: center;
+}
+.filters label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+.filters input {
+  width: 20px;
+  height: 20px;
+  min-height: 0;
+  margin: 0;
+  accent-color: var(--red);
 }
 select {
   max-width: 100%;
