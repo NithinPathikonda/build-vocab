@@ -50,7 +50,7 @@ Also: ecommerce, shop, sell products
 
 ## Demos
 
-If seeing a term is quicker than reading about it, add a demo to `assets/demos.js` under `field/Term`. Keep it to a few lines, make it show only that idea, and use `var(--a)` for color.
+If seeing a term is quicker than reading about it, add a demo to `assets/demos.js`, or `assets/demos-more.js` for motion, photo, data and games, under `field/Term`. Keep it to a few lines, make it show only that idea, and use `var(--a)` for color.
 
 ## Sources
 

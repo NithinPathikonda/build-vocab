@@ -29,8 +29,8 @@ Path | Job
 `assets/search.js` | Search for both pages
 `index.html`, `assets/hologram.*` | The hologram
 `list.html`, `assets/list.*` | The plain searchable page
-`quiz.html`, `assets/quiz.*` | A quiz that brings missed terms back
-`assets/demos.js` | Small live demos shown on all three pages
+`quiz.html`, `assets/quiz.*` | A quiz with streaks, two directions and a mode for missed terms. Progress stays in the browser
+`assets/demos.js`, `assets/demos-more.js` | Small live demos shown on all three pages
 `SKILL.md` | What an assistant reads when the repo is installed as a skill
 `.agents/skills/extend-vocab/` | Skill for agents that work on this repo
 `tests/` | Tests for the content, the search and the generated file

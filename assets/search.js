@@ -50,11 +50,20 @@ window.searchTerms = (() => {
       .sort((a, b) => b[0] - a[0])
       .map((x) => x[1]);
   }
+  // Words that say nothing about which project someone means. Same list as in vocab.py.
+  const GENERAL = new Set(
+    'app application website web site online tool software platform page product project service system digital simple new build'.split(
+      ' ',
+    ),
+  );
   searchTerms.blueprints = (text) =>
     (window.BLUEPRINTS || [])
       .map((b) => {
         const have = words(b.name + ' ' + b.also);
-        return [words(text).filter((q) => !STOP.has(q) && have.some((w) => match(q, w))).length, b];
+        const shared = new Set(
+          words(text).filter((q) => !STOP.has(q) && have.some((w) => match(q, w))),
+        );
+        return [[...shared].some((q) => !GENERAL.has(q)) ? shared.size : 0, b];
       })
       .filter((x) => x[0])
       .sort((a, b) => b[0] - a[0])

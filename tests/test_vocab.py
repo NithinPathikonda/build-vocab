@@ -167,6 +167,7 @@ def test_blueprint_lookup(real: vocab.Vocabulary) -> None:
     assert best is not None
     assert best.name == "Online store"
     assert vocab.find_blueprint(real.blueprints, "zzz") is None
+    assert vocab.GENERAL_BLUEPRINT in {blueprint.name for blueprint in real.blueprints}
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
@@ -188,6 +189,39 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
     )
     expected = [[f"{t.field}/{t.term}" for t in vocab.find(real.terms, q)[:10]] for q in queries]
     assert json.loads(result.stdout) == expected
+
+
+IDEAS = (
+    "clothing brand website",
+    "dog walking app",
+    "weather app",
+    "chatbot for my pdf files",
+    "browser game",
+    "app to learn spanish",
+    "budget tracker",
+    "restaurant website",
+    "sell handmade jewelry online",
+)
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
+def test_pages_and_terminal_pick_the_same_blueprint(real: vocab.Vocabulary) -> None:
+    script = """
+      const fs = require('fs'), window = {};
+      for (const file of process.argv.slice(1, 3)) eval(fs.readFileSync(file, 'utf8'));
+      const pick = (q) => (window.searchTerms.blueprints(q)[0] || { name: null }).name;
+      console.log(JSON.stringify(JSON.parse(process.argv[3]).map(pick)));
+    """
+    files = [str(vocab.ROOT / "assets" / name) for name in ("terms.js", "search.js")]
+    result = subprocess.run(
+        ["node", "-e", script, *files, json.dumps(IDEAS)],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    best = [vocab.find_blueprint(real.blueprints, idea) for idea in IDEAS]
+    assert json.loads(result.stdout) == [b.name if b else None for b in best]
+    assert best[1] is None, "a general word such as 'app' isn't a fit"
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")

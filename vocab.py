@@ -30,6 +30,16 @@ OUTPUT = Path("assets") / "terms.js"
 TERM_COLUMNS = 4
 LINK_COLUMNS = 3
 SOURCE_COLUMNS = 3
+GENERAL_WORDS = frozenset(
+    (
+        "app application website web site online tool software platform page product project "
+        "service system digital simple new build"
+    ).split()
+)
+"""Words that say nothing about which project someone means. Same list as in assets/search.js."""
+
+GENERAL_BLUEPRINT = "Something else"
+"""The blueprint to offer when no other one fits."""
 SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
@@ -317,12 +327,16 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
 
 
 def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
-    """Return the blueprint that shares the most words with an idea, if any does."""
+    """Return the blueprint that shares the most words with an idea.
+
+    Sharing only a general word, such as "app", doesn't count as a fit.
+    """
     wanted = {word for word in words(idea) if word not in STOP_WORDS}
 
     def score(blueprint: Blueprint) -> int:
         have = words(f"{blueprint.name} {blueprint.also}")
-        return sum(any(matches(query, word) for word in have) for query in wanted)
+        shared = {query for query in wanted if any(matches(query, word) for word in have)}
+        return len(shared) if shared - GENERAL_WORDS else 0
 
     best = max(blueprints, key=score, default=None)
     return best if best and score(best) else None
@@ -381,9 +395,13 @@ def command_connect(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
 
 def command_blueprint(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the blueprint that fits an idea, or list them all."""
+    names = ", ".join(blueprint.name for blueprint in vocabulary.blueprints)
     best = find_blueprint(vocabulary.blueprints, " ".join(args.query))
+    if not best and args.query:
+        print(f"No blueprint fits that idea, so here are the basics. Others: {names}\n")
+        best = next((b for b in vocabulary.blueprints if b.name == GENERAL_BLUEPRINT), None)
     if not best:
-        print("Blueprints: " + ", ".join(blueprint.name for blueprint in vocabulary.blueprints))
+        print(f"Blueprints: {names}")
         return
     print(best.name)
     for stage in best.stages:

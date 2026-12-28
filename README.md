@@ -10,7 +10,7 @@ You think | The term | You tell your AI
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
 "remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-1,200+ terms, 32 fields, 1,000+ explained connections, 12 blueprints. No account, no dependencies.
+1,374 terms, 36 fields, 1,180 explained connections, 25 blueprints and 66 live demos. No account, no dependencies.
 
 **© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
@@ -18,11 +18,11 @@ You think | The term | You tell your AI
 
 Open `index.html`. It works offline.
 
-- **Assemble a blueprint.** Pick a SaaS app, a game, a store or a smart device. The terms you need fly into stages, and one click copies a brief for your AI.
+- **Assemble a blueprint.** Pick a SaaS app, a game, a store, a blog or 21 others. The terms you need fly into stages, and one click copies a brief for your AI.
 - **Open a term.** See what it touches and why, in sentences like "Churn lowers LTV".
 - **Trace two terms.** Find the chain between any two ideas, such as Churn and Hashing.
 
-Prefer a plain searchable page? Open `list.html`. Want to learn the words? Open `quiz.html`, which brings back the ones you miss.
+Prefer a plain searchable page? Open `list.html`. Want to learn the words? Open `quiz.html`, which keeps your streak and brings back the ones you miss. Not sure which of two words you mean? See [mix-ups](docs/mixups.md).
 
 Terms you can see, such as Modal, Easing and Contrast ratio, come with a small live demo.
 

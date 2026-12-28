@@ -190,7 +190,7 @@ Also: personal trainer, workout plan, gym, exercise program, coach clients, stre
 - Keep: Adherence; Habit streak; Recurring billing; Churn
 
 ## Personal finance tracker
-Also: budget app, budgeting, expenses, spending, money, savings, bills, net worth
+Also: budget app, budget planner, budgeting, expenses, spending, money, savings, bills, net worth
 - Decide: Pain point; User story; Data minimization
 - Model: Double-entry; Assets / liabilities; Budget; Enum
 - Import: CSV; Integration; Deduplication; Reconciliation
@@ -214,3 +214,11 @@ Also: developer platform, backend service, rest endpoint, let other apps connect
 - Build: Pagination; Idempotency; Error handling; Caching
 - Test: Integration test; Load test; Mock
 - Run: Observability; SLA; Changelog; Usage-based pricing
+
+## Something else
+Also: anything, any project, any idea, not listed, general, other
+- Decide: Problem statement; Audience; MVP; Non-goals
+- Design: User flow; Wireframe; Microcopy; Empty state
+- Build: Edge case; Error handling; Form validation
+- Check: Usability testing; Smoke test; Privacy policy
+- Improve: Onboarding; Feedback loop; Retention
