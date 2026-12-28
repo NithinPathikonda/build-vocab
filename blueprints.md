@@ -57,7 +57,7 @@ Also: stock app, trading bot, backtesting, portfolio tracker, investing
 - Practice: Paper trading; Limit order; Alerting; Audit log
 
 ## Launch page that converts
-Also: landing page, portfolio site, marketing website, waitlist
+Also: landing page, marketing website, waitlist
 - Decide: Audience; Value proposition; Positioning
 - Write: Headline; Features vs benefits; Objection handling; Microcopy
 - Design: Hero section; Visual hierarchy; Typography; White space
@@ -108,3 +108,109 @@ Also: bot, automate, script, zapier, n8n, email automation, agent
 - Think: LLM; Structured output; Conditional logic; Tool use
 - Guard: Dry run; Approval step; Idempotency; Rate limiting
 - Recover: Exponential backoff; Error notification; Fallback; Log
+
+## Portfolio site
+Also: personal website, show my work, designer portfolio, photographer, resume site, cv
+- Decide: Audience; Portfolio of work; Positioning
+- Write: Tagline; Quantified achievement; Voice
+- Design: Moodboard; Typography; Grid system; White space
+- Build: SSG; Responsive design; Lazy loading; Dark mode
+- Publish: Domain and DNS; SSL/TLS certificate; Meta description; Accessibility
+
+## Blog or newsletter
+Also: blogging, writer, articles, magazine, substack, email list, weekly email
+- Decide: Audience; Content pillar; Brand voice
+- Write: Outline; Headline; Lede; Copyediting
+- Build: Markdown; SSG; Editorial layout; Line height
+- Get found: Keyword research; Search intent; Topic cluster; Internal linking
+- Subscribe: Lead magnet; Consent; Segmentation; Drip campaign
+- Measure: Open rate; CTR; Churn; Content calendar
+
+## Online marketplace
+Also: buyers and sellers, two sided, etsy, ebay, second hand, freelancers, gig platform
+- Decide: Business model; Customer discovery; Unit economics; Go-to-market
+- List: PLP; Faceted search; Geolocation search; Edge case
+- Pay: Escrow; Payout; Authorization and capture; Chargeback
+- Trust: KYC; Social proof; Terms of service; Mediation
+- Launch: Seed data; Referral program; Monitoring
+- Grow: Retention; CAC; LTV; AOV
+
+## Internal dashboard
+Also: admin panel, back office, company tool, team reports, kpi, metrics, analytics
+- Decide: Stakeholder; KPI; User story
+- Data: ETL; Data dictionary; Data warehouse; Aggregation
+- Show: Data visualization; Drill-down; Pivot table; Pagination
+- Protect: RBAC; Row-level security; Audit log; MFA
+- Speed up: Index; Query plan; Caching
+- Run: Import / export; Alerting; Backup and restore
+
+## Browser extension
+Also: chrome extension, firefox addon, plugin, plug in, toolbar button, change web pages
+- Decide: Pain point; Scope; Non-goals
+- Design: Popover; Badge; Microcopy; Dark mode
+- Build: automation-integration/Browser extension; Parsing; State; Debounce
+- Protect: Least privilege; XSS; Data minimization; Privacy policy
+- Test: End-to-end test; Regression test; Edge case
+- Release: Semantic versioning; App review; Changelog; Error notification
+
+## Community forum
+Also: discussion board, social network, reddit, discord, members, group, comments
+- Decide: Audience; Core loop; North star metric
+- Model: Schema; One-to-many; Many-to-many; Soft delete
+- Talk: UGC; Markdown; Full-text search; Infinite scroll
+- Moderate: RBAC; Rate limiting; Terms of service; Audit log
+- Return: Push notification; Gamification; Onboarding
+- Protect: Input sanitization; XSS; PII; Data retention
+
+## Local business website
+Also: restaurant website, cafe, bakery, barber, plumber, menu, opening hours, small business
+- Decide: Target market; USP; Buyer persona
+- Write: CTA; Features vs benefits; Objection handling; Social proof
+- Build: No-code / low-code; Responsive design; Form validation; Touch target
+- Get found: Search intent; Schema markup; Meta description; Domain and DNS
+- Trust: SSL/TLS certificate; Privacy policy; Accessibility
+- Measure: Conversion rate; Attribution; UTM parameters
+
+## Job board
+Also: hiring site, recruitment, vacancies, careers page, find work, employers, candidates
+- Decide: Target market; Business model; Competitive advantage
+- List: Job description; Salary band; Contractor vs employee; Schema markup
+- Search: Full-text search; Faceted search; Geolocation search; Deduplication
+- Apply: Form validation; Object storage; Applicant tracking system; Push notification
+- Protect: PII; Data retention; GDPR; Unconscious bias
+- Earn: Tiered pricing; Payment gateway; Time to hire; Retention
+
+## Fitness coaching app
+Also: personal trainer, workout plan, gym, exercise program, coach clients, strength
+- Decide: Persona; Jobs to be done; MVP
+- Plan: Training split; Sets and reps; Progressive overload; Periodization
+- Adjust: RPE; Deload; Macros; Contraindication
+- Build: Cross-platform; Offline-first; Schema; Push notification
+- Protect: Informed consent; PII; Limitation of liability; Encryption at rest
+- Keep: Adherence; Habit streak; Recurring billing; Churn
+
+## Personal finance tracker
+Also: budget app, budgeting, expenses, spending, money, savings, bills, net worth
+- Decide: Pain point; User story; Data minimization
+- Model: Double-entry; Assets / liabilities; Budget; Enum
+- Import: CSV; Integration; Deduplication; Reconciliation
+- Show: Time series; Sankey diagram; Forecast; Drill-down
+- Protect: Encryption at rest; Biometric authentication; MFA; Privacy policy
+- Guide: Emergency fund; Compound interest; Push notification
+
+## Novel or short story
+Also: write a book, fiction, ebook, author, screenplay, fantasy, characters, plot
+- Decide: Premise; Audience; Point of view; Trope
+- Plan: Three-act structure; Character arc; Worldbuilding; Stakes
+- Draft: Inciting incident; Conflict; Show, don't tell; Foreshadowing
+- Edit: Developmental edit; Pacing; Subtext; Copyediting
+- Publish: Copyright; Tagline; Buyer persona
+
+## Public API
+Also: developer platform, backend service, rest endpoint, let other apps connect, sdk
+- Decide: Spec; User story; Non-goals
+- Design: REST; Payload; Status code; API versioning
+- Protect: API key; Authorization; Rate limiting; Input sanitization
+- Build: Pagination; Idempotency; Error handling; Caching
+- Test: Integration test; Load test; Mock
+- Run: Observability; SLA; Changelog; Usage-based pricing
