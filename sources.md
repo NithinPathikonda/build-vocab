@@ -241,3 +241,37 @@ security-privacy/Indemnity | Indemnity | https://en.wikipedia.org/wiki/Indemnity
 3d-motion-graphics/Reduced motion | prefers-reduced-motion CSS media feature (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
 3d-motion-graphics/SVG | SVG | https://en.wikipedia.org/wiki/SVG
 3d-motion-graphics/Particle system | Particle system | https://en.wikipedia.org/wiki/Particle_system
+ai-ml/LLM | Large language model | https://en.wikipedia.org/wiki/Large_language_model
+ai-ml/Token | Large language model (Tokenization) | https://en.wikipedia.org/wiki/Large_language_model#Tokenization
+ai-ml/Embedding | Word embedding | https://en.wikipedia.org/wiki/Word_embedding
+ai-ml/Semantic search | Semantic search | https://en.wikipedia.org/wiki/Semantic_search
+ai-ml/RAG | Retrieval-augmented generation | https://en.wikipedia.org/wiki/Retrieval-augmented_generation
+ai-ml/Fine-tuning | Fine-tuning (deep learning) | https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)
+ai-ml/Tool use | Tool use with Claude (Claude Platform Docs) | https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+ai-ml/Agent | AI agent | https://en.wikipedia.org/wiki/AI_agent
+ai-ml/Structured output | Structured outputs (Claude Platform Docs) | https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+ai-ml/Temperature | Machine Learning Glossary: Generative AI (Google for Developers) | https://developers.google.com/machine-learning/glossary/generative
+ai-ml/Streaming | Streaming messages (Claude Platform Docs) | https://platform.claude.com/docs/en/build-with-claude/streaming
+ai-ml/Prompt caching | Prompt caching (Claude Platform Docs) | https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+ai-ml/Human in the loop | Human-in-the-loop | https://en.wikipedia.org/wiki/Human-in-the-loop
+ai-ml/Evals | Machine Learning Glossary: Generative AI (Google for Developers) | https://developers.google.com/machine-learning/glossary/generative
+ai-ml/Multimodal | Multimodal learning | https://en.wikipedia.org/wiki/Multimodal_learning
+ai-ml/Supervised learning | Supervised learning | https://en.wikipedia.org/wiki/Supervised_learning
+ai-ml/Unsupervised learning | Unsupervised learning | https://en.wikipedia.org/wiki/Unsupervised_learning
+ai-ml/Reinforcement learning | Reinforcement learning | https://en.wikipedia.org/wiki/Reinforcement_learning
+ai-ml/Classification | Statistical classification | https://en.wikipedia.org/wiki/Statistical_classification
+ai-ml/Regression model | Regression analysis | https://en.wikipedia.org/wiki/Regression_analysis
+ai-ml/Clustering | Cluster analysis | https://en.wikipedia.org/wiki/Cluster_analysis
+ai-ml/Feature | Feature (machine learning) | https://en.wikipedia.org/wiki/Feature_(machine_learning)
+ai-ml/Label | Labeled data | https://en.wikipedia.org/wiki/Labeled_data
+ai-ml/Train/validation/test split | Training, validation, and test data sets | https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets
+ai-ml/Overfitting | Overfitting | https://en.wikipedia.org/wiki/Overfitting
+ai-ml/Data leakage | Leakage (machine learning) | https://en.wikipedia.org/wiki/Leakage_(machine_learning)
+ai-ml/Precision | Precision and recall | https://en.wikipedia.org/wiki/Precision_and_recall
+ai-ml/Recall | Precision and recall | https://en.wikipedia.org/wiki/Precision_and_recall
+ai-ml/Confusion matrix | Confusion matrix | https://en.wikipedia.org/wiki/Confusion_matrix
+ai-ml/Hyperparameter | Hyperparameter (machine learning) | https://en.wikipedia.org/wiki/Hyperparameter_(machine_learning)
+ai-ml/Inference | Machine Learning Glossary: Generative AI (Google for Developers) | https://developers.google.com/machine-learning/glossary/generative
+ai-ml/Neural network | Neural network (machine learning) | https://en.wikipedia.org/wiki/Neural_network_(machine_learning)
+ai-ml/Computer vision | Computer vision | https://en.wikipedia.org/wiki/Computer_vision
+ai-ml/Bias | Algorithmic bias | https://en.wikipedia.org/wiki/Algorithmic_bias
