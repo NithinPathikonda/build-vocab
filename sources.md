@@ -531,3 +531,37 @@ gaming/Battle pass | Battle pass | https://en.wikipedia.org/wiki/Battle_pass
 gaming/Meta | Metagame | https://en.wikipedia.org/wiki/Metagame
 gaming/NPC | Non-player character | https://en.wikipedia.org/wiki/Non-player_character
 gaming/Early access | Early access | https://en.wikipedia.org/wiki/Early_access
+hardware-iot-robotics/Microcontroller | Microcontroller | https://en.wikipedia.org/wiki/Microcontroller
+hardware-iot-robotics/Single-board computer | Single-board computer | https://en.wikipedia.org/wiki/Single-board_computer
+hardware-iot-robotics/GPIO | General-purpose input/output | https://en.wikipedia.org/wiki/General-purpose_input/output
+hardware-iot-robotics/Sensor | Sensor | https://en.wikipedia.org/wiki/Sensor
+hardware-iot-robotics/Actuator | Actuator | https://en.wikipedia.org/wiki/Actuator
+hardware-iot-robotics/Servo / stepper motor | Servomotor | https://en.wikipedia.org/wiki/Servomotor
+hardware-iot-robotics/PWM | Pulse-width modulation | https://en.wikipedia.org/wiki/Pulse-width_modulation
+hardware-iot-robotics/Breadboard | Breadboard | https://en.wikipedia.org/wiki/Breadboard
+hardware-iot-robotics/Schematic | Circuit diagram | https://en.wikipedia.org/wiki/Circuit_diagram
+hardware-iot-robotics/PCB | Printed circuit board | https://en.wikipedia.org/wiki/Printed_circuit_board
+hardware-iot-robotics/Pull-up resistor | Pull-up resistor | https://en.wikipedia.org/wiki/Pull-up_resistor
+hardware-iot-robotics/Voltage regulator | Voltage regulator | https://en.wikipedia.org/wiki/Voltage_regulator
+hardware-iot-robotics/Datasheet | Datasheet | https://en.wikipedia.org/wiki/Datasheet
+hardware-iot-robotics/BOM | Bill of materials | https://en.wikipedia.org/wiki/Bill_of_materials
+hardware-iot-robotics/IoT | Internet of things | https://en.wikipedia.org/wiki/Internet_of_things
+hardware-iot-robotics/Firmware | Firmware | https://en.wikipedia.org/wiki/Firmware
+hardware-iot-robotics/MQTT | MQTT | https://en.wikipedia.org/wiki/MQTT
+hardware-iot-robotics/BLE | Bluetooth Low Energy | https://en.wikipedia.org/wiki/Bluetooth_Low_Energy
+hardware-iot-robotics/I2C / SPI / UART | I2C | https://en.wikipedia.org/wiki/I2C
+hardware-iot-robotics/Deep sleep | Sleep mode | https://en.wikipedia.org/wiki/Sleep_mode
+hardware-iot-robotics/Edge computing | Edge computing | https://en.wikipedia.org/wiki/Edge_computing
+hardware-iot-robotics/Firmware OTA | Over-the-air update | https://en.wikipedia.org/wiki/Over-the-air_update
+hardware-iot-robotics/Telemetry | Telemetry | https://en.wikipedia.org/wiki/Telemetry
+hardware-iot-robotics/CAD | Computer-aided design | https://en.wikipedia.org/wiki/Computer-aided_design
+hardware-iot-robotics/Parametric design | Parametric design | https://en.wikipedia.org/wiki/Parametric_design
+hardware-iot-robotics/Tolerance | Engineering tolerance | https://en.wikipedia.org/wiki/Engineering_tolerance
+hardware-iot-robotics/STL / STEP | STL (file format) | https://en.wikipedia.org/wiki/STL_(file_format)
+hardware-iot-robotics/Load-bearing | Structural load | https://en.wikipedia.org/wiki/Structural_load
+hardware-iot-robotics/Degrees of freedom | Degrees of freedom (mechanics) | https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)
+hardware-iot-robotics/PID controller | PID controller | https://en.wikipedia.org/wiki/PID_controller
+hardware-iot-robotics/Closed-loop control | Closed-loop controller | https://en.wikipedia.org/wiki/Closed-loop_controller
+hardware-iot-robotics/Odometry | Odometry | https://en.wikipedia.org/wiki/Odometry
+hardware-iot-robotics/SLAM | Simultaneous localization and mapping | https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
+hardware-iot-robotics/Sensor fusion | Sensor fusion | https://en.wikipedia.org/wiki/Sensor_fusion
