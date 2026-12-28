@@ -4,12 +4,31 @@ header {
 #card {
   padding-bottom: 60px;
 }
+.pick,
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+.pick {
+  gap: 12px;
+}
+.tools button {
+  background: none;
+  border: 0;
+  color: var(--mark);
+  font-weight: 600;
+  padding: 0;
+}
 .said {
   font:
     600 clamp(24px, 4.5vw, 38px)/1.2 'Zilla Slab',
     Rockwell,
     serif;
   margin: 12px auto 24px;
+}
+.said:focus {
+  outline: none;
 }
 .choices {
   display: grid;
@@ -25,6 +44,25 @@ header {
   border-radius: 6px;
   background: var(--bg);
   color: var(--ink);
+}
+.choices button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+kbd {
+  display: none;
+  font: inherit;
+  font-size: 14px;
+  opacity: 0.75;
+}
+.next kbd {
+  margin-left: 14px;
+}
+@media (hover: hover) and (pointer: fine) {
+  kbd {
+    display: inline;
+  }
 }
 .choices .right {
   background: var(--red);

@@ -17,13 +17,23 @@
   </head>
   <body>
     <header>
-      <h1>What's the word for this?</h1>
+      <h1 id="title">What's the word for this?</h1>
       <p><a href="list.html">Open the list</a> &nbsp; <a href="index.html">Open the hologram</a></p>
     </header>
     <main>
       <div class="bar">
         <span id="score" role="status"></span>
-        <select id="field" aria-label="Field"></select>
+        <div class="pick">
+          <select id="mode" aria-label="Question type">
+            <option value="word">Find the word</option>
+            <option value="meaning">Find the meaning</option>
+          </select>
+          <select id="field" aria-label="Field"></select>
+        </div>
+      </div>
+      <div class="tools">
+        <button id="misses" type="button"></button>
+        <button id="clear" type="button">Clear progress</button>
       </div>
       <section id="card"></section>
     </main>
