@@ -7,6 +7,7 @@ flowchart LR
   F[fields/*.md] --> V[vocab.py]
   L[links.md] --> V
   B[blueprints.md] --> V
+  R[sources.md] --> V
   V -->|build| T[assets/terms.js]
   T --> H[index.html: hologram]
   T --> P[list.html: plain page]
@@ -22,6 +23,7 @@ Path | Job
 `fields/*.md` | Terms, one file per field
 `links.md` | Connections between terms
 `blueprints.md` | Terms grouped by what you're building
+`sources.md` | Verified reference links for terms
 `vocab.py` | Reads, checks and searches the content, and writes `terms.js`
 `assets/terms.js` | Generated data for the pages. Never edit it.
 `assets/search.js` | Search for both pages

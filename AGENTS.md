@@ -4,7 +4,7 @@ For any coding agent: Claude Code, Antigravity or another. Several may work here
 
 ## Where things live
 
-- `fields/*.md`, `links.md`, `blueprints.md`: the content. Edit these.
+- `fields/*.md`, `links.md`, `blueprints.md`, `sources.md`: the content. Edit these.
 - `assets/terms.js`: generated. Never edit it by hand. On a merge conflict, merge the `.md` files, then run the build.
 - `index.html`: the hologram. `list.html`: the plain page. `quiz.html`: the quiz. Their code is in `assets/`, the first two share `assets/search.js`, and all three use `assets/demos.js`.
 - `vocab.py`: terminal search and build. Its `find()` and `assets/search.js` score the same way, so change both together.

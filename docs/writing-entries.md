@@ -52,6 +52,21 @@ Also: ecommerce, shop, sell products
 
 If seeing a term is quicker than reading about it, add a demo to `assets/demos.js` under `field/Term`. Keep it to a few lines, make it show only that idea, and use `var(--a)` for color.
 
+## Sources
+
+`sources.md` maps terms to verified reference links, one row per term:
+
+```
+field/Term | Source title | URL
+backend-api/Idempotency | Idempotence | https://en.wikipedia.org/wiki/Idempotence
+```
+
+- Prefer the English Wikipedia article or official documentation for the exact concept.
+- Open every link and confirm the meaning matches before adding it. Watch for words with multiple meanings, such as Token, Beta and Hook.
+- If a verified source contradicts our definition, fix the definition in our own words. Never copy text.
+- If no good source exists, leave the term out of `sources.md`.
+- When using the Wikipedia API, request at most 20 titles per call, one request at a time, at least 1.5 seconds apart, and obey `Retry-After`.
+
 ## Accuracy
 
 If you aren't sure a definition is right, check a reliable source or leave it out. Write everything in your own words. Health, legal and money entries explain vocabulary and never give advice.

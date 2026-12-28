@@ -50,7 +50,7 @@ Type | Use it for
 `perf` | Faster, same behavior
 `build`, `ci`, `chore` | Tools, GitHub checks, housekeeping
 
-Scopes: `terms`, `links`, `blueprints`, `cli`, `search`, `hologram`, `list`, `quiz`, `demos`, `skill`, `docs`, `ci`, `deps`, `repo`.
+Scopes: `terms`, `links`, `blueprints`, `sources`, `cli`, `search`, `hologram`, `list`, `quiz`, `demos`, `skill`, `docs`, `ci`, `deps`, `repo`.
 
 - Write the first line as an instruction, up to 72 characters, with no full stop.
 - Use the body to say why, and what someone should know before changing it again.
