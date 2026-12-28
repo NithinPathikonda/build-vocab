@@ -779,7 +779,22 @@ ${steps
     q.placeholder = from >= 0 ? 'Trace to which term?' : 'Describe a word or a project';
   }
   const brief = (b) =>
-    `Help me build: ${b.name}\n\nWork through these stages in order. At each one, ask me about the choices that change the result, suggest a default, and keep the first version small.\n\n${b.stages.map((s) => s.name + '\n' + s.terms.map((i) => `- ${T[i].term}: ${T[i].means}`).join('\n')).join('\n\n')}`;
+    [
+      `Help me build: ${b.name}`,
+      'My idea: <describe it in a sentence>',
+      '',
+      'Below is a private checklist of what professionals think about for this kind of project. Use it to make better decisions, not as a list of features.',
+      '',
+      '- Start from what the person using it came to do, and put that first.',
+      '- Use only the items that change the result here. Skip the rest without mentioning them.',
+      '- Never show these terms, the stages or your planning to the people who will use it. Everything they see is in everyday words.',
+      '- Think about what usually goes wrong for real people and handle it.',
+      '- Keep the first version small and finished. Suggest a default for each choice, and ask me only when a wrong guess would be costly.',
+      '',
+      b.stages
+        .map((s) => s.name + '\n' + s.terms.map((i) => `- ${T[i].term}: ${T[i].means}`).join('\n'))
+        .join('\n\n'),
+    ].join('\n');
   $('panel').onclick = async (e) => {
     const b = e.target.closest('button');
     if (!b) return;
