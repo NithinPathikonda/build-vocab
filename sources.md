@@ -296,3 +296,39 @@ automation-integration/Import / export | Import and export of data | https://en.
 automation-integration/Integration | System integration | https://en.wikipedia.org/wiki/System_integration
 automation-integration/OCR | Optical character recognition | https://en.wikipedia.org/wiki/Optical_character_recognition
 automation-integration/Log | Logging (computing) | https://en.wikipedia.org/wiki/Logging_(computing)
+business-startup/Value proposition | Value proposition | https://en.wikipedia.org/wiki/Value_proposition
+business-startup/Business model | Business model | https://en.wikipedia.org/wiki/Business_model
+business-startup/Business model canvas | Business model canvas | https://en.wikipedia.org/wiki/Business_model_canvas
+business-startup/Target market | Target market | https://en.wikipedia.org/wiki/Target_market
+business-startup/TAM, SAM, SOM | Total addressable market | https://en.wikipedia.org/wiki/Total_addressable_market
+business-startup/Product-market fit | Product–market fit | https://en.wikipedia.org/wiki/Product%E2%80%93market_fit
+business-startup/Competitive advantage (moat) | Competitive advantage | https://en.wikipedia.org/wiki/Competitive_advantage
+business-startup/Positioning | Positioning (marketing) | https://en.wikipedia.org/wiki/Positioning_(marketing)
+business-startup/SWOT | SWOT analysis | https://en.wikipedia.org/wiki/SWOT_analysis
+business-startup/Go-to-market (GTM) | Go-to-market strategy | https://en.wikipedia.org/wiki/Go-to-market_strategy
+business-startup/Customer discovery | Customer development | https://en.wikipedia.org/wiki/Customer_development
+business-startup/Churn | Churn rate | https://en.wikipedia.org/wiki/Churn_rate
+business-startup/CAC | Customer acquisition cost | https://en.wikipedia.org/wiki/Customer_acquisition_cost
+business-startup/LTV | Customer lifetime value | https://en.wikipedia.org/wiki/Customer_lifetime_value
+business-startup/Payback period | Payback period | https://en.wikipedia.org/wiki/Payback_period
+business-startup/ARPU | Average revenue per user | https://en.wikipedia.org/wiki/Average_revenue_per_user
+business-startup/Retention | Customer retention | https://en.wikipedia.org/wiki/Customer_retention
+business-startup/Burn rate | Burn rate | https://en.wikipedia.org/wiki/Burn_rate
+business-startup/KPI | Performance indicator | https://en.wikipedia.org/wiki/Performance_indicator
+business-startup/OKR | Objectives and key results | https://en.wikipedia.org/wiki/Objectives_and_key_results
+business-startup/Equity | Equity (finance) | https://en.wikipedia.org/wiki/Equity_(finance)
+business-startup/Dilution | Stock dilution | https://en.wikipedia.org/wiki/Stock_dilution
+business-startup/Valuation | Valuation (finance) | https://en.wikipedia.org/wiki/Valuation_(finance)
+business-startup/Cap table | Capitalization table | https://en.wikipedia.org/wiki/Capitalization_table
+business-startup/Vesting | Vesting | https://en.wikipedia.org/wiki/Vesting
+business-startup/SAFE | Simple agreement for future equity | https://en.wikipedia.org/wiki/Simple_agreement_for_future_equity
+business-startup/Term sheet | Term sheet | https://en.wikipedia.org/wiki/Term_sheet
+business-startup/LLC / limited company | Limited liability company | https://en.wikipedia.org/wiki/Limited_liability_company
+business-startup/SOP | Standard operating procedure | https://en.wikipedia.org/wiki/Standard_operating_procedure
+business-startup/B2B / B2C | Business-to-business | https://en.wikipedia.org/wiki/Business-to-business
+business-startup/SaaS | Software as a service | https://en.wikipedia.org/wiki/Software_as_a_service
+business-startup/Stakeholder | Stakeholder (corporate) | https://en.wikipedia.org/wiki/Stakeholder_(corporate)
+business-startup/Supply chain | Supply chain | https://en.wikipedia.org/wiki/Supply_chain
+business-startup/Lead time | Lead time | https://en.wikipedia.org/wiki/Lead_time
+business-startup/Economies of scale | Economies of scale | https://en.wikipedia.org/wiki/Economies_of_scale
+business-startup/Outsourcing | Outsourcing | https://en.wikipedia.org/wiki/Outsourcing
