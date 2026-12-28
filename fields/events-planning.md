@@ -27,7 +27,7 @@ RFP | Formal request for suppliers' proposals | "ask several companies for a quo
 Technical rider | Performer's list of equipment needs | "what gear the band needs" | Turn this technical rider into a rental list.
 Load-in / load-out | Bringing equipment in / taking it away | "when can we set up and pack away" | Schedule load-in and load-out around a 6 pm start.
 Catering headcount | Final number of meals to serve | "how much food to order" | Estimate catering headcount from 180 replies.
-Certificate of insurance | Document proving a supplier has cover | "venue wants proof we're covered" | List what a venue's certificate of insurance request usually asks for.
+Certificate of insurance | Document proving someone has insurance | "venue wants proof we're covered" | List what a venue's certificate of insurance request usually asks for.
 Event permit | Official permission to hold an event | "are we allowed to use the park" | List questions to ask the city about an event permit.
 
 ## Room and program

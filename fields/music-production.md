@@ -6,11 +6,11 @@ Term | What it means | What you might say without it | Say this to Claude
 ---|---|---|---
 Verse | Section whose words change each time | "the storytelling part of the song" | Write a second verse that moves the story forward.
 Chorus | Repeated main section of a song | "the part everyone sings along to" | Make the chorus lift with higher notes and simpler words.
-Pre-chorus | Short build between two main sections | "the bit that builds before the big part" | Add a four-bar pre-chorus that raises tension.
+Pre-chorus | Short build leading into the chorus | "the bit that builds before the big part" | Add a four-bar pre-chorus that raises tension.
 Bridge | Contrasting section, usually near the end | "a different part near the end of the song" | Write a bridge that changes the chords and mood.
 Drop | Moment the beat hits after a build | "when the bass kicks in" | Plan a drop at bar 33 after an eight-bar build.
 Time signature | How beats are grouped in each bar | "count it like a waltz" | Rewrite this groove in a 3/4 time signature.
-Bar (measure) | One repeating group of beats | "count of four" | Give me an eight-bar loop, listed bar by bar.
+Bar (measure) | Short group of beats that music is counted in | "count of four" | Give me an eight-bar loop, listed bar by bar.
 Syncopation | Accents placed off the main beats | "rhythm feels bouncy and off the beat" | Add syncopation to the bassline without crowding the kick.
 Melody | Single line of notes you remember | "the tune I hum" | Write a melody in C major that mostly moves by step.
 Harmony | Notes sounding together | "backing singers on different notes" | Suggest a harmony a third above the lead vocal.
@@ -29,7 +29,7 @@ Swing | Delaying every second subdivision slightly | "beat sounds too robotic" |
 Note velocity | How hard a note is played | "some drum hits softer" | Vary note velocity so the hi-hats sound human.
 Audio interface | Box connecting microphones and instruments to a computer | "plug my mic into the computer" | What should I check in an audio interface for two microphones?
 Gain staging | Keeping levels healthy at every step | "recording crackles when I'm loud" | Walk me through gain staging from microphone to master.
-Overdub | Recording new parts over existing ones | "record another guitar on top" | Plan the overdub order for this song.
+Overdub | Recording a new part while earlier ones play | "record another guitar on top" | Plan the overdub order for this song.
 Comping | Building one take from the best parts | "join my best vocal tries" | Give me a comping workflow for five vocal takes.
 Click track | Metronome heard while recording | "ticking in my headphones" | Set up a click track with a two-bar count-in.
 

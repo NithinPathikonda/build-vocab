@@ -24,13 +24,13 @@ Term | What it means | What you might say without it | Say this to Claude
 Foundation | Base that carries a building into the ground | "what the house stands on" | Compare common foundation types and what decides between them.
 Footing | Widened base that spreads weight onto soil | "concrete under the post" | Explain what an engineer checks when sizing a footing.
 Beam | Horizontal part that carries weight across a gap | "the thing holding up the ceiling" | List what to ask an engineer about replacing this wall with a beam.
-Joist | Repeated parallel timbers supporting a floor or ceiling | "wood under the floorboards" | Explain which way joists usually run in this room.
+Joist | Repeated parallel beams supporting a floor or ceiling | "wood under the floorboards" | Explain which way joists usually run in this room.
 Truss | Triangular framework that spans a space | "triangles holding the roof" | Compare a truss roof with a rafter roof.
 Cantilever | Part sticking out, supported at one end | "balcony with nothing under it" | Describe a cantilever porch concept and questions for the engineer.
 Dead load / live load | Fixed weight / changing weight | "weight of the building or the people" | Explain dead load and live load for a roof deck.
 Reinforced concrete | Concrete strengthened with steel inside | "concrete with metal bars" | Explain why reinforced concrete cracks and when to worry.
 Curing | Keeping concrete damp while it hardens | "how long before I can walk on it" | Explain curing for a new patio slab.
-Drywall | Boards that form smooth inside walls | "the flat wall panels" | List the steps to patch a hole in drywall.
+Drywall | Plaster boards that form smooth inside walls and ceilings | "the flat wall panels" | List the steps to patch a hole in drywall.
 Cladding | Outer covering of a building | "the outside skin of the house" | Compare timber, brick and metal cladding.
 
 ## Building performance
@@ -40,10 +40,10 @@ Term | What it means | What you might say without it | Say this to Claude
 Building envelope | Everything separating inside from outside | "keep the weather out" | List weak points in this building envelope.
 R-value | How well a material resists heat flow | "how good is this insulation" | Compare insulation boards by R-value per inch.
 Thermal bridge | Path where heat escapes past insulation | "cold spot on the wall" | Show where a thermal bridge could form at this balcony.
-Vapor barrier | Layer that limits moisture passing through | "stop damp getting into the walls" | Explain how climate affects where a vapor barrier goes.
+Vapor barrier | Layer that limits water vapor passing through | "stop damp getting into the walls" | Explain how climate affects where a vapor barrier goes.
 Flashing | Thin material directing water away from joints | "leak around the chimney" | Explain where flashing goes around a window.
 HVAC | Heating, cooling and ventilation systems | "air conditioning and heating" | List questions to ask an HVAC contractor.
-Passive solar design | Using sun and shade for comfort | "warm the house with sunlight" | Suggest passive solar design ideas for this site.
+Passive solar design | Using sun and shade to heat and cool a building | "warm the house with sunlight" | Suggest passive solar design ideas for this site.
 Daylighting | Using natural light indoors on purpose | "room is dark in the daytime" | Suggest daylighting options for a deep room.
 
 ## Running the job
