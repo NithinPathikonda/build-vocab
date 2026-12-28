@@ -71,6 +71,14 @@ def test_repository_is_valid(real: vocab.Vocabulary) -> None:
     assert real.errors == []
 
 
+def test_old_python_exits_with_clear_message() -> None:
+    expected = "Build Vocab needs Python 3.15 or later. Run it with python3.15."
+    with pytest.raises(SystemExit) as exc:
+        vocab.check_python_version((3, 9))
+    assert str(exc.value) == expected
+    vocab.check_python_version((3, 15))
+
+
 def test_generated_file_is_current(real: vocab.Vocabulary) -> None:
     assert (vocab.ROOT / vocab.OUTPUT).read_text(encoding="utf-8") == vocab.render(real)
 

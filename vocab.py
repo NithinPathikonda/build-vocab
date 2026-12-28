@@ -24,6 +24,17 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
 
+MIN_PYTHON = (3, 15)
+
+
+def check_python_version(version: tuple[int, ...] = sys.version_info) -> None:
+    """Exit with a clear message when run on Python older than 3.15."""
+    if version < MIN_PYTHON:
+        sys.exit("Build Vocab needs Python 3.15 or later. Run it with python3.15.")
+
+
+check_python_version()
+
 ROOT = Path(__file__).resolve().parent
 OUTPUT = Path("assets") / "terms.js"
 
