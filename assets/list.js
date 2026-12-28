@@ -27,10 +27,12 @@
       : 'No match. Try other everyday words.';
     $('list').innerHTML = r
       .slice(0, shown)
-      .map(
-        (t) =>
-          `<article><div><h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”</p><p class="dim">${esc(t.title)}</p><div class="demo" data-demo="${t.i}"></div></div><div class="ask"><p>${esc(t.ask)}</p><button data-copy="${t.i}">Copy</button><button data-pick="${t.i}" aria-pressed="${picked.includes(t.id)}">${picked.includes(t.id) ? 'Remove from brief' : 'Add to brief'}</button></div></article>`,
-      )
+      .map((t) => {
+        const src = t.source
+          ? ` · Source: <a href="${esc(t.source.url)}" target="_blank" rel="noopener noreferrer">${esc(t.source.title)}</a>`
+          : '';
+        return `<article><div><h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”</p><p class="dim">${esc(t.title)}${src}</p><div class="demo" data-demo="${t.i}"></div></div><div class="ask"><p>${esc(t.ask)}</p><button data-copy="${t.i}">Copy</button><button data-pick="${t.i}" aria-pressed="${picked.includes(t.id)}">${picked.includes(t.id) ? 'Remove from brief' : 'Add to brief'}</button></div></article>`;
+      })
       .join('');
     for (const host of document.querySelectorAll('[data-demo]'))
       window.showDemo(host, T[host.dataset.demo]);

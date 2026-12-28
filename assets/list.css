@@ -136,6 +136,9 @@ article p {
   color: var(--dim);
   font-size: 14px;
 }
+article a {
+  color: var(--mark);
+}
 .ask {
   background: var(--soft);
   border-radius: 6px;
