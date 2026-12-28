@@ -903,3 +903,28 @@ travel-hospitality/Concierge | Concierge | https://en.wikipedia.org/wiki/Concier
 travel-hospitality/All-inclusive / half board | All-inclusive resort | https://en.wikipedia.org/wiki/All-inclusive_resort
 travel-hospitality/Ground handler (DMC) | Destination management | https://en.wikipedia.org/wiki/Destination_management
 travel-hospitality/Sustainable tourism | Sustainable tourism | https://en.wikipedia.org/wiki/Sustainable_tourism
+vibecoding/MVP | Minimum viable product | https://en.wikipedia.org/wiki/Minimum_viable_product
+vibecoding/Scope | Scope (project management) | https://en.wikipedia.org/wiki/Scope_(project_management)
+vibecoding/User story | User story | https://en.wikipedia.org/wiki/User_story
+vibecoding/PRD | Product requirements document | https://en.wikipedia.org/wiki/Product_requirements_document
+vibecoding/Spec | Software requirements specification | https://en.wikipedia.org/wiki/Software_requirements_specification
+vibecoding/Edge case | Edge case | https://en.wikipedia.org/wiki/Edge_case
+vibecoding/Happy path | Happy path | https://en.wikipedia.org/wiki/Happy_path
+vibecoding/Trade-off | Trade-off | https://en.wikipedia.org/wiki/Trade-off
+vibecoding/Prompt | Prompt engineering | https://en.wikipedia.org/wiki/Prompt_engineering
+vibecoding/Context window | Machine Learning Glossary: Generative AI (Google for Developers) | https://developers.google.com/machine-learning/glossary/generative
+vibecoding/Few-shot examples | Machine Learning Glossary: Generative AI (Google for Developers) | https://developers.google.com/machine-learning/glossary/generative
+vibecoding/Hallucination | Hallucination (artificial intelligence) | https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
+vibecoding/CLAUDE.md | How Claude remembers your project (Claude Code Docs) | https://code.claude.com/docs/en/memory
+vibecoding/Skill | Extend Claude with skills (Claude Code Docs) | https://code.claude.com/docs/en/skills
+vibecoding/Subagent | Create custom subagents (Claude Code Docs) | https://code.claude.com/docs/en/sub-agents
+vibecoding/MCP server | Model Context Protocol | https://en.wikipedia.org/wiki/Model_Context_Protocol
+vibecoding/Hook | Automate actions with hooks (Claude Code Docs) | https://code.claude.com/docs/en/hooks-guide
+vibecoding/Scaffold | Scaffold (programming) | https://en.wikipedia.org/wiki/Scaffold_(programming)
+vibecoding/Boilerplate | Boilerplate code | https://en.wikipedia.org/wiki/Boilerplate_code
+vibecoding/Refactor | Code refactoring | https://en.wikipedia.org/wiki/Code_refactoring
+vibecoding/Codebase conventions | Coding conventions | https://en.wikipedia.org/wiki/Coding_conventions
+vibecoding/Diff | Diff | https://en.wikipedia.org/wiki/Diff
+vibecoding/Regression | Software regression | https://en.wikipedia.org/wiki/Software_regression
+vibecoding/Technical debt | Technical debt | https://en.wikipedia.org/wiki/Technical_debt
+vibecoding/Hardcoded | Hard coding | https://en.wikipedia.org/wiki/Hard_coding
