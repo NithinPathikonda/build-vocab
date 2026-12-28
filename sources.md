@@ -753,3 +753,49 @@ real-estate/Easement | Easement | https://en.wikipedia.org/wiki/Easement
 real-estate/HOA | Homeowner association | https://en.wikipedia.org/wiki/Homeowner_association
 real-estate/Staging | Home staging | https://en.wikipedia.org/wiki/Home_staging
 real-estate/Virtual tour | Virtual tour | https://en.wikipedia.org/wiki/Virtual_tour
+science-research/Research question | Research question | https://en.wikipedia.org/wiki/Research_question
+science-research/Null hypothesis | Statistical hypothesis test | https://en.wikipedia.org/wiki/Statistical_hypothesis_test
+science-research/Independent / dependent variable | Dependent and independent variables | https://en.wikipedia.org/wiki/Dependent_and_independent_variables
+science-research/Control group | Treatment and control groups | https://en.wikipedia.org/wiki/Treatment_and_control_groups
+science-research/Controlled variable | Control variable | https://en.wikipedia.org/wiki/Control_variable
+science-research/Randomization | Randomization | https://en.wikipedia.org/wiki/Randomization
+science-research/Double-blind | Blinded experiment | https://en.wikipedia.org/wiki/Blinded_experiment
+science-research/Placebo effect | Placebo | https://en.wikipedia.org/wiki/Placebo
+science-research/Replication | Reproducibility | https://en.wikipedia.org/wiki/Reproducibility
+science-research/Falsifiable | Falsifiability | https://en.wikipedia.org/wiki/Falsifiability
+science-research/Pilot study | Pilot experiment | https://en.wikipedia.org/wiki/Pilot_experiment
+science-research/Observational study | Observational study | https://en.wikipedia.org/wiki/Observational_study
+science-research/Longitudinal study | Longitudinal study | https://en.wikipedia.org/wiki/Longitudinal_study
+science-research/Qualitative / quantitative | Quantitative research | https://en.wikipedia.org/wiki/Quantitative_research
+science-research/P-value | P-value | https://en.wikipedia.org/wiki/P-value
+science-research/Effect size | Effect size | https://en.wikipedia.org/wiki/Effect_size
+science-research/Statistical power | Power (statistics) | https://en.wikipedia.org/wiki/Power_(statistics)
+science-research/Error bars | Error bar | https://en.wikipedia.org/wiki/Error_bar
+science-research/Accuracy vs precision | Accuracy and precision | https://en.wikipedia.org/wiki/Accuracy_and_precision
+science-research/Systematic / random error | Observational error | https://en.wikipedia.org/wiki/Observational_error
+science-research/Significant figures | Significant figures | https://en.wikipedia.org/wiki/Significant_figures
+science-research/P-hacking | Data dredging | https://en.wikipedia.org/wiki/Data_dredging
+science-research/Publication bias | Publication bias | https://en.wikipedia.org/wiki/Publication_bias
+science-research/Meta-analysis | Meta-analysis | https://en.wikipedia.org/wiki/Meta-analysis
+science-research/Literature review | Literature review | https://en.wikipedia.org/wiki/Literature_review
+science-research/Systematic review | Systematic review | https://en.wikipedia.org/wiki/Systematic_review
+science-research/Primary source | Primary source | https://en.wikipedia.org/wiki/Primary_source
+science-research/Peer review | Peer review | https://en.wikipedia.org/wiki/Peer_review
+science-research/Preprint | Preprint | https://en.wikipedia.org/wiki/Preprint
+science-research/Abstract | Abstract (summary) | https://en.wikipedia.org/wiki/Abstract_(summary)
+science-research/Methodology | Methodology | https://en.wikipedia.org/wiki/Methodology
+science-research/Citation style | Citation | https://en.wikipedia.org/wiki/Citation
+science-research/DOI | Digital object identifier | https://en.wikipedia.org/wiki/Digital_object_identifier
+science-research/Conflict of interest | Conflict of interest | https://en.wikipedia.org/wiki/Conflict_of_interest
+science-research/Informed consent | Informed consent | https://en.wikipedia.org/wiki/Informed_consent
+science-research/Ethics approval (IRB) | Institutional review board | https://en.wikipedia.org/wiki/Institutional_review_board
+science-research/Reproducible analysis | Reproducibility | https://en.wikipedia.org/wiki/Reproducibility
+science-research/Model | Scientific modelling | https://en.wikipedia.org/wiki/Scientific_modelling
+science-research/Simulation | Computer simulation | https://en.wikipedia.org/wiki/Computer_simulation
+science-research/Order of magnitude | Order of magnitude | https://en.wikipedia.org/wiki/Order_of_magnitude
+science-research/Fermi estimate | Fermi problem | https://en.wikipedia.org/wiki/Fermi_problem
+science-research/Equilibrium | Dynamic equilibrium | https://en.wikipedia.org/wiki/Dynamic_equilibrium
+science-research/Feedback loop | Feedback | https://en.wikipedia.org/wiki/Feedback
+science-research/Half-life | Half-life | https://en.wikipedia.org/wiki/Half-life
+science-research/Catalyst | Catalysis | https://en.wikipedia.org/wiki/Catalysis
+science-research/Dimensional analysis | Dimensional analysis | https://en.wikipedia.org/wiki/Dimensional_analysis
