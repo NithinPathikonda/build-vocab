@@ -565,3 +565,29 @@ hardware-iot-robotics/Closed-loop control | Closed-loop controller | https://en.
 hardware-iot-robotics/Odometry | Odometry | https://en.wikipedia.org/wiki/Odometry
 hardware-iot-robotics/SLAM | Simultaneous localization and mapping | https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
 hardware-iot-robotics/Sensor fusion | Sensor fusion | https://en.wikipedia.org/wiki/Sensor_fusion
+health-fitness/Progressive overload | Progressive overload | https://en.wikipedia.org/wiki/Progressive_overload
+health-fitness/1RM | One-repetition maximum | https://en.wikipedia.org/wiki/One-repetition_maximum
+health-fitness/RPE | Rating of perceived exertion | https://en.wikipedia.org/wiki/Rating_of_perceived_exertion
+health-fitness/Hypertrophy | Muscle hypertrophy | https://en.wikipedia.org/wiki/Muscle_hypertrophy
+health-fitness/Periodization | Sports periodization | https://en.wikipedia.org/wiki/Sports_periodization
+health-fitness/HIIT | High-intensity interval training | https://en.wikipedia.org/wiki/High-intensity_interval_training
+health-fitness/VO2 max | VO2 max | https://en.wikipedia.org/wiki/VO2_max
+health-fitness/Calorie deficit / surplus | Caloric deficit | https://en.wikipedia.org/wiki/Caloric_deficit
+health-fitness/TDEE | Energy expenditure | https://en.wikipedia.org/wiki/Energy_expenditure
+health-fitness/BMR | Basal metabolic rate | https://en.wikipedia.org/wiki/Basal_metabolic_rate
+health-fitness/BMI | Body mass index | https://en.wikipedia.org/wiki/Body_mass_index
+health-fitness/Micronutrients | Micronutrient | https://en.wikipedia.org/wiki/Micronutrient
+health-fitness/Glycemic index | Glycemic index | https://en.wikipedia.org/wiki/Glycemic_index
+health-fitness/Sleep hygiene | Sleep hygiene | https://en.wikipedia.org/wiki/Sleep_hygiene
+health-fitness/Circadian rhythm | Circadian rhythm | https://en.wikipedia.org/wiki/Circadian_rhythm
+health-fitness/Vital signs | Vital signs | https://en.wikipedia.org/wiki/Vital_signs
+health-fitness/Chronic / acute | Chronic condition | https://en.wikipedia.org/wiki/Chronic_condition
+health-fitness/Contraindication | Contraindication | https://en.wikipedia.org/wiki/Contraindication
+health-fitness/Dosage | Dose (biochemistry) | https://en.wikipedia.org/wiki/Dose_(biochemistry)
+health-fitness/Adherence | Patient adherence | https://en.wikipedia.org/wiki/Patient_adherence
+health-fitness/Triage | Triage | https://en.wikipedia.org/wiki/Triage
+health-fitness/Telehealth | Telehealth | https://en.wikipedia.org/wiki/Telehealth
+health-fitness/EHR | Electronic health record | https://en.wikipedia.org/wiki/Electronic_health_record
+health-fitness/FHIR | Fast Healthcare Interoperability Resources | https://en.wikipedia.org/wiki/Fast_Healthcare_Interoperability_Resources
+health-fitness/HIPAA | Health Insurance Portability and Accountability Act | https://en.wikipedia.org/wiki/Health_Insurance_Portability_and_Accountability_Act
+health-fitness/Evidence-based | Evidence-based medicine | https://en.wikipedia.org/wiki/Evidence-based_medicine
