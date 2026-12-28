@@ -105,11 +105,22 @@
   $('copyall').onclick = (e) =>
     copy(
       e.target,
-      'Use these terms in what we build. The examples show how each is used, so adapt them to my project.\n\n' +
+      [
+        'My idea: <describe it in a sentence>',
+        '',
+        'Below is a private checklist of ideas I want you to keep in mind while building. Use it to make better decisions, not as a list of features. The examples show how each idea is used, so adapt them to my project.',
+        '',
+        '- Start from what the person using it came to do, and put that first.',
+        '- Use only the items that change the result here. Skip the rest without mentioning them.',
+        '- Never show these terms or your planning to the people who will use it. Everything they see is in everyday words.',
+        '- Think about what usually goes wrong for real people and handle it.',
+        '- Keep the first version small and finished. Suggest a default for each choice, and ask me only when a wrong guess would be costly.',
+        '',
         picked
           .map((id) => T.find((t) => t.id === id))
           .map((t) => `- ${t.term}: ${t.means}. Example: ${t.ask}`)
           .join('\n'),
+      ].join('\n'),
     );
   $('clear').onclick = () => {
     picked = [];
