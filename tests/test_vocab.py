@@ -33,6 +33,24 @@ LOOKUPS = {
     "SEO": "SEO",
 }
 
+# Ideas without a ready blueprint, then two that have one and two with too little to go on.
+IDEAS = [
+    "recipe sharing app for families",
+    "board game about trading",
+    "budget planner for students",
+    "rental apartment finder",
+    "crypto wallet for beginners",
+    "novel writing helper",
+    "escape room puzzle game",
+    "invoice generator for freelancers",
+    "AI  resume screener",
+    "plant watering reminder",
+    "a clothing brand website",
+    "meditation podcast app",
+    "zzz",
+    "",
+]
+
 
 @pytest.fixture(scope="module")
 def real() -> vocab.Vocabulary:
@@ -187,6 +205,54 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         check=True,
     )
     expected = [[f"{t.field}/{t.term}" for t in vocab.find(real.terms, q)[:10]] for q in queries]
+    assert json.loads(result.stdout) == expected
+
+
+def test_draft_is_grouped_into_stages(real: vocab.Vocabulary) -> None:
+    idea = "recipe sharing app for families"
+    assert vocab.find_blueprint(real.blueprints, idea) is None
+    draft = vocab.draft_blueprint(real.terms, real.links, idea)
+    assert draft is not None
+    assert draft.name == f"Draft: {idea}"
+    assert "Recipe scaling" in {real.terms[p].term for s in draft.stages for p in s.terms}
+    names = [stage.name for stage in draft.stages]
+    assert names == [name for name in vocab.STAGES if name in names]
+    assert all(0 < len(stage.terms) <= vocab.STAGE_SIZE for stage in draft.stages)
+    assert vocab.draft_blueprint(real.terms, real.links, "zzz") is None
+
+
+def test_draft_stages_name_real_fields(real: vocab.Vocabulary) -> None:
+    known = {t.field for t in real.terms} | {f"{t.field}/{t.section}" for t in real.terms}
+    assert set(vocab.FIELD_STAGES) <= known
+    assert set(vocab.FIELD_STAGES.values()) <= set(vocab.STAGES)
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
+def test_pages_and_terminal_draft_the_same(real: vocab.Vocabulary) -> None:
+    script = """
+      const fs = require('fs'), window = {};
+      for (const file of process.argv.slice(1, 3)) eval(fs.readFileSync(file, 'utf8'));
+      const both = (idea) => {
+        const fit = window.searchTerms.blueprints(idea)[0], draft = window.searchTerms.draft(idea);
+        return [fit ? fit.name : null, draft && { name: draft.name, stages: draft.stages }];
+      };
+      console.log(JSON.stringify(JSON.parse(process.argv[3]).map(both)));
+    """
+    files = [str(vocab.ROOT / "assets" / name) for name in ("terms.js", "search.js")]
+    result = subprocess.run(
+        ["node", "-e", script, *files, json.dumps(IDEAS)],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    expected = []
+    for idea in IDEAS:
+        fit = vocab.find_blueprint(real.blueprints, idea)
+        draft = vocab.draft_blueprint(real.terms, real.links, idea)
+        stages = [{"name": s.name, "terms": s.terms} for s in draft.stages] if draft else []
+        expected.append(
+            [fit.name if fit else None, {"name": draft.name, "stages": stages} if draft else None]
+        )
     assert json.loads(result.stdout) == expected
 
 

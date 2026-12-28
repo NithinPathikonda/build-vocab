@@ -260,7 +260,7 @@ ${
     lit = [];
     const n = b.stages.length;
     b.stages.forEach((s, k) => {
-      const y = -0.72 + (1.44 * k) / (n - 1),
+      const y = -0.72 + (1.44 * k) / Math.max(1, n - 1),
         r = 0.4 + 0.2 * Math.sin((Math.PI * (k + 0.5)) / n);
       rings.push([y, r, 0, s.name]);
       s.terms.forEach((i, j) => {
@@ -273,7 +273,7 @@ ${
     L.forEach(([x, , y]) => {
       if (ids.includes(x) && ids.includes(y)) lit.push([x, y]);
     });
-    panel(`<h2>${esc(b.name)}</h2><p>${ids.length} terms in ${n} stages, in the order you'll need them.</p><div class="act"><button class="main" data-copy="plan">Copy the full brief</button></div>
+    panel(`<h2>${esc(b.name)}</h2><p>${ids.length} terms in ${n} ${n === 1 ? 'stage' : 'stages'}, in the order you'll need them.${b.idea ? " This is a rough draft made from your words, so skip what doesn't apply." : ''}</p><div class="act"><button class="main" data-copy="plan">Copy the full brief</button></div>
 ${b.stages.map((s) => `<h3>${esc(s.name)}</h3>${s.terms.map((i) => `<button class="row" data-go="${i}"><b>${esc(T[i].term)}</b><small>${esc(T[i].means)}</small></button>`).join('')}`).join('')}`);
     if (push) go('build-' + slug(b.name));
   }
@@ -336,7 +336,7 @@ ${steps
     const h = location.hash.slice(1);
     if (h === lastHash) return;
     lastHash = h;
-    const b = B.find((x) => 'build-' + slug(x.name) === h),
+    const b = [...B, plan, draft].find((x) => x && 'build-' + slug(x.name) === h),
       t = T.find((x) => x.slug === h);
     b ? build(b, false) : t ? open(t.i, false) : mode !== 'all' && close();
   }
@@ -721,6 +721,7 @@ ${steps
     { passive: false },
   );
   const q = $('q');
+  let draft = null;
   q.oninput = () => {
     const s = q.value.trim();
     if (!s) {
@@ -731,6 +732,7 @@ ${steps
       ts = searchTerms(s)
         .filter((t) => t.i !== from)
         .slice(0, 6);
+    draft = from >= 0 || bs.length ? null : searchTerms.draft(s);
     $('hits').innerHTML =
       bs
         .map(
@@ -742,7 +744,10 @@ ${steps
           .map(
             (t) => `<button data-t="${t.i}">${esc(t.term)}<small>${esc(t.means)}</small></button>`,
           )
-          .join('') || '<button disabled>No match. Try other everyday words.</button>';
+          .join('') +
+        (draft
+          ? `<button data-d><span class="bp">${esc(draft.name)}</span><small>No ready blueprint fits. Start from a rough one.</small></button>`
+          : '') || '<button disabled>No match. Try other everyday words.</button>';
   };
   q.onkeydown = (e) => {
     const b = $('hits').querySelector('button:not(:disabled)');
@@ -764,7 +769,9 @@ ${steps
     if (!b) return;
     q.value = '';
     $('hits').innerHTML = '';
-    b.dataset.b ? build(B[b.dataset.b]) : b.dataset.t && open(+b.dataset.t);
+    if ('d' in b.dataset) build(draft);
+    else if (b.dataset.b) build(B[b.dataset.b]);
+    else if (b.dataset.t) open(+b.dataset.t);
     status();
   };
   $('builds').insertAdjacentHTML(
@@ -783,10 +790,11 @@ ${steps
   }
   const brief = (b) =>
     [
-      `Help me build: ${b.name}`,
-      'My idea: <describe it in a sentence>',
+      `Help me build: ${b.idea || b.name}`,
+      `My idea: ${b.idea || '<describe it in a sentence>'}`,
       '',
       'Below is a private checklist of what professionals think about for this kind of project. Use it to make better decisions, not as a list of features.',
+      ...(b.idea ? ['It is a rough draft matched by keywords, so some items may not belong.'] : []),
       '',
       '- Start from what the person using it came to do, and put that first.',
       '- Use only the items that change the result here. Skip the rest without mentioning them.',

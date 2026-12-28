@@ -46,6 +46,85 @@ STOP_WORDS = frozenset(
     ).split()
 )
 
+# Drafting a blueprint. Keep all of this in step with assets/search.js too.
+GENERIC_WORDS = frozenset(
+    (
+        "app application website web site page online digital tool platform software system "
+        "service program project idea build create new simple small good best about where who "
+        "people person user find finder help helper let make run start own local"
+    ).split()
+)
+"""Words that say little about what an idea is for."""
+STAGES = ("Decide", "Design", "Build", "Launch", "Grow")
+STAGE_SIZE = 4
+SMALLEST_DRAFT = 4
+"""A draft with fewer terms than this isn't worth showing."""
+DRAFT_WEIGHTS = {"term": 6, "said": 4, "means": 1}
+CLOSE_PREFIX = 4
+CLOSE_ENDING = 3
+SEEDS = 12
+LINK_STEPS = 3
+FIELD_CUT = 0.6
+"""A field must match at least this share as well as the best field."""
+SEED_CUT = 0.45
+"""A term must score at least this share of the best match to start a draft."""
+LINK_SHARE = 0.5
+"""How much of a term's score passes to the terms linked to it."""
+FIELD_STAGES = {
+    "3d-motion-graphics": "Design",
+    "ai-ml": "Build",
+    "automation-integration": "Build",
+    "backend-api": "Build",
+    "business-startup": "Decide",
+    "business-startup/Metrics": "Grow",
+    "business-startup/Operations": "Launch",
+    "crypto-web3": "Build",
+    "data-analytics": "Build",
+    "data-analytics/Presenting": "Design",
+    "databases": "Build",
+    "design-ui-ux": "Design",
+    "devops-cloud": "Launch",
+    "devops-cloud/Git and code flow": "Build",
+    "ecommerce-payments": "Build",
+    "ecommerce-payments/Store": "Design",
+    "education-learning": "Build",
+    "education-learning/Designing a course": "Design",
+    "finance-accounting": "Build",
+    "finance-accounting/Planning": "Decide",
+    "food-cooking": "Build",
+    "food-cooking/Restaurants": "Launch",
+    "gaming": "Build",
+    "gaming/Business and player terms": "Grow",
+    "gaming/Design": "Design",
+    "gaming/Genres": "Decide",
+    "hardware-iot-robotics": "Build",
+    "health-fitness": "Build",
+    "hr-hiring-careers": "Launch",
+    "law-contracts": "Decide",
+    "marketing-growth": "Grow",
+    "mobile": "Build",
+    "mobile/Interface": "Design",
+    "mobile/Releasing": "Launch",
+    "product-project": "Decide",
+    "real-estate": "Decide",
+    "science-research": "Decide",
+    "security-privacy": "Launch",
+    "stocks-investing": "Build",
+    "stocks-investing/Risk and performance": "Decide",
+    "testing-debugging": "Launch",
+    "travel-hospitality": "Build",
+    "travel-hospitality/Planning a trip": "Design",
+    "travel-hospitality/Running a stay or tour": "Grow",
+    "vibecoding": "Build",
+    "vibecoding/Describing what you want": "Decide",
+    "video-audio-photo": "Build",
+    "video-audio-photo/Camera and photo": "Design",
+    "web-frontend": "Build",
+    "web-frontend/Page parts": "Design",
+    "writing-content": "Design",
+}
+"""The stage each field belongs to. "field/Section" overrides the whole field."""
+
 
 @dataclass(frozen=True)
 class Term:
@@ -316,16 +395,100 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
     return [term for _, term in sorted(ranked, key=lambda pair: -pair[0])]
 
 
+def idea_words(idea: str) -> list[str]:
+    """Return the words that say what an idea is about, once each, in order."""
+    kept = [word for word in words(idea) if word not in STOP_WORDS]
+    return list(dict.fromkeys([word for word in kept if word not in GENERIC_WORDS] or kept))
+
+
 def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
-    """Return the blueprint that shares the most words with an idea, if any does."""
-    wanted = {word for word in words(idea) if word not in STOP_WORDS}
+    """Return the blueprint that shares at least half of an idea's words, if any does."""
+    wanted = idea_words(idea)
 
     def score(blueprint: Blueprint) -> int:
         have = words(f"{blueprint.name} {blueprint.also}")
         return sum(any(matches(query, word) for word in have) for query in wanted)
 
     best = max(blueprints, key=score, default=None)
-    return best if best and score(best) else None
+    return best if best and score(best) and score(best) * 2 >= len(wanted) else None
+
+
+def matches_closely(query: str, word: str) -> bool:
+    """Tell whether two words are the same or differ only by a short ending, as rent and rental."""
+    short, long = sorted((query, word), key=len)
+    return short == long or (
+        len(short) >= CLOSE_PREFIX
+        and len(long) - len(short) <= CLOSE_ENDING
+        and long[: len(short)] == short
+    )
+
+
+def draft_scores(terms: list[Term], wanted: list[str]) -> list[int]:
+    """Score every term against an idea, weighing words as find() does but matching them closely.
+
+    Scores are whole thousandths, so Python and JavaScript break ties the same way.
+    """
+    columns = [
+        [(w, words(getattr(term, key))) for key, w in DRAFT_WEIGHTS.items()] for term in terms
+    ]
+    scores = [0.0] * len(terms)
+    for word in wanted:
+        found = [
+            max(w if any(matches_closely(word, x) for x in cell) else 0 for w, cell in row)
+            for row in columns
+        ]
+        rarity = math.log(1 + len(terms) / (1 + sum(map(bool, found))))
+        scores = [score + hit * rarity for score, hit in zip(scores, found, strict=True)]
+    return [math.floor(score * 1000 + 0.5) for score in scores]
+
+
+def draft_seeds(terms: list[Term], scores: list[int]) -> list[int]:
+    """Return the best matches, leaving out weak ones and fields the idea barely touches."""
+    ranked = [p for p in sorted(range(len(terms)), key=lambda p: -scores[p]) if scores[p]]
+    by_field: dict[str, list[int]] = {}
+    for p in ranked:
+        by_field.setdefault(terms[p].field, []).append(scores[p])
+    strength = {name: sum(found[:3]) for name, found in by_field.items()}
+    strongest = max(strength.values(), default=0)
+    return [
+        p
+        for p in ranked
+        if scores[p] >= scores[ranked[0]] * SEED_CUT
+        and strength[terms[p].field] >= strongest * FIELD_CUT
+    ][:SEEDS]
+
+
+def draft_blueprint(terms: list[Term], links: list[Link], idea: str) -> Blueprint | None:
+    """Build a blueprint from the terms that fit an idea and the terms linked to them.
+
+    Returns None when too little fits to be useful.
+    """
+    scores = draft_scores(terms, idea_words(idea))
+    total = {p: float(scores[p]) for p in draft_seeds(terms, scores)}
+    reached = dict(total)
+    for _ in range(LINK_STEPS):
+        step: dict[int, float] = {}
+        for link in links:
+            for near, far in ((link.source, link.target), (link.target, link.source)):
+                if near in reached and far not in total:
+                    step[far] = step.get(far, 0.0) + reached[near] * LINK_SHARE
+        total |= step
+        reached = step
+    order = sorted(total, key=lambda p: (-total[p], p))
+    stages = [
+        Stage(name, [p for p in order if stage_of(terms[p]) == name][:STAGE_SIZE])
+        for name in STAGES
+    ]
+    stages = [stage for stage in stages if stage.terms]
+    if sum(len(stage.terms) for stage in stages) < SMALLEST_DRAFT:
+        return None
+    return Blueprint(f"Draft: {' '.join(idea.split())}", stages=stages)
+
+
+def stage_of(term: Term) -> str:
+    """Return the draft stage a term belongs to."""
+    whole = FIELD_STAGES.get(term.field, "Build")
+    return FIELD_STAGES.get(f"{term.field}/{term.section}", whole)
 
 
 # ---- Building the data file for the pages
@@ -382,6 +545,10 @@ def command_connect(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
 def command_blueprint(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the blueprint that fits an idea, or list them all."""
     best = find_blueprint(vocabulary.blueprints, " ".join(args.query))
+    if not best:
+        best = draft_blueprint(vocabulary.terms, vocabulary.links, " ".join(args.query))
+        if best:
+            print("No ready blueprint fits, so this is a rough draft. Skip what doesn't apply.\n")
     if not best:
         print("Blueprints: " + ", ".join(blueprint.name for blueprint in vocabulary.blueprints))
         return
