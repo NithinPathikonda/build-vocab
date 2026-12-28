@@ -214,3 +214,30 @@ security-privacy/MIT license | MIT License | https://en.wikipedia.org/wiki/MIT_L
 security-privacy/Copyleft | Copyleft | https://en.wikipedia.org/wiki/Copyleft
 security-privacy/NDA | Non-disclosure agreement | https://en.wikipedia.org/wiki/Non-disclosure_agreement
 security-privacy/Indemnity | Indemnity | https://en.wikipedia.org/wiki/Indemnity
+3d-motion-graphics/Mesh | Polygon mesh | https://en.wikipedia.org/wiki/Polygon_mesh
+3d-motion-graphics/Low-poly | Low poly | https://en.wikipedia.org/wiki/Low_poly
+3d-motion-graphics/UV mapping | UV mapping | https://en.wikipedia.org/wiki/UV_mapping
+3d-motion-graphics/Texture | Texture mapping | https://en.wikipedia.org/wiki/Texture_mapping
+3d-motion-graphics/Normal map | Normal mapping | https://en.wikipedia.org/wiki/Normal_mapping
+3d-motion-graphics/PBR material | Physically based rendering | https://en.wikipedia.org/wiki/Physically_based_rendering
+3d-motion-graphics/Shader | Shader | https://en.wikipedia.org/wiki/Shader
+3d-motion-graphics/Rigging | Skeletal animation | https://en.wikipedia.org/wiki/Skeletal_animation
+3d-motion-graphics/Keyframe | Key frame | https://en.wikipedia.org/wiki/Key_frame
+3d-motion-graphics/Inverse kinematics | Inverse kinematics | https://en.wikipedia.org/wiki/Inverse_kinematics
+3d-motion-graphics/Ray tracing | Ray tracing (graphics) | https://en.wikipedia.org/wiki/Ray_tracing_(graphics)
+3d-motion-graphics/Ambient occlusion | Ambient occlusion | https://en.wikipedia.org/wiki/Ambient_occlusion
+3d-motion-graphics/Global illumination | Global illumination | https://en.wikipedia.org/wiki/Global_illumination
+3d-motion-graphics/Three-point lighting | Three-point lighting | https://en.wikipedia.org/wiki/Three-point_lighting
+3d-motion-graphics/LOD | Level of detail (computer graphics) | https://en.wikipedia.org/wiki/Level_of_detail_(computer_graphics)
+3d-motion-graphics/WebGL / Three.js | WebGL | https://en.wikipedia.org/wiki/WebGL
+3d-motion-graphics/Field of view | Field of view | https://en.wikipedia.org/wiki/Field_of_view
+3d-motion-graphics/Easing | CSS easing functions (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Easing_functions
+3d-motion-graphics/Transition | CSS transitions (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions
+3d-motion-graphics/Anticipation | Anticipation (animation) | https://en.wikipedia.org/wiki/Anticipation_(animation)
+3d-motion-graphics/Squash and stretch | Squash and stretch | https://en.wikipedia.org/wiki/Squash_and_stretch
+3d-motion-graphics/Scroll-triggered animation | Using CSS scroll-triggered animations (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animation_triggers/Using_scroll-triggered_animations
+3d-motion-graphics/Lottie | Lottie (file format) | https://en.wikipedia.org/wiki/Lottie_(file_format)
+3d-motion-graphics/Morphing | Morphing | https://en.wikipedia.org/wiki/Morphing
+3d-motion-graphics/Reduced motion | prefers-reduced-motion CSS media feature (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+3d-motion-graphics/SVG | SVG | https://en.wikipedia.org/wiki/SVG
+3d-motion-graphics/Particle system | Particle system | https://en.wikipedia.org/wiki/Particle_system
