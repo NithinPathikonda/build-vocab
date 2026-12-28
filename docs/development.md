@@ -2,10 +2,10 @@
 
 ## Set up
 
-You need Python 3.10 or later. Node.js is optional, and lets the test that compares the two searches run.
+You need Python 3.15 or later. Node.js is optional, and lets the test that compares the two searches run.
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
+python3.15 -m venv .venv && source .venv/bin/activate
 ```
 
 ```bash

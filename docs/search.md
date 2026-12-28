@@ -17,4 +17,4 @@ Usually the content needs fixing, not the code. Change what you might say in tha
 
 ## Limits
 
-Search doesn't understand meaning. "My buyers vanish" won't find Churn, because no words match.
+Search doesn't understand meaning. "My buyers vanish" won't find Churn, because no words match. For a project or a domain with thin coverage, read the matching files in `fields/` and follow [finding words](finding-words.md).

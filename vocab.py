@@ -4,12 +4,12 @@
 The Markdown tables in fields/, links.md, blueprints.md and sources.md are the only sources.
 assets/terms.js is generated from them.
 
-    python3 vocab.py find "box that pops up over the page"
-    python3 vocab.py find "lag" --field gaming
-    python3 vocab.py connect "churn"            what a term is linked to, and how
-    python3 vocab.py blueprint "online store"   the terms for building something, by stage
-    python3 vocab.py fields
-    python3 vocab.py build                      check every entry, then regenerate terms.js
+    python3.15 vocab.py find "box that pops up over the page"
+    python3.15 vocab.py find "lag" --field gaming
+    python3.15 vocab.py connect "churn"            what a term is linked to, and how
+    python3.15 vocab.py blueprint "online store"   the terms for building something, by stage
+    python3.15 vocab.py fields
+    python3.15 vocab.py build                      check every entry, then regenerate terms.js
 """
 
 from __future__ import annotations
@@ -24,6 +24,17 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import urlparse
 
+MIN_PYTHON = (3, 15)
+
+
+def check_python_version(version: tuple[int, ...] = sys.version_info) -> None:
+    """Exit with a clear message when run on Python older than 3.15."""
+    if version < MIN_PYTHON:
+        sys.exit("Build Vocab needs Python 3.15 or later. Run it with python3.15.")
+
+
+check_python_version()
+
 ROOT = Path(__file__).resolve().parent
 OUTPUT = Path("assets") / "terms.js"
 
@@ -33,7 +44,7 @@ SOURCE_COLUMNS = 3
 GENERAL_WORDS = frozenset(
     (
         "app application website web site online tool software platform page product project "
-        "service system digital simple new build"
+        "service system digital simple new build ai generated generator design plan planner"
     ).split()
 )
 """Words that say nothing about which project someone means. Same list as in assets/search.js."""

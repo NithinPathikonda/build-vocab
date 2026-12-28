@@ -44,18 +44,18 @@ git clone https://github.com/NithinPathikonda/build-vocab.git ~/.gemini/config/s
 
 ## Use it in a terminal
 
-Needs Python 3 only.
+Needs Python 3.15 only.
 
 ```bash
-python3 vocab.py find "box that pops up over the page"
+python3.15 vocab.py find "box that pops up over the page"
 ```
 
 ```bash
-python3 vocab.py connect "churn"
+python3.15 vocab.py connect "churn"
 ```
 
 ```bash
-python3 vocab.py blueprint "clothing brand"
+python3.15 vocab.py blueprint "clothing brand"
 ```
 
 ## Fields
@@ -105,6 +105,6 @@ This is for the owner and invited contributors. Have an idea for a term? Open an
 - **A connection:** add a row to `links.md`. It has to read as a true sentence, left to right.
 - **A blueprint:** add a section to `blueprints.md`.
 
-Setup, checks and commit rules are in the [docs](docs/README.md). AI agents should read [AGENTS.md](AGENTS.md) first.
+Setup, checks and commit rules are in the [docs](docs/README.md). Starting a project in a domain not covered here? Follow [finding words](docs/finding-words.md). AI agents should read [AGENTS.md](AGENTS.md) first.
 
 The health, property, stocks, finance, crypto and legal entries explain vocabulary. They are not advice.
