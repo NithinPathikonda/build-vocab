@@ -470,3 +470,25 @@ finance-accounting/Amortization schedule | Amortization schedule | https://en.wi
 finance-accounting/APR / APY | Annual percentage rate | https://en.wikipedia.org/wiki/Annual_percentage_rate
 finance-accounting/Emergency fund | Emergency fund | https://en.wikipedia.org/wiki/Emergency_fund
 finance-accounting/Tax deduction / credit | Tax deduction | https://en.wikipedia.org/wiki/Tax_deduction
+food-cooking/Mise en place | Mise en place | https://en.wikipedia.org/wiki/Mise_en_place
+food-cooking/Saute | Sautéing | https://en.wikipedia.org/wiki/Saut%C3%A9ing
+food-cooking/Sear | Searing | https://en.wikipedia.org/wiki/Searing
+food-cooking/Braise | Braising | https://en.wikipedia.org/wiki/Braising
+food-cooking/Blanch | Blanching (cooking) | https://en.wikipedia.org/wiki/Blanching_(cooking)
+food-cooking/Deglaze | Deglazing (cooking) | https://en.wikipedia.org/wiki/Deglazing_(cooking)
+food-cooking/Reduce | Reduction (cooking) | https://en.wikipedia.org/wiki/Reduction_(cooking)
+food-cooking/Emulsify | Emulsion | https://en.wikipedia.org/wiki/Emulsion
+food-cooking/Maillard reaction | Maillard reaction | https://en.wikipedia.org/wiki/Maillard_reaction
+food-cooking/Umami | Umami | https://en.wikipedia.org/wiki/Umami
+food-cooking/Proofing | Proofing (baking technique) | https://en.wikipedia.org/wiki/Proofing_(baking_technique)
+food-cooking/Al dente | Al dente | https://en.wikipedia.org/wiki/Al_dente
+food-cooking/Mouthfeel | Mouthfeel | https://en.wikipedia.org/wiki/Mouthfeel
+food-cooking/Baker's percentage | Baker percentage | https://en.wikipedia.org/wiki/Baker_percentage
+food-cooking/Meal prep | Meal preparation | https://en.wikipedia.org/wiki/Meal_preparation
+food-cooking/Allergen | Allergen | https://en.wikipedia.org/wiki/Allergen
+food-cooking/Food safety temperature | Cook to a Safe Minimum Internal Temperature (FoodSafety.gov) | https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+food-cooking/Shelf life | Shelf life | https://en.wikipedia.org/wiki/Shelf_life
+food-cooking/Menu engineering | Menu engineering | https://en.wikipedia.org/wiki/Menu_engineering
+food-cooking/POS system | Point of sale | https://en.wikipedia.org/wiki/Point_of_sale
+food-cooking/86'd | 86 (term) | https://en.wikipedia.org/wiki/86_(term)
+food-cooking/Ghost kitchen | Virtual restaurant | https://en.wikipedia.org/wiki/Virtual_restaurant
