@@ -209,6 +209,10 @@ IDEAS = (
     "budget tracker",
     "restaurant website",
     "sell handmade jewelry online",
+    "ai generated short movie",
+    "farming irrigation planner",
+    "game design for a horror game",
+    "designer portfolio",
 )
 
 
@@ -228,8 +232,13 @@ def test_pages_and_terminal_pick_the_same_blueprint(real: vocab.Vocabulary) -> N
         check=True,
     )
     best = [vocab.find_blueprint(real.blueprints, idea) for idea in IDEAS]
-    assert json.loads(result.stdout) == [b.name if b else None for b in best]
-    assert best[1] is None, "a general word such as 'app' isn't a fit"
+    picked = dict(zip(IDEAS, [b.name if b else None for b in best], strict=True))
+    assert json.loads(result.stdout) == list(picked.values())
+    assert picked["dog walking app"] is None, "a general word such as 'app' isn't a fit"
+    assert picked["farming irrigation planner"] is None
+    assert picked["ai generated short movie"] != "AI assistant for your documents"
+    assert picked["game design for a horror game"] is not None
+    assert picked["designer portfolio"] is not None
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")

@@ -52,7 +52,7 @@ window.searchTerms = (() => {
   }
   // Words that say nothing about which project someone means. Same list as in vocab.py.
   const GENERAL = new Set(
-    'app application website web site online tool software platform page product project service system digital simple new build'.split(
+    'app application website web site online tool software platform page product project service system digital simple new build ai generated generator design plan planner'.split(
       ' ',
     ),
   );

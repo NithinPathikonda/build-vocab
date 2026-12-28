@@ -44,7 +44,7 @@ SOURCE_COLUMNS = 3
 GENERAL_WORDS = frozenset(
     (
         "app application website web site online tool software platform page product project "
-        "service system digital simple new build"
+        "service system digital simple new build ai generated generator design plan planner"
     ).split()
 )
 """Words that say nothing about which project someone means. Same list as in assets/search.js."""
