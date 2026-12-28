@@ -1,192 +1,387 @@
 #!/usr/bin/env python3
-"""Search and build the vocabulary. fields/*.md, links.md and
-blueprints.md are the only sources; terms.js is generated from them.
+"""Search and build the vocabulary.
 
-  python3 vocab.py find "box that pops up over the page"
-  python3 vocab.py find "lag" --field gaming
-  python3 vocab.py connect "churn"          what a term is linked to, and how
-  python3 vocab.py blueprint "online store" the terms for building something, by stage
-  python3 vocab.py fields
-  python3 vocab.py build     check every entry, then regenerate terms.js for the pages
+The Markdown tables in fields/, links.md and blueprints.md are the only sources.
+assets/terms.js is generated from them.
+
+    python3 vocab.py find "box that pops up over the page"
+    python3 vocab.py find "lag" --field gaming
+    python3 vocab.py connect "churn"            what a term is linked to, and how
+    python3 vocab.py blueprint "online store"   the terms for building something, by stage
+    python3 vocab.py fields
+    python3 vocab.py build                      check every entry, then regenerate terms.js
 """
-import argparse, json, math, re, sys
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import re
+import sys
+from collections import Counter
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-WEIGHTS = (("term", 6), ("said", 5), ("means", 3), ("ask", 1))
-KEYS = ("term", "means", "said", "ask")
-STOP = set("a an and are as at be but by can do for from how i in is it its me my of on or so that the "
-           "then there this to up want was what when with you your thing something make need get over too many people".split())
+OUTPUT = Path("assets") / "terms.js"
+
+TERM_COLUMNS = 4
+LINK_COLUMNS = 3
+SHORTEST_PREFIX = 3
+"""A query word this long or longer also matches the start of a longer word."""
+
+# Keep the weights, bonuses and stop words in step with assets/search.js.
+WEIGHTS = {"term": 6, "said": 5, "means": 3, "ask": 1}
+BONUS_IN_NAME = 30
+BONUS_EXACT_NAME = 60
+BONUS_IN_SAID = 20
+STOP_WORDS = frozenset(
+    (
+        "a an and are as at be but by can do for from how i in is it its me my of on or so that "
+        "the then there this to up want was what when with you your thing something make need "
+        "get over too many people"
+    ).split()
+)
 
 
-def load():
-    terms, errors = [], []
-    for path in sorted((ROOT / "fields").glob("*.md")):
-        title = section = ""
-        seen = set()
-        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-            if line.startswith("## "):
-                section = line[3:].strip()
-            elif line.startswith("# "):
-                title = line[2:].strip()
-            elif "|" in line and not line.startswith(("---", "Term |")):
-                cells = [c.strip() for c in line.strip().strip("|").split("|")]
-                where = f"{path.name}:{n}"
-                if len(cells) != 4 or not all(cells):
-                    errors.append(f"{where}: needs 4 filled columns, found {len(cells)}")
-                    continue
-                if cells[0].lower() in seen:
-                    errors.append(f"{where}: '{cells[0]}' is already in this file")
-                seen.add(cells[0].lower())
-                entry = dict(zip(KEYS, cells))
-                entry["said"] = entry["said"].strip('"')
-                terms.append({**entry, "field": path.stem, "title": title, "section": section})
-    return terms, errors
+@dataclass(frozen=True)
+class Term:
+    """One row of a table in fields/."""
+
+    term: str
+    means: str
+    said: str
+    ask: str
+    field: str
+    title: str
+    section: str
 
 
-def names(term):
-    """Every way a link or blueprint may write a term: in full, without the brackets, or one side of a slash."""
+@dataclass(frozen=True)
+class Link:
+    """A sentence joining two terms, which are stored as positions in the term list."""
+
+    source: int
+    how: str
+    target: int
+
+
+@dataclass
+class Stage:
+    """One step of a blueprint."""
+
+    name: str
+    terms: list[int]
+
+
+@dataclass
+class Blueprint:
+    """The terms for building one kind of thing, in order."""
+
+    name: str
+    also: str = ""
+    stages: list[Stage] = field(default_factory=list)
+
+
+@dataclass
+class Vocabulary:
+    """Everything read from the Markdown files, with any problems found on the way."""
+
+    terms: list[Term]
+    links: list[Link]
+    blueprints: list[Blueprint]
+    errors: list[str]
+
+
+# ---- Reading the tables
+
+
+def split_row(line: str) -> list[str]:
+    """Return the cells of one Markdown table row."""
+    return [cell.strip() for cell in line.strip().strip("|").split("|")]
+
+
+def is_data_row(line: str) -> bool:
+    """Tell a table row from a heading, a divider or prose."""
+    return "|" in line and not line.startswith(("---", "Term |"))
+
+
+def load_field(path: Path, errors: list[str]) -> list[Term]:
+    """Read one file from fields/, adding any problem to errors."""
+    terms: list[Term] = []
+    seen: set[str] = set()
+    title = section = ""
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if line.startswith("## "):
+            section = line.removeprefix("## ").strip()
+        elif line.startswith("# "):
+            title = line.removeprefix("# ").strip()
+        elif is_data_row(line):
+            where = f"{path.name}:{number}"
+            cells = split_row(line)
+            if len(cells) != TERM_COLUMNS or not all(cells):
+                errors.append(f"{where}: needs {TERM_COLUMNS} filled columns, found {len(cells)}")
+                continue
+            name, means, said, ask = cells
+            if name.lower() in seen:
+                errors.append(f"{where}: '{name}' is already in this file")
+            seen.add(name.lower())
+            terms.append(Term(name, means, said.strip('"'), ask, path.stem, title, section))
+    return terms
+
+
+def spellings(term: str) -> set[str]:
+    """Return every way a link may write a term.
+
+    That is the full name, the name without brackets, or one side of a slash.
+    """
     bare = re.sub(r"\s*\([^)]*\)", "", term)
     return {term.lower(), bare.lower(), *(part.strip().lower() for part in bare.split(" / "))}
 
 
-def resolver(terms, errors):
-    full, loose = {}, {}
-    for i, t in enumerate(terms):
-        full.setdefault(t["term"].lower(), []).append(i)
-        for name in names(t["term"]):
-            loose.setdefault(name, []).append(i)
+class Resolver:
+    """Turns a name written in links.md or blueprints.md into a position in the term list."""
 
-    def resolve(name, where):
-        field, _, rest = name.partition("/")
-        if rest and (ROOT / "fields" / f"{field}.md").exists():
-            hits = [i for i in loose.get(rest.lower(), []) if terms[i]["field"] == field]
+    def __init__(self, terms: list[Term], errors: list[str]) -> None:
+        """Index the terms by full name and by every other accepted spelling."""
+        self.terms = terms
+        self.errors = errors
+        self.fields = {term.field for term in terms}
+        self.full: dict[str, list[int]] = {}
+        self.loose: dict[str, list[int]] = {}
+        for position, term in enumerate(terms):
+            self.full.setdefault(term.term.lower(), []).append(position)
+            for name in spellings(term.term):
+                self.loose.setdefault(name, []).append(position)
+
+    def __call__(self, name: str, where: str) -> int | None:
+        """Return the position for a name, or record a problem and return None."""
+        prefix, _, rest = name.partition("/")
+        if rest and prefix in self.fields:
+            hits = [p for p in self.loose.get(rest.lower(), []) if self.terms[p].field == prefix]
         else:
-            hits = full.get(name.lower()) or loose.get(name.lower(), [])
+            hits = self.full.get(name.lower()) or self.loose.get(name.lower(), [])
         if len(hits) == 1:
             return hits[0]
-        options = ", ".join(f'{terms[i]["field"]}/{terms[i]["term"]}' for i in hits)
-        errors.append(f"{where}: '{name}' " + (f"is in several fields, pick one: {options}" if hits else "is not in fields/"))
-    return resolve
+        if hits:
+            options = ", ".join(f"{self.terms[p].field}/{self.terms[p].term}" for p in hits)
+            self.errors.append(f"{where}: '{name}' is in several places, pick one: {options}")
+        else:
+            self.errors.append(f"{where}: '{name}' is not in fields/")
+        return None
 
 
-def load_links(terms, errors):
-    resolve, links, seen = resolver(terms, errors), [], set()
-    for n, line in enumerate((ROOT / "links.md").read_text(encoding="utf-8").splitlines(), 1):
-        if " | " not in line or line.startswith("Term |"):
+def load_links(path: Path, resolve: Resolver) -> list[Link]:
+    """Read links.md, refusing repeats and links from a term to itself."""
+    links: list[Link] = []
+    seen: set[frozenset[int]] = set()
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not is_data_row(line):
             continue
-        cells = [c.strip() for c in line.split(" | ")]
-        if len(cells) != 3 or not all(cells):
-            errors.append(f"links.md:{n}: needs 3 filled columns")
+        where = f"{path.name}:{number}"
+        cells = split_row(line)
+        if len(cells) != LINK_COLUMNS or not all(cells):
+            resolve.errors.append(f"{where}: needs {LINK_COLUMNS} filled columns")
             continue
-        a, b = resolve(cells[0], f"links.md:{n}"), resolve(cells[2], f"links.md:{n}")
-        if a is None or b is None:
+        source, target = resolve(cells[0], where), resolve(cells[2], where)
+        if source is None or target is None:
             continue
-        if a == b or frozenset((a, b)) in seen:
-            errors.append(f"links.md:{n}: repeated or points to itself")
-        seen.add(frozenset((a, b)))
-        links.append([a, cells[1], b])
+        pair = frozenset((source, target))
+        if source == target or pair in seen:
+            resolve.errors.append(f"{where}: repeats an earlier link or points to itself")
+        seen.add(pair)
+        links.append(Link(source, cells[1], target))
     return links
 
 
-def load_blueprints(terms, errors):
-    resolve, prints = resolver(terms, errors), []
-    for n, line in enumerate((ROOT / "blueprints.md").read_text(encoding="utf-8").splitlines(), 1):
-        where = f"blueprints.md:{n}"
+def load_blueprints(path: Path, resolve: Resolver) -> list[Blueprint]:
+    """Read blueprints.md: a heading, an "Also:" line, then one bullet per stage."""
+    blueprints: list[Blueprint] = []
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("## "):
-            prints.append({"name": line[3:].strip(), "also": "", "stages": []})
-        elif line.startswith("Also: "):
-            prints[-1]["also"] = line[6:].strip()
-        elif line.startswith("- "):
-            stage, _, rest = line[2:].partition(": ")
-            ids = [resolve(x.strip(), where) for x in rest.split(";")]
-            prints[-1]["stages"].append({"name": stage, "terms": [i for i in ids if i is not None]})
-    return prints
+            blueprints.append(Blueprint(line.removeprefix("## ").strip()))
+        elif blueprints and line.startswith("Also: "):
+            blueprints[-1].also = line.removeprefix("Also: ").strip()
+        elif blueprints and line.startswith("- "):
+            name, _, rest = line.removeprefix("- ").partition(": ")
+            found = [resolve(part.strip(), f"{path.name}:{number}") for part in rest.split(";")]
+            blueprints[-1].stages.append(Stage(name, [p for p in found if p is not None]))
+    return blueprints
 
 
-def words(text):
-    """Lowercase words, with a plural or verb s dropped."""
-    return [re.sub(r"(?<=[a-z]{2}[^su\W])s$", "", w) for w in re.findall(r"[a-z0-9]+", text.lower())]
+def load(root: Path = ROOT) -> Vocabulary:
+    """Read and check the whole vocabulary."""
+    errors: list[str] = []
+    paths = sorted((root / "fields").glob("*.md"))
+    terms = [term for path in paths for term in load_field(path, errors)]
+    resolve = Resolver(terms, errors)
+    links = load_links(root / "links.md", resolve)
+    return Vocabulary(terms, links, load_blueprints(root / "blueprints.md", resolve), errors)
 
 
-def matches(q, w):
-    return w == q or (len(q) > 2 and w.startswith(q)) or (len(w) > 3 and q.startswith(w))
+# ---- Searching. assets/search.js does the same for the pages, and the tests compare the two.
 
 
-def find(terms, query, field=None):
-    """Same scoring as search.js: keep the two in step."""
-    qs = [w for w in words(query) if w not in STOP] or words(query)
-    phrase = query.lower().strip()
-    split = [[(weight, words(t[key])) for key, weight in WEIGHTS] for t in terms]
+def words(text: str) -> list[str]:
+    """Return the lowercase words of a text, with a plural or verb s dropped."""
+    found = re.findall(r"[a-z0-9]+", text.lower())
+    return [re.sub(r"(?<=[a-z]{2}[^su\W])s$", "", word) for word in found]
+
+
+def matches(query: str, word: str) -> bool:
+    """Tell whether a query word and an entry word are the same or share a beginning."""
+    return (
+        query == word
+        or (len(query) >= SHORTEST_PREFIX and word.startswith(query))
+        or (len(word) > SHORTEST_PREFIX and query.startswith(word))
+    )
+
+
+def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
+    """Return the terms that fit a description, best first.
+
+    A match counts by column (see WEIGHTS) and by how rare the word is across all terms.
+    """
+    wanted = [word for word in words(query) if word not in STOP_WORDS] or words(query)
+    columns = [[(w, words(getattr(term, key))) for key, w in WEIGHTS.items()] for term in terms]
     scores = [0.0] * len(terms)
-    for q in qs:
-        found = [max(weight if any(matches(q, w) for w in ws) else 0 for weight, ws in cols) for cols in split]
+    for word in wanted:
+        found = [
+            max(weight if any(matches(word, w) for w in cell) else 0 for weight, cell in row)
+            for row in columns
+        ]
         rarity = math.log(1 + len(terms) / (1 + sum(map(bool, found))))
-        scores = [s + f * rarity for s, f in zip(scores, found)]
-    hits = []
-    for t, score in zip(terms, scores):
-        if not score or (field and field not in t["field"]):
+        scores = [score + hit * rarity for score, hit in zip(scores, found, strict=True)]
+
+    phrase = query.lower().strip()
+    ranked: list[tuple[float, Term]] = []
+    for term, score in zip(terms, scores, strict=True):
+        if not score or (only_field and only_field not in term.field):
             continue
-        name = t["term"].lower()
-        hits.append((score + 30 * (phrase in name) + 60 * (phrase == name) + 20 * (phrase in t["said"].lower()), t))
-    return [t for _, t in sorted(hits, key=lambda h: -h[0])]
+        name = term.term.lower()
+        bonus = BONUS_IN_NAME * (phrase in name) + BONUS_EXACT_NAME * (phrase == name)
+        bonus += BONUS_IN_SAID * (phrase in term.said.lower())
+        ranked.append((score + bonus, term))
+    return [term for _, term in sorted(ranked, key=lambda pair: -pair[0])]
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    sub = p.add_subparsers(dest="cmd", required=True)
-    f = sub.add_parser("find")
-    f.add_argument("query", nargs="+")
-    f.add_argument("--field")
-    f.add_argument("-n", type=int, default=8)
-    for name in ("connect", "blueprint"):
-        sub.add_parser(name).add_argument("query", nargs="*" if name == "blueprint" else "+")
-    sub.add_parser("fields")
-    sub.add_parser("build")
-    a = p.parse_args()
-    terms, errors = load()
-    links, prints = load_links(terms, errors), load_blueprints(terms, errors)
+def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
+    """Return the blueprint that shares the most words with an idea, if any does."""
+    wanted = {word for word in words(idea) if word not in STOP_WORDS}
 
-    if a.cmd == "find":
-        hits = find(terms, " ".join(a.query), a.field)[:a.n]
-        for t in hits:
-            print(f'{t["term"]}  [{t["field"]}]\n  Means: {t["means"]}\n  Say:   {t["ask"]}\n')
-        if not hits:
-            sys.exit("No match. Try other everyday words, or add the term to a file in fields/.")
-    elif a.cmd == "connect":
-        hits = find(terms, " ".join(a.query))
-        if not hits:
-            sys.exit("No match.")
-        me = terms.index(hits[0])
-        print(f'{hits[0]["term"]}: {hits[0]["means"]}')
-        for x, how, y in links:
-            if me in (x, y):
-                print(f'  {terms[x]["term"]} {how} {terms[y]["term"]}')
-    elif a.cmd == "blueprint":
-        want = {w for w in words(" ".join(a.query)) if w not in STOP}
-        scored = [(sum(any(matches(q, w) for w in words(b["name"] + " " + b["also"])) for q in want), b) for b in prints]
-        best = max(scored, key=lambda s: s[0])
-        if not want or not best[0]:
-            print("Blueprints: " + ", ".join(b["name"] for b in prints))
-            return
-        print(best[1]["name"])
-        for s in best[1]["stages"]:
-            print(f'\n{s["name"]}')
-            for i in s["terms"]:
-                print(f'  {terms[i]["term"]}: {terms[i]["means"]}')
-    elif a.cmd == "fields":
-        for name in sorted({t["field"] for t in terms}):
-            print(f'{sum(t["field"] == name for t in terms):4}  {name}')
-        print(f"{len(terms):4}  total")
-    else:
-        if errors:
-            sys.exit("\n".join(errors))
-        rows = ",\n".join(json.dumps(t, ensure_ascii=False) for t in terms)
-        edges = ",\n".join(json.dumps(x, ensure_ascii=False) for x in links)
-        plans = ",\n".join(json.dumps(x, ensure_ascii=False) for x in prints)
-        (ROOT / "terms.js").write_text(f"// Generated by vocab.py build. Edit the .md files instead.\nwindow.TERMS = [\n{rows}\n];\n"
-            f"window.LINKS = [\n{edges}\n];\nwindow.BLUEPRINTS = [\n{plans}\n];\n", encoding="utf-8")
-        print(f"{len(terms)} entries, {len(links)} connections and {len(prints)} blueprints written to terms.js")
+    def score(blueprint: Blueprint) -> int:
+        have = words(f"{blueprint.name} {blueprint.also}")
+        return sum(any(matches(query, word) for word in have) for query in wanted)
+
+    best = max(blueprints, key=score, default=None)
+    return best if best and score(best) else None
+
+
+# ---- Building the data file for the pages
+
+
+def render(vocabulary: Vocabulary) -> str:
+    """Return the contents of assets/terms.js, one record per line."""
+    tables = {
+        "TERMS": [asdict(term) for term in vocabulary.terms],
+        "LINKS": [[link.source, link.how, link.target] for link in vocabulary.links],
+        "BLUEPRINTS": [asdict(blueprint) for blueprint in vocabulary.blueprints],
+    }
+    parts = ["// Generated by vocab.py build. Edit the .md files instead.\n"]
+    for name, rows in tables.items():
+        body = ",\n".join(json.dumps(row, ensure_ascii=False) for row in rows)
+        parts.append(f"window.{name} = [\n{body}\n];\n")
+    return "".join(parts)
+
+
+# ---- Commands
+
+
+def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
+    """Print the best matches for a description."""
+    hits = find(vocabulary.terms, " ".join(args.query), args.field)[: args.n]
+    if not hits:
+        sys.exit("No match. Try other everyday words, or add the term to a file in fields/.")
+    for term in hits:
+        print(f"{term.term}  [{term.field}]\n  Means: {term.means}\n  Say:   {term.ask}\n")
+
+
+def command_connect(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
+    """Print how the best match is linked to other terms."""
+    terms = vocabulary.terms
+    hits = find(terms, " ".join(args.query))
+    if not hits:
+        sys.exit("No match. Try other everyday words.")
+    chosen = terms.index(hits[0])
+    print(f"{hits[0].term}: {hits[0].means}")
+    for link in vocabulary.links:
+        if chosen in (link.source, link.target):
+            print(f"  {terms[link.source].term} {link.how} {terms[link.target].term}")
+
+
+def command_blueprint(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
+    """Print the blueprint that fits an idea, or list them all."""
+    best = find_blueprint(vocabulary.blueprints, " ".join(args.query))
+    if not best:
+        print("Blueprints: " + ", ".join(blueprint.name for blueprint in vocabulary.blueprints))
+        return
+    print(best.name)
+    for stage in best.stages:
+        print(f"\n{stage.name}")
+        for position in stage.terms:
+            term = vocabulary.terms[position]
+            print(f"  {term.term}: {term.means}")
+
+
+def command_fields(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
+    """Print how many terms each field has."""
+    for name, count in sorted(Counter(term.field for term in vocabulary.terms).items()):
+        print(f"{count:4}  {name}")
+    print(f"{len(vocabulary.terms):4}  total")
+
+
+def command_build(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
+    """Stop on any problem, otherwise write assets/terms.js."""
+    if vocabulary.errors:
+        sys.exit("\n".join(vocabulary.errors))
+    (ROOT / OUTPUT).write_text(render(vocabulary), encoding="utf-8")
+    print(
+        f"{len(vocabulary.terms)} entries, {len(vocabulary.links)} connections and "
+        f"{len(vocabulary.blueprints)} blueprints written to {OUTPUT.as_posix()}"
+    )
+
+
+def make_parser() -> argparse.ArgumentParser:
+    """Describe the command line."""
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
+    commands = parser.add_subparsers(required=True)
+
+    find_parser = commands.add_parser("find", help="look up a term by describing it")
+    find_parser.add_argument("query", nargs="+")
+    find_parser.add_argument("--field", help="search only fields whose name contains this")
+    find_parser.add_argument("-n", type=int, default=8, help="how many results to show")
+    find_parser.set_defaults(run=command_find)
+
+    connect_parser = commands.add_parser("connect", help="show what a term is linked to")
+    connect_parser.add_argument("query", nargs="+")
+    connect_parser.set_defaults(run=command_connect)
+
+    blueprint_parser = commands.add_parser("blueprint", help="show the terms for a project")
+    blueprint_parser.add_argument("query", nargs="*")
+    blueprint_parser.set_defaults(run=command_blueprint)
+
+    commands.add_parser("fields", help="count the terms").set_defaults(run=command_fields)
+    commands.add_parser("build", help="check and regenerate").set_defaults(run=command_build)
+    return parser
+
+
+def main() -> None:
+    """Run the command given on the command line."""
+    args = make_parser().parse_args()
+    args.run(load(), args)
 
 
 if __name__ == "__main__":
