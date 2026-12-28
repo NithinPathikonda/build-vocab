@@ -13,6 +13,6 @@ The entries are tables in `fields/*.md` next to this file. Each has a term, its 
 4. For a vague build request, restate it in one short paragraph using the right terms, explain any the user may not know in a few words, then carry on with the work. Pick only terms that change the result.
 5. For a project vocabulary list, choose 10 to 20 terms from every field involved, grouped by the decision they help with.
 
-6. To show how ideas relate, run `vocab.py connect "<term>"`. When someone says what they want to build, run `vocab.py blueprint "<idea>"`: if one fits, use its stages as the plan and drop what the project doesn't need.
+6. To show how ideas relate, run `vocab.py connect "<term>"`. When someone says what they want to build, run `vocab.py blueprint "<idea>"`: if one fits, treat it as a private checklist to make better decisions, not a list of features. Start from what the person using it came to do, use only the items that change the result (skipping the rest without mentioning them), never show the terms, stages or planning to end users, handle what usually goes wrong, and keep the first version small with suggested defaults.
 
 If a needed term is missing, answer from your own knowledge, say it isn't in the vocabulary, and offer to add it to the right file. After adding, run `vocab.py build`.
