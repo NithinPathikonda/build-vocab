@@ -9,7 +9,7 @@ CTA | Call to action, the button you want clicked | "the main button" | Make "St
 Navbar | The bar of links across the top | "the menu on top" | Add a sticky navbar that shrinks on scroll.
 Hamburger menu | Three-line icon that opens navigation on phones | "the three lines thing" | Collapse the navbar into a hamburger menu below 768px.
 Modal | Box over the page that must be dealt with first | "a box that pops up" | Open the edit form in a modal that closes on Escape and returns focus.
-Drawer | Panel sliding in from an edge | "side popup" | Show the cart in a right-side drawer.
+Drawer | Panel sliding in from an edge | "side popup; panel slides out from the side" | Show the cart in a right-side drawer.
 Toast | Small message that disappears by itself | "a little notification" | Show a toast with an Undo action after deleting.
 Tooltip | Hint shown on hover or focus | "text when I hover" | Add tooltips to icon-only buttons.
 Popover | Small interactive panel attached to an element | "little box next to the button" | Show filters in a popover anchored to the Filter button.

@@ -17,7 +17,7 @@ Persona | Example user | "typical user" | Write two personas from real data.
 Customer journey map | Every step a customer goes through | "their experience" | Map the journey with pains at each stage.
 Pain point | Specific frustration | "what annoys them" | Extract pain points from these reviews with quotes.
 NPS | How likely people are to recommend | "do they like us?" | Analyze the NPS comments by theme.
-Beta | Early release to some users | "test version" | Plan a closed beta with 20 users.
+Beta | Early release to some users | "test version; early version shipped to a small group" | Plan a closed beta with 20 users.
 Changelog | List of changes | "what's new" | Write a changelog entry for users.
 Sunset | Retiring a product | "shut it down" | Write a plan to sunset this feature kindly.
 

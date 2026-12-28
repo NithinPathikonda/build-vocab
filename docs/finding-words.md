@@ -98,7 +98,7 @@ Format the final output for the tool that will use it:
 
 Do not add new terms to `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks you to. Instead, list any terms that are not in the repository under **"Not in the vocabulary yet"**.
 
-Earlier automatic drafts picked up weak or nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md).
+Earlier automatic drafts picked up weak or nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). After a project, you can record which words actually made a difference in [word-log.md](word-log.md).
 
 ## Worked example: one moody rain scene for an AI video generator
 
@@ -133,7 +133,13 @@ Image, animation and art | [Image generation guide (Google AI Studio)](https://a
 
 ## Copy-paste version for chat apps
 
-Use this prompt in ChatGPT, Gemini or Claude when the app cannot read this repository. Replace the bracketed lines at the top before sending.
+If your project fits fields already in this repository, print a compact word list to paste directly into any chat app:
+
+```bash
+python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
+```
+
+When a project needs words outside this repository, use this prompt in ChatGPT, Gemini or Claude. Replace the bracketed lines at the top before sending.
 
 ```text
 I am starting a project:

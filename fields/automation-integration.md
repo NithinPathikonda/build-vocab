@@ -10,7 +10,7 @@ Action | What happens next | "then send it" | Action: create an invoice draft, d
 Conditional logic | Different paths by rule | "if this then that" | Add conditional logic: over $500 needs approval.
 Approval step | Pause for a person | "check with me" | Add an approval step before publishing.
 Batch processing | Handling many at once | "do all 500 files" | Batch process these and continue past failures.
-Dry run | Showing what would happen | "don't really do it" | Do a dry run first and list the changes.
+Dry run | Showing what would happen | "don't really do it; preview changes without running them" | Do a dry run first and list the changes.
 Script | Small program for one job | "a quick thing that..." | Write a script that renames photos by date.
 CLI | Tool used by typing commands | "run in terminal" | Make this a CLI with --help.
 Regex | Pattern for finding text | "find all emails" | Write a regex for these examples and test it.

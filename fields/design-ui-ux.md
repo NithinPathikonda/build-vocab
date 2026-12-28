@@ -16,7 +16,7 @@ Color palette | The set of colors used | "better colors" | Propose a palette: on
 Accent color | Color saved for the important things | "a pop of color" | Use the accent color only on primary actions.
 Saturation | Intensity of a color | "too bright" | Lower the saturation of the backgrounds.
 Grid system | Columns that everything lines up to | "things don't line up" | Put the layout on a 12-column grid.
-8-point spacing | All spacing in multiples of 8 | "gaps are inconsistent" | Normalize spacing to an 8-point scale.
+8-point spacing | All spacing in multiples of 8 | "gaps are inconsistent; margins and padding in multiples of eight" | Normalize spacing to an 8-point scale.
 Alignment | Edges and centers that line up | "looks off" | Align the labels, inputs and button to the same left edge.
 Corner radius | How rounded corners are | "make it rounder" | Use a 12px corner radius on cards and 8px on inputs.
 Elevation | Depth shown with shadow or tone | "make it float" | Give only the modal elevation, and keep cards flat.

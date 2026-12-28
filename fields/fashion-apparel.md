@@ -10,7 +10,7 @@ Haute couture | Custom-made high fashion sewn largely by hand | "fancy handmade 
 Ready-to-wear | Finished clothing sold in standard sizes | "designer clothes off the rack" | Plan a ready-to-wear line of eight pieces.
 Collection | Group of designs released together | "all my designs for this season" | Outline a 12-look collection around one theme.
 Lookbook | Styled photos showing a clothing line | "photos of all the outfits" | Plan a lookbook with ten looks and one location.
-Colorway | One color version of a design | "same shoe in blue" | Suggest four colorways for this sneaker.
+Colorway | One color version of a design | "same shoe in blue; same style offered in different colors" | Suggest four colorways for this sneaker.
 Fast fashion | Cheap trend clothing made very quickly | "cheap clothes that fall apart" | Compare the costs of fast fashion and slower production.
 Trend forecasting | Predicting future styles and colors | "what will be in style next year" | List signals to use for trend forecasting.
 Dress code | Expected style of clothing | "what do I wear to this" | Explain a smart casual dress code with examples.

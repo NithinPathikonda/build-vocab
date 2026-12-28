@@ -23,7 +23,7 @@ Staging | Copy of production for final checks | "check before live" | Deploy to 
 Environment variable | Setting stored outside code | "where to put the key" | Move secrets to environment variables and add .env.example.
 CI/CD | Automatic testing and deployment | "deploy when I push" | Add CI/CD that tests every PR and deploys main.
 Build | Turning source into what runs | "npm run build fails" | Fix the build and explain the error.
-Rollback | Return to the last good version | "undo the update" | Give me a one-command rollback.
+Rollback | Return to the last good version | "undo the update; go back to the previous release" | Give me a one-command rollback.
 Feature flag | Switch to turn features on or off | "only show some people" | Put the new editor behind a feature flag.
 Canary release | Release to a few users first | "try on 5%" | Do a canary release to 5% of traffic.
 Blue-green deployment | Switching between two full copies | "no downtime" | Use blue-green deployment for this release.

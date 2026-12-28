@@ -15,7 +15,7 @@ Upsell | Better version offered | "get the bigger one" | Add one relevant upsell
 Cross-sell | Related item offered | "goes well with" | Cross-sell accessories in the cart.
 AOV | Average order value | "spend per order" | Suggest three ways to raise AOV.
 Bundle | Items sold together | "combo" | Create bundles and check margins.
-Backorder | Selling before stock arrives | "out of stock but buy" | Support backorders with a clear date.
+Backorder | Selling before stock arrives | "out of stock but buy; order an item not in the warehouse yet" | Support backorders with a clear date.
 Fulfillment | Packing and shipping | "sending orders" | Map the fulfillment steps and statuses.
 Dropshipping | Supplier ships directly | "no stock" | List the risks and margins of dropshipping.
 3PL | Company that ships for you | "someone else packs" | When does a 3PL become cheaper?

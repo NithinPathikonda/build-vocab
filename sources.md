@@ -1146,3 +1146,24 @@ fashion-apparel/MOQ | Glossary of Terms (Chartered Institute of Procurement & Su
 music-production/Piano roll | Piano roll (FL Studio Online Manual) | https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm
 music-production/Oscillator | Live Instrument Reference (Ableton Reference Manual) | https://www.ableton.com/en/manual/live-instrument-reference/
 architecture-construction/Rough-in | Rough-in Work Standard (City of Philadelphia) | https://www.phila.gov/media/20230807091512/P_018_INF_Rough-in-Work-Standard-Elec-Plumb-FSS-Rev-8.2023.pdf
+ai-video/Text-to-video | Text-to-video model | https://en.wikipedia.org/wiki/Text-to-video_model
+ai-video/Image-to-video | What is Image-to-Video? (Hugging Face) | https://huggingface.co/tasks/image-to-video
+ai-video/First and last frame | Generate videos using first and last video frames (Google Cloud) | https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames
+ai-video/Reference image | Generate videos from references (Google Cloud) | https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-references
+ai-video/Character consistency | Generate and edit videos with Gemini Omni Flash (Google AI Studio) | https://aistudio.google.com/docs/omni
+ai-video/Negative prompt | Weighted prompts and guidance (Hugging Face Diffusers) | https://huggingface.co/docs/diffusers/en/using-diffusers/weighted_prompts
+ai-video/Guidance scale (CFG) | Weighted prompts and guidance (Hugging Face Diffusers) | https://huggingface.co/docs/diffusers/en/using-diffusers/weighted_prompts
+ai-video/Random seed | Random seed | https://en.wikipedia.org/wiki/Random_seed
+ai-video/Temporal consistency | Video Consistency Distance: Enhancing Temporal Consistency for Image-to-Video Generation (arXiv) | https://arxiv.org/abs/2510.19193
+ai-video/Establishing shot | Establishing shot | https://en.wikipedia.org/wiki/Establishing_shot
+ai-video/Rack focus | Focus puller | https://en.wikipedia.org/wiki/Focus_puller
+ai-video/Blocking | Blocking (stage) | https://en.wikipedia.org/wiki/Blocking_(stage)
+ai-video/Over-the-shoulder shot | Over-the-shoulder shot | https://en.wikipedia.org/wiki/Over-the-shoulder_shot
+ai-video/POV shot | Point-of-view shot | https://en.wikipedia.org/wiki/Point-of-view_shot
+ai-video/Whip pan | Whip pan | https://en.wikipedia.org/wiki/Whip_pan
+ai-video/180-degree rule | 180-degree rule | https://en.wikipedia.org/wiki/180-degree_rule
+ai-video/Shot/reverse shot | Shot/reverse shot | https://en.wikipedia.org/wiki/Shot/reverse_shot
+ai-video/Match on action | Cutting on action | https://en.wikipedia.org/wiki/Cutting_on_action
+ai-video/Eyeline match | Eyeline match | https://en.wikipedia.org/wiki/Eyeline_match
+ai-video/Lip sync | Lip sync | https://en.wikipedia.org/wiki/Lip_sync
+ai-video/Diegetic sound | Film Analysis: Sound (Yale Film Studies) | https://filmanalysis.yale.edu/sound/

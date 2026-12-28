@@ -6,17 +6,17 @@ Term | What it means | What you might say without it | Say this to Claude
 ---|---|---|---
 Core loop | Actions the player repeats | "what you do in the game" | Define the core loop: explore, collect, upgrade, repeat.
 Game mechanic | A rule or action in play | "how it plays" | Prototype one mechanic: a grappling hook.
-Game feel (juice) | Feedback that makes actions satisfying | "feels boring" | Add juice: screen shake, particles, hit pause and sound.
+Game feel (juice) | Feedback that makes actions satisfying | "feels boring; actions need more punch and feedback" | Add juice: screen shake, particles, hit pause and sound.
 Difficulty curve | How challenge grows | "too hard too fast" | Smooth the difficulty curve over ten levels.
-Balancing | Tuning so choices are fair | "that gun is too strong" | Put weapon stats in a table and balance damage per second.
+Balancing | Tuning so choices are fair | "that gun is too strong; make weapons and units fair" | Put weapon stats in a table and balance damage per second.
 Player progression | How players grow | "leveling up" | Design progression with an XP curve to level 20.
 Skill tree | Branching upgrades | "choose powers" | Create a skill tree with three branches.
-Game economy | Flow of currency and items | "coins" | Design the economy with sources and sinks to avoid inflation.
-Loot table | Chances of each drop | "random rewards" | Write a loot table with rarity weights.
+Game economy | Flow of currency and items | "coins; where players earn and spend money" | Design the economy with sources and sinks to avoid inflation.
+Loot table | Chances of each drop | "random rewards; probability chart for enemy drops" | Write a loot table with rarity weights.
 Level design | Shaping spaces and challenges | "make the maps" | Design a level that teaches wall jumping without text.
 GDD | Game design document | "write my game idea down" | Write a one-page GDD from this idea.
-Vertical slice | One small part at full quality | "a demo" | Build a vertical slice: one level, one enemy, final art.
-Greybox | Playable level in plain shapes | "test map" | Greybox the level before making art.
+Vertical slice | One small part at full quality | "a demo; one finished level showing the final game" | Build a vertical slice: one level, one enemy, final art.
+Greybox | Playable level in plain shapes | "test map; block out the level with simple cubes" | Greybox the level before making art.
 Permadeath | Death is final | "lose everything" | Add permadeath with unlocks that carry over.
 
 ## Genres
@@ -49,14 +49,14 @@ Finite state machine | One state at a time with rules | "animations mixed up" | 
 Pathfinding | Finding a route | "enemies get stuck" | Use A* pathfinding around obstacles.
 Behavior tree | Structured AI decisions | "smarter enemies" | Write a behavior tree: patrol, chase, attack, flee.
 Procedural generation | Content made by rules | "random maps" | Generate dungeons procedurally from a seed.
-Object pooling | Reusing objects | "lags when shooting" | Pool the bullets.
-Coyote time | Jump allowed just after leaving an edge | "it ate my jump" | Add 100ms of coyote time and jump buffering.
+Object pooling | Reusing objects | "lags when shooting; recycle bullets instead of recreating them" | Pool the bullets.
+Coyote time | Jump allowed just after leaving an edge | "it ate my jump; grace period after walking off a ledge" | Add 100ms of coyote time and jump buffering.
 Hit pause (hitstop) | Brief freeze on impact | "hits feel weak" | Add 60ms of hit pause on heavy attacks.
 HUD | On-screen info during play | "health bar and stuff" | Design a minimal HUD: health, ammo, objective.
-Parallax | Layers moving at different speeds | "depth background" | Add a three-layer parallax background.
+Parallax | Layers moving at different speeds | "depth background; distant hills scroll slower" | Add a three-layer parallax background.
 Tick rate | Server updates per second | "lag in online fights" | Choose a tick rate for a 10-player game.
 Netcode | How multiplayer stays in sync | "make it online" | Use server-authoritative netcode with client prediction.
-Client-side prediction | Showing your move before the server replies | "input delay" | Add client-side prediction and reconciliation.
+Client-side prediction | Showing your move before the server replies | "input delay; move instantly while waiting for server" | Add client-side prediction and reconciliation.
 Matchmaking | Grouping players fairly | "find an opponent" | Build matchmaking by skill rating that widens over time.
 Frame rate (FPS) | Frames drawn per second | "it's choppy" | Hold 60 FPS and find what misses the 16.6ms budget.
 

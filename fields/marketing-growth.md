@@ -12,7 +12,7 @@ Social proof | Evidence others trust you | "reviews" | Where should social proof
 USP | The one thing only you offer | "what's special" | Find our USP from these competitor pages.
 Buyer persona | Profile of a typical customer | "who is it for" | Build a buyer persona from these interviews.
 Brand voice | Consistent way of sounding | "sound like us" | Define a brand voice with do and don't examples.
-Segmentation | Splitting the audience into groups | "different people" | Segment this list by behavior.
+Segmentation | Splitting the audience into groups | "different people; divide customers by shared traits" | Segment this list by behavior.
 Omnichannel | One connected experience everywhere | "same on all apps" | Plan an omnichannel launch.
 Referral program | Rewards for bringing others | "invite a friend" | Design a two-sided referral program.
 Viral loop | Use of the product brings new users | "make it spread" | Find a natural viral loop in this product.

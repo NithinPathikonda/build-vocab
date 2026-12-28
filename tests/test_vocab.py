@@ -170,6 +170,54 @@ def test_field_filter(real: vocab.Vocabulary) -> None:
     assert {t.field for t in vocab.find(real.terms, "lag", "gaming")} == {"gaming"}
 
 
+def test_weak_match_warning(real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]) -> None:
+    args = vocab.make_parser().parse_args(["find", "farming", "irrigation", "planner"])
+    vocab.command_find(real, args)
+    out = capsys.readouterr().out
+    assert out.startswith(vocab.WEAK_MATCH_MESSAGE)
+    assert "Site plan" in out
+
+    args_good = vocab.make_parser().parse_args(["find", "it", "charged", "twice"])
+    vocab.command_find(real, args_good)
+    out_good = capsys.readouterr().out
+    assert vocab.WEAK_MATCH_MESSAGE not in out_good
+    assert out_good.startswith("Idempotency")
+
+    seo = vocab.find(real.terms, "SEO")[0]
+    assert not vocab.is_weak_match("SEO", seo)
+
+    args_miss = vocab.make_parser().parse_args(["find", "zzzyyyxxx"])
+    with pytest.raises(SystemExit, match=r"docs/finding-words\.md"):
+        vocab.command_find(real, args_miss)
+
+
+def test_pack_output(real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]) -> None:
+    packed = vocab.format_pack(
+        real, ["video-audio-photo", "3d-motion-graphics", "video-audio-photo"]
+    )
+    assert packed.startswith(vocab.PACK_INSTRUCTION)
+    assert "Video, audio, photo and image prompts" in packed
+    assert "3D, animation and motion" in packed
+    assert packed.count("\nVideo, audio, photo and image prompts\n") == 1
+    assert "[Camera and photo]" in packed
+    assert "- Aspect ratio: Width compared to height" in packed
+    assert "https://" not in packed
+    assert "Say:" not in packed
+
+    args_bad = vocab.make_parser().parse_args(["pack", "no-such-field"])
+    with pytest.raises(SystemExit, match=r"Unknown field: no-such-field\. Valid fields:"):
+        vocab.command_pack(real, args_bad)
+    try:
+        vocab.format_pack(real, ["no-such-field"])
+    except ValueError as error:
+        assert "video-audio-photo" in str(error)
+        assert "backend-api" in str(error)
+
+    args_ok = vocab.make_parser().parse_args(["pack", "video-audio-photo"])
+    vocab.command_pack(real, args_ok)
+    assert "- Aspect ratio: Width compared to height" in capsys.readouterr().out
+
+
 def test_blueprint_lookup(real: vocab.Vocabulary) -> None:
     best = vocab.find_blueprint(real.blueprints, "a clothing brand website")
     assert best is not None
@@ -236,7 +284,7 @@ def test_pages_and_terminal_pick_the_same_blueprint(real: vocab.Vocabulary) -> N
     assert json.loads(result.stdout) == list(picked.values())
     assert picked["dog walking app"] is None, "a general word such as 'app' isn't a fit"
     assert picked["farming irrigation planner"] is None
-    assert picked["ai generated short movie"] != "AI assistant for your documents"
+    assert picked["ai generated short movie"] == "AI short film"
     assert picked["game design for a horror game"] is not None
     assert picked["designer portfolio"] is not None
 

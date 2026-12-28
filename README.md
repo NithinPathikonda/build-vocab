@@ -10,7 +10,7 @@ You think | The term | You tell your AI
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
 "remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-1,374 terms, 36 fields, 1,180 explained connections, 25 blueprints and 66 live demos. 1,142 terms link to a source. No account, no dependencies.
+1,395 terms, 37 fields, 1,201 explained connections, 26 blueprints and 66 live demos. 1,163 terms link to a source. No account, no dependencies.
 
 **© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
@@ -18,7 +18,7 @@ You think | The term | You tell your AI
 
 Open `index.html`. It works offline.
 
-- **Assemble a blueprint.** Pick a SaaS app, a game, a store, a blog or 21 others. The terms you need fly into stages, and one click copies a brief for your AI.
+- **Assemble a blueprint.** Pick a SaaS app, a game, a store, a blog or 22 others. The terms you need fly into stages, and one click copies a brief for your AI.
 - **Open a term.** See what it touches and why, in sentences like "Churn lowers LTV".
 - **Trace two terms.** Find the chain between any two ideas, such as Churn and Hashing.
 
@@ -58,10 +58,15 @@ python3.15 vocab.py connect "churn"
 python3.15 vocab.py blueprint "clothing brand"
 ```
 
+```bash
+python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
+```
+
 ## Fields
 
 - [3D, animation and motion](fields/3d-motion-graphics.md)
 - [AI and machine learning](fields/ai-ml.md)
+- [AI video and short films](fields/ai-video.md)
 - [Architecture and construction](fields/architecture-construction.md)
 - [Automation and integrations](fields/automation-integration.md)
 - [Backend and APIs](fields/backend-api.md)

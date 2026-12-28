@@ -9,7 +9,7 @@ Saute | Cook fast in a little fat | "fry it a bit" | Say when to saute and when 
 Sear | Brown the surface on high heat | "crispy outside" | Add searing time and pan temperature.
 Braise | Brown, then cook slowly in liquid | "slow cook the meat" | Convert this braise to a pressure cooker.
 Blanch | Boil briefly, then cool fast | "boil quickly" | Explain how to blanch green beans.
-Deglaze | Loosen browned bits with liquid | "the stuck bits" | Add a deglaze step to build the sauce.
+Deglaze | Loosen browned bits with liquid | "the stuck bits; pour wine or broth in a hot pan for browned scraps" | Add a deglaze step to build the sauce.
 Reduce | Boil down to thicken | "sauce too watery" | Tell me how far to reduce it, by volume.
 Emulsify | Blend oil and water smoothly | "sauce split" | Explain how to rescue a broken emulsion.
 Maillard reaction | Browning that creates flavor | "why brown it" | Explain the Maillard reaction simply.

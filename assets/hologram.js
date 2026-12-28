@@ -25,7 +25,7 @@
     ],
     [
       '#ff8fb1',
-      'design-ui-ux 3d-motion-graphics gaming writing-content video-audio-photo music-production architecture-construction fashion-apparel',
+      'design-ui-ux 3d-motion-graphics gaming writing-content video-audio-photo ai-video music-production architecture-construction fashion-apparel',
     ],
     [
       '#ffd166',

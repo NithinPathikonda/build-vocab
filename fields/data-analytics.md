@@ -6,7 +6,7 @@ Term | What it means | What you might say without it | Say this to Claude
 ---|---|---|---
 Data cleaning | Fixing errors and gaps | "messy Excel" | Clean this data and log every change.
 Missing values | Blank entries | "empty cells" | Report missing values by column before filling any.
-Outlier | Value far from the rest | "weird number" | Flag outliers but don't delete them.
+Outlier | Value far from the rest | "weird number; extreme value skewing the average" | Flag outliers but don't delete them.
 Deduplication | Removing repeats | "same person twice" | Deduplicate by email, keeping the latest.
 ETL | Extract, transform, load | "move data every day" | Build an ETL job from this API to Postgres.
 Data pipeline | Automated flow of data | "update by itself" | Make the pipeline safe to re-run.
