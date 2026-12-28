@@ -1,5 +1,8 @@
 name: Check
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
 permissions:
   contents: read
 jobs:
@@ -7,7 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Every entry, connection and blueprint is valid
-        run: python3 vocab.py build
-      - name: terms.js matches the tables
-        run: git diff --exit-code terms.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install tools
+        run: pip install --group dev
+      - name: Lint, format and validate
+        run: pre-commit run --all-files --show-diff-on-failure
+      - name: Test
+        run: pytest
