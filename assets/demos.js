@@ -41,6 +41,33 @@ window.DEMOS = (() => {
       i{width:34px;height:34px;background:var(--a);border-radius:6px}</style><div>${dots(3)}</div>`,
     'web-frontend/CSS Grid': `<style>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
       i{height:30px;background:var(--a);border-radius:6px}</style><div>${dots(6)}</div>`,
+    'web-frontend/Hamburger menu': `<style>nav{display:none;margin-top:8px;${box}}.on nav{display:grid;gap:8px}</style>
+      <div><button data-toggle aria-label="Menu">☰</button><nav><span>Home</span><span>Shop</span><span>Contact</span></nav></div>`,
+    'web-frontend/Popover': `<style>div{position:relative;min-height:125px}p{display:none;position:absolute;top:48px;left:0;margin:0;
+      background:#fff;color:#222;border:1px solid #888;border-radius:8px;padding:10px 14px;box-shadow:0 6px 16px #0004}.on p{display:grid;gap:4px}</style>
+      <div><button data-toggle>Filter</button><p><label><input type="checkbox" style="min-height:0"> In stock</label>
+      <label><input type="checkbox" style="min-height:0"> On sale</label></p></div>`,
+    'web-frontend/Sticky positioning': `<style>div{height:120px;overflow-y:auto;border:1px solid #888;border-radius:8px}
+      b{position:sticky;top:0;display:block;background:var(--a);color:#fff;padding:6px 12px}p{margin:0;padding:8px 12px}</style>
+      <div tabindex="0" aria-label="Scroll down"><b>I stay on top</b><p>Scroll me</p><p>Apples</p><p>Bread</p><p>Cheese</p><p>Dates</p><p>Eggs</p></div>`,
+    'web-frontend/Breakpoint': `<style>section{container-type:inline-size;margin-top:10px;max-width:260px}.on section{max-width:120px}
+      p{display:grid;gap:8px;margin:0}i{height:26px;background:var(--a);border-radius:6px}
+      @container (min-width:180px){p{grid-template-columns:repeat(3,1fr)}}</style>
+      <div><button data-toggle>Change width</button><section><p>${dots(3)}</p></section></div>`,
+    'web-frontend/Overflow': `<style>p{width:130px;margin:0 0 12px;white-space:nowrap;border:2px solid var(--a);border-radius:6px;padding:4px 8px}</style>
+      <p>This text is too long</p><p style="white-space:normal">This text wraps to fit</p>`,
+    'web-frontend/Z-index': `<style>div{position:relative;height:135px}p{position:absolute;margin:0;width:110px;height:56px;padding:8px;border-radius:8px;box-sizing:border-box}
+      .r{top:50px;left:0;background:var(--a);color:#fff;z-index:1}.w{top:76px;left:70px;background:#ffe14d;color:#222;z-index:2;text-align:right}
+      .on .r{z-index:3}</style><div><button data-toggle>Swap order</button><p class="r">Red</p><p class="w">Yellow</p></div>`,
+    'web-frontend/Layout shift': `<style>i{display:block;height:0;border-radius:8px;background:var(--a)}.on i{height:60px;margin-top:10px}
+      p{margin:10px 0 0}div{min-height:150px}</style>
+      <div><button data-flash>Load the image</button><i></i><p>This line jumps when the image arrives late.</p></div>`,
+    'web-frontend/Form validation': `<style>label{display:block;margin-bottom:4px}p{visibility:hidden;margin:6px 0 0}
+      input:user-invalid{outline:2px solid var(--a)}input:user-invalid+p{visibility:visible}</style>
+      <label for="e">Email</label><input id="e" type="email" placeholder="Type “sam”, then leave" aria-describedby="m">
+      <p id="m">Add the part after your name, like @mail.com</p>`,
+    'web-frontend/Dark mode': `<style>div{padding:14px;border-radius:10px;border:1px solid #888;background:#fff;color:#222}
+      .on{background:#17181c;color:#eee}p{margin:0 0 10px}</style><div><p>Same page, other colors.</p><button data-toggle>Switch theme</button></div>`,
     'design-ui-ux/Bento grid': `<style>div{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:38px;gap:8px}
       i{background:var(--a);border-radius:10px;opacity:.8}i:first-child{grid-row:span 2}i:last-child{grid-column:span 2}</style>
       <div>${dots(4)}</div>`,
@@ -57,6 +84,37 @@ window.DEMOS = (() => {
     'design-ui-ux/Tracking': `<p style="margin:0">Normal</p><p style="margin:0;letter-spacing:.2em">Spread out</p>`,
     'design-ui-ux/Elevation': `<style>p{display:inline-block;margin:6px 14px 14px 0;padding:14px;border-radius:8px;background:#fff;color:#222}</style>
       <p style="border:1px solid #ccc">Flat</p><p style="box-shadow:0 8px 20px #0006">Raised</p>`,
+    'design-ui-ux/Visual hierarchy': `<style>p{margin:0}</style><p style="font-size:30px;font-weight:800;line-height:1.2">Read first</p>
+      <p style="font-size:18px;font-weight:600">Read second</p><p style="font-size:13px">Read last</p>`,
+    'design-ui-ux/White space': `<style>div{display:flex;gap:12px;align-items:start}p{flex:1;margin:0;border:1px solid #888;border-radius:8px}b{display:block}</style>
+      <div><p style="padding:2px;line-height:1.05"><b>Crowded</b>Tea<br>Coffee<br>Juice</p>
+      <p style="padding:18px;line-height:1.7"><b>Roomy</b>Tea<br>Coffee<br>Juice</p></div>`,
+    'design-ui-ux/Type scale': `<style>p{margin:0;line-height:1.3}</style>${[14, 16, 20, 28, 40]
+      .map((n) => `<p style="font-size:${n}px">Size ${n}</p>`)
+      .join('')}`,
+    'design-ui-ux/Kerning': `<style>p{margin:0;font:700 34px/1.2 Arial,sans-serif;font-kerning:none}s{text-decoration:none;letter-spacing:-.09em}small{font-size:14px}</style>
+      <small>Gaps look uneven</small><p>AVATAR</p><small>Each pair adjusted</small><p><s>AVAT</s>AR</p>`,
+    'design-ui-ux/Accent color': `<style>span{display:inline-block;margin:0 6px 6px 0;padding:8px 14px;border-radius:6px;background:#8883}
+      </style><span>Back</span><span>Save draft</span><span style="background:var(--a);color:#fff">Publish</span>`,
+    'design-ui-ux/Saturation': `<style>div{display:flex;gap:8px;text-align:center}p{flex:1;margin:0;font-size:14px}i{display:block;height:48px;border-radius:8px;margin-bottom:4px}</style>
+      <div>${[0, 35, 70, 100].map((n) => `<p><i style="background:hsl(350 ${n}% 45%)"></i>${n}%</p>`).join('')}</div>`,
+    'design-ui-ux/Alignment': `<style>i{display:block;height:14px;margin:8px 0;border-radius:4px;background:var(--a);transition:.3s}
+      i:nth-of-type(1){width:50%;margin-left:14px}i:nth-of-type(2){width:70%;margin-left:3px}i:nth-of-type(3){width:40%;margin-left:26px}
+      .on i{margin-left:0}</style><div><button data-toggle>Line them up</button>${dots(3)}</div>`,
+    'design-ui-ux/Corner radius': `<style>div{display:flex;gap:10px}p{flex:0 0 62px;height:62px;margin:0;display:grid;place-items:center;background:var(--a);color:#fff}</style>
+      <div><p>0</p><p style="border-radius:12px">12px</p><p style="border-radius:50%">50%</p></div>`,
+    'design-ui-ux/Negative space': `<style>svg{display:block;width:150px;border-radius:8px}</style>
+      <svg viewBox="0 0 150 100" role="img" aria-label="Two faces whose gap forms a vase"><path fill="#fff" d="M0 0h150v100H0z"/>
+      <path fill="#c4122f" d="M0 0h44c0 14 6 20 6 28 0 7 12 14 14 20 0 3-6 3-6 6s4 4 3 7-4 3-3 6 2 9-6 11-12 8-14 22H0z"/>
+      <path fill="#c4122f" transform="matrix(-1 0 0 1 150 0)" d="M0 0h44c0 14 6 20 6 28 0 7 12 14 14 20 0 3-6 3-6 6s4 4 3 7-4 3-3 6 2 9-6 11-12 8-14 22H0z"/></svg>
+      <p style="margin:6px 0 0">Two faces, or one vase?</p>`,
+    'design-ui-ux/Skeuomorphism': `<style>i{display:block;position:relative;width:84px;height:84px;border-radius:50%;margin:4px 0 12px;
+      background:conic-gradient(#ddd,#888,#eee,#777,#ddd);border:5px solid #333;box-shadow:0 8px 14px #0007,inset 0 2px 4px #fff;transform:rotate(-40deg);transition:.4s}
+      i:after{content:"";position:absolute;left:39px;top:6px;width:6px;height:24px;border-radius:3px;background:var(--a)}.on i{transform:rotate(60deg)}</style>
+      <div><i></i><button data-toggle>Turn the knob</button></div>`,
+    'design-ui-ux/Affordance': `<style>button{margin-right:12px}.n{border:0;background:none;color:inherit;padding:0;cursor:default}
+      .y{border:0;background:var(--a);color:#fff;box-shadow:0 3px 0 #7d0a1d}.y:active{transform:translateY(3px);box-shadow:none}</style>
+      <button class="n">Send</button><button class="y">Send</button><p style="margin:10px 0 0">Both are buttons. Only one looks like it.</p>`,
     '3d-motion-graphics/Easing': move(
       '<i></i><br><i class="e"></i>',
       'animation:m 1.8s linear infinite alternate',
