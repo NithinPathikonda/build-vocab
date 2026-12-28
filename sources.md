@@ -648,3 +648,34 @@ law-contracts/Power of attorney | Power of attorney | https://en.wikipedia.org/w
 law-contracts/Intellectual property | Intellectual property | https://en.wikipedia.org/wiki/Intellectual_property
 law-contracts/Patent | Patent | https://en.wikipedia.org/wiki/Patent
 law-contracts/Work for hire | Work for hire | https://en.wikipedia.org/wiki/Work_for_hire
+marketing-growth/Funnel | Purchase funnel | https://en.wikipedia.org/wiki/Purchase_funnel
+marketing-growth/Conversion rate | Conversion rate optimization | https://en.wikipedia.org/wiki/Conversion_rate_optimization
+marketing-growth/Landing page | Landing page | https://en.wikipedia.org/wiki/Landing_page
+marketing-growth/Social proof | Social proof | https://en.wikipedia.org/wiki/Social_proof
+marketing-growth/USP | Unique selling proposition | https://en.wikipedia.org/wiki/Unique_selling_proposition
+marketing-growth/Buyer persona | Persona (user experience) | https://en.wikipedia.org/wiki/Persona_(user_experience)
+marketing-growth/Segmentation | Market segmentation | https://en.wikipedia.org/wiki/Market_segmentation
+marketing-growth/Omnichannel | Omnichannel | https://en.wikipedia.org/wiki/Omnichannel
+marketing-growth/Referral program | Referral marketing | https://en.wikipedia.org/wiki/Referral_marketing
+marketing-growth/SEO | Search engine optimization | https://en.wikipedia.org/wiki/Search_engine_optimization
+marketing-growth/Keyword research | Keyword research | https://en.wikipedia.org/wiki/Keyword_research
+marketing-growth/Search intent | User intent | https://en.wikipedia.org/wiki/User_intent
+marketing-growth/Meta description | Meta element | https://en.wikipedia.org/wiki/Meta_element
+marketing-growth/Backlink | Backlink | https://en.wikipedia.org/wiki/Backlink
+marketing-growth/Internal linking | Internal and external links | https://en.wikipedia.org/wiki/Internal_and_external_links
+marketing-growth/Schema markup | Schema.org | https://en.wikipedia.org/wiki/Schema.org
+marketing-growth/Sitemap | Sitemaps | https://en.wikipedia.org/wiki/Sitemaps
+marketing-growth/Canonical URL | Canonical link element | https://en.wikipedia.org/wiki/Canonical_link_element
+marketing-growth/SERP | Search engine results page | https://en.wikipedia.org/wiki/Search_engine_results_page
+marketing-growth/CTR | Click-through rate | https://en.wikipedia.org/wiki/Click-through_rate
+marketing-growth/CPC / CPM | Pay-per-click | https://en.wikipedia.org/wiki/Pay-per-click
+marketing-growth/Retargeting | Behavioral retargeting | https://en.wikipedia.org/wiki/Behavioral_retargeting
+marketing-growth/Lookalike audience | Lookalike audience | https://en.wikipedia.org/wiki/Lookalike_audience
+marketing-growth/Impressions / reach | Impression (online media) | https://en.wikipedia.org/wiki/Impression_(online_media)
+marketing-growth/Content calendar | Editorial calendar | https://en.wikipedia.org/wiki/Editorial_calendar
+marketing-growth/Drip campaign | Drip marketing | https://en.wikipedia.org/wiki/Drip_marketing
+marketing-growth/Open rate | Open rate | https://en.wikipedia.org/wiki/Open_rate
+marketing-growth/UTM parameters | UTM parameters | https://en.wikipedia.org/wiki/UTM_parameters
+marketing-growth/Attribution | Attribution (marketing) | https://en.wikipedia.org/wiki/Attribution_(marketing)
+marketing-growth/UGC | User-generated content | https://en.wikipedia.org/wiki/User-generated_content
+marketing-growth/Affiliate marketing | Affiliate marketing | https://en.wikipedia.org/wiki/Affiliate_marketing
