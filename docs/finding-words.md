@@ -128,3 +128,26 @@ Image, animation and art | [Art & Architecture Thesaurus (Getty)](https://www.ge
 Image, animation and art | [Blender Manual (Blender)](https://docs.blender.org/manual/en/latest/) | Official 3D manual for cameras, lighting, shaders, rigging and animation
 Image, animation and art | [Glossary of computer graphics (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_computer_graphics) | Broad reference for rendering, shading and image-synthesis terms
 Image, animation and art | [Imagen docs (Google AI Studio)](https://aistudio.google.com/docs/imagen) | Official AI image prompt guide for composition, lighting and style
+
+## Copy-paste version for chat apps
+
+Use this prompt in ChatGPT, Gemini or Claude when the app cannot read this repository. Replace the bracketed lines at the top before sending.
+
+```text
+I am starting a project:
+- What I am making: [project]
+- Who it is for: [audience or user]
+- Tool that will receive the final request: [coding agent / chat app / video or image generator]
+
+Find 10 to 20 exact professional terms for this work by following these steps:
+1. Name the professionals who do this job and split the work into 4 to 7 key decisions.
+2. Search authoritative sources first: Wikipedia glossaries/outlines, trade bodies, standards, university or museum glossaries, official software manuals, and the target tool's prompt guide. Do not use marketing blogs or social media for definitions.
+3. Cover three angles: the stages of the work, the settings or units you can tune, and what usually goes wrong.
+4. Keep a term only if using it instead of plain words would change the result, and only if you opened and verified a source page (mark anything you could not open as UNCONFIRMED; never invent URLs).
+5. Return:
+   - The 10 to 20 terms grouped by decision, each with a plain meaning under 12 words and its verified source link.
+   - One ready-to-paste request formatted for my target tool:
+     * Coding agent: one short, precise request.
+     * Chat app: one self-contained paste.
+     * Video/image generator: subject, action, shot, camera movement, light, style, then things to avoid.
+```
