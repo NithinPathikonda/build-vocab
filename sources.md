@@ -332,3 +332,24 @@ business-startup/Supply chain | Supply chain | https://en.wikipedia.org/wiki/Sup
 business-startup/Lead time | Lead time | https://en.wikipedia.org/wiki/Lead_time
 business-startup/Economies of scale | Economies of scale | https://en.wikipedia.org/wiki/Economies_of_scale
 business-startup/Outsourcing | Outsourcing | https://en.wikipedia.org/wiki/Outsourcing
+crypto-web3/Blockchain | Blockchain | https://en.wikipedia.org/wiki/Blockchain
+crypto-web3/Wallet | Cryptocurrency wallet | https://en.wikipedia.org/wiki/Cryptocurrency_wallet
+crypto-web3/Private key | Public-key cryptography | https://en.wikipedia.org/wiki/Public-key_cryptography
+crypto-web3/Seed phrase | Cryptocurrency wallet (Seed phrases) | https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Seed_phrases
+crypto-web3/Gas fee | Ethereum gas and fees (ethereum.org) | https://ethereum.org/developers/docs/gas/
+crypto-web3/Smart contract | Smart contract | https://en.wikipedia.org/wiki/Smart_contract
+crypto-web3/Token | ERC-20 Token Standard (ethereum.org) | https://ethereum.org/developers/docs/standards/tokens/erc-20/
+crypto-web3/Tokenomics | Tokenomics | https://en.wikipedia.org/wiki/Tokenomics
+crypto-web3/Stablecoin | Stablecoin | https://en.wikipedia.org/wiki/Stablecoin
+crypto-web3/NFT | Non-fungible token | https://en.wikipedia.org/wiki/Non-fungible_token
+crypto-web3/Testnet | Networks (ethereum.org) | https://ethereum.org/developers/docs/networks/
+crypto-web3/Consensus mechanism | Consensus (computer science) | https://en.wikipedia.org/wiki/Consensus_(computer_science)
+crypto-web3/Layer 2 | What is layer 2? (ethereum.org) | https://ethereum.org/layer-2/learn/
+crypto-web3/Oracle | Blockchain oracle | https://en.wikipedia.org/wiki/Blockchain_oracle
+crypto-web3/DeFi | Decentralized finance | https://en.wikipedia.org/wiki/Decentralized_finance
+crypto-web3/Staking | Proof of stake | https://en.wikipedia.org/wiki/Proof_of_stake
+crypto-web3/Slippage tolerance | Slippage (finance) | https://en.wikipedia.org/wiki/Slippage_(finance)
+crypto-web3/Rug pull | Exit scam | https://en.wikipedia.org/wiki/Exit_scam
+crypto-web3/Reentrancy | Reentrancy (computing) | https://en.wikipedia.org/wiki/Reentrancy_(computing)
+crypto-web3/Multisig | Cryptocurrency wallet (Multisignature wallet) | https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Multisignature_wallet
+crypto-web3/Cold storage | Cryptocurrency wallet (Cold storage) | https://en.wikipedia.org/wiki/Cryptocurrency_wallet#Cold_storage
