@@ -1,6 +1,6 @@
 [project]
 name = "build-vocab"
-version = "0.1.0"
+version = "1.0.0"
 description = "Describe it badly, get the exact term, and see how it connects to what you're building."
 readme = "README.md"
 requires-python = ">=3.10"
