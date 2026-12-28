@@ -21,7 +21,7 @@ Pedagogy | Method of teaching | "how to teach it" | Suggest the best pedagogy fo
 
 Term | What it means | What you might say without it | Say this to Claude
 ---|---|---|---
-Active recall | Pulling answers from memory | "test myself" | Turn these notes into active recall questions.
+Active recall | Pulling answers from memory | "test myself; quiz yourself instead of rereading notes" | Turn these notes into active recall questions.
 Spaced repetition | Reviewing at growing intervals | "remind me before I forget" | Build flashcards with spaced repetition.
 Interleaving | Mixing topics in practice | "mix the questions" | Interleave these three problem types.
 Deliberate practice | Focused work on weak points | "practice properly" | Design deliberate practice for my weakest skill.

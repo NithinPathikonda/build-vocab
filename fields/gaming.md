@@ -12,7 +12,7 @@ Balancing | Tuning so choices are fair | "that gun is too strong" | Put weapon s
 Player progression | How players grow | "leveling up" | Design progression with an XP curve to level 20.
 Skill tree | Branching upgrades | "choose powers" | Create a skill tree with three branches.
 Game economy | Flow of currency and items | "coins" | Design the economy with sources and sinks to avoid inflation.
-Loot table | Chances of each drop | "random rewards" | Write a loot table with rarity weights.
+Loot table | Chances of each drop | "random rewards; probability chart for enemy drops" | Write a loot table with rarity weights.
 Level design | Shaping spaces and challenges | "make the maps" | Design a level that teaches wall jumping without text.
 GDD | Game design document | "write my game idea down" | Write a one-page GDD from this idea.
 Vertical slice | One small part at full quality | "a demo" | Build a vertical slice: one level, one enemy, final art.

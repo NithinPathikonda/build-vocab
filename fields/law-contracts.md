@@ -14,7 +14,7 @@ Term and termination | How long it lasts and how it ends | "how do I get out of 
 Breach | Breaking the agreement | "they didn't do it" | List what counts as a breach here and what follows.
 Remedy | What you get after a breach | "what can I get" | Explain the remedies this contract allows.
 Warranty | Promise that something is true | "they guaranteed it" | List the warranties each side gives.
-Force majeure | Excuse for extreme events | "act of God" | Review whether this force majeure clause covers supplier failure.
+Force majeure | Excuse for extreme events | "act of God; clause excusing delays from disasters or war" | Review whether this force majeure clause covers supplier failure.
 Governing law | Whose law applies | "which country's rules" | Find the governing law and where disputes are heard.
 Non-compete | Limit on working for rivals | "can't work for others" | Explain this non-compete's length, area and scope.
 Assignment | Transferring rights or duties | "hand it to someone else" | Can this contract be assigned without consent?

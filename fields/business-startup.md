@@ -16,7 +16,7 @@ Positioning | Place you hold in the customer's mind | "how we're different" | Wr
 SWOT | Strengths, weaknesses, opportunities, threats | "pros and cons" | Do a SWOT, then name three actions from it.
 Unit economics | Profit or loss per customer | "do I make money on each?" | Calculate unit economics from these numbers.
 Go-to-market (GTM) | Plan to reach first customers | "how to launch" | Write a 90-day go-to-market plan with a $500 budget.
-Pivot | Changing direction on evidence | "try something else" | Suggest three pivots that reuse what we've built.
+Pivot | Changing direction on evidence | "try something else; change direction based on customer feedback" | Suggest three pivots that reuse what we've built.
 Bootstrapping | Growing without investors | "using my own money" | Make a bootstrapping plan to reach $2,000 a month.
 Customer discovery | Interviews to learn real problems | "ask people if they like it" | Write customer discovery questions that avoid leading people.
 Validation | Testing demand before building | "will it work?" | Design a one-week validation test without code.

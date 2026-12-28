@@ -12,7 +12,7 @@ Sponsorship package | What a sponsor gets for each price | "get companies to pay
 Early bird pricing | Lower price for booking sooner | "cheaper tickets if you buy now" | Set early bird pricing with an end date and ticket cap.
 Save the date | Early notice before the full invitation | "tell guests the day before inviting them" | Write a save the date for a June wedding.
 RSVP | Reply saying whether you'll attend | "are they coming or not" | Build an RSVP form with meal choice and a deadline.
-Attrition clause | Penalty for using fewer rooms than promised | "hotel charges us for empty rooms" | Explain the attrition clause in this hotel contract.
+Attrition clause | Penalty for using fewer rooms than promised | "hotel charges us for empty rooms; fee for leaving reserved hotel rooms unused" | Explain the attrition clause in this hotel contract.
 Contingency plan | What you'll do if something fails | "what if it rains" | Write a contingency plan for rain, no power and a late speaker.
 
 ## Venue and suppliers

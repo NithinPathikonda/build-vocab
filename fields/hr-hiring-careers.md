@@ -9,7 +9,7 @@ Sourcing | Finding candidates | "where do I find people" | List sourcing channel
 Applicant tracking system (ATS) | Software that manages applications | "resume robot" | Build a simple applicant tracking system with stages and notes.
 Talent pipeline | Candidates at each stage | "who's in the running" | Show the talent pipeline as a board.
 Screening call | Short first conversation | "quick phone chat" | Write a 20-minute screening call script.
-Structured interview | Same questions and scoring for all | "fair interview" | Create a structured interview with a scorecard.
+Structured interview | Same questions and scoring for all | "fair interview; ask every candidate identical questions" | Create a structured interview with a scorecard.
 Behavioral question | Asks for a real past example | "tell me about a time" | Write five behavioral questions on handling conflict.
 Work sample test | Small task like the real job | "try them out" | Design a paid two-hour work sample test.
 Culture add | What a person brings that's new | "do they fit in" | Replace culture fit questions with culture add ones.

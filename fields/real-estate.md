@@ -19,7 +19,7 @@ Home equity | Value minus what you owe | "the part I own" | Chart home equity ov
 Contingency | Condition that must be met | "only if the inspection is fine" | Explain each contingency in this offer.
 Due diligence | Checks before you commit | "check everything first" | Create a due diligence checklist for a small apartment block.
 Closing costs | Fees to complete the purchase | "extra fees" | Estimate closing costs by line, marked as estimates.
-Title search | Checking who legally owns it | "is it really theirs" | Explain what a title search can uncover.
+Title search | Checking who legally owns it | "is it really theirs; public records check confirming ownership" | Explain what a title search can uncover.
 Deed | Document that transfers ownership | "house papers" | Explain the difference between a deed and a title.
 Escrow (property) | Neutral party holds money | "who keeps the deposit" | Draw the escrow timeline from offer to keys.
 

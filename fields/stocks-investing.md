@@ -62,7 +62,7 @@ Leverage / margin | Trading with borrowed money | "trade with more" | Show how 3
 Option | Right to trade at a set price by a date | "calls and puts" | Draw the payoff diagram of a long call.
 Futures | Obligation to trade later at a set price | "bet on oil" | Explain futures margin with numbers.
 Hedge | Position that offsets risk | "protect myself" | Explain how a put hedges shares, including cost.
-Backtest | Trying rules on past data | "would it have worked?" | Backtest this rule with costs and out-of-sample data.
+Backtest | Trying rules on past data | "would it have worked?; test my strategy on old data" | Backtest this rule with costs and out-of-sample data.
 Look-ahead bias | Using data not yet known then | "too good results" | Check the backtest for look-ahead bias.
 Survivorship bias | Ignoring what failed | "only the winners" | Does this data have survivorship bias?
 Paper trading | Practicing with fake money | "practice first" | Connect the bot to paper trading only.
