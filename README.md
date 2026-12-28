@@ -22,7 +22,9 @@ Open `index.html`. It works offline.
 - **Open a term.** See what it touches and why, in sentences like "Churn lowers LTV".
 - **Trace two terms.** Find the chain between any two ideas, such as Churn and Hashing.
 
-Prefer a plain searchable page? Open `list.html`.
+Prefer a plain searchable page? Open `list.html`. Want to learn the words? Open `quiz.html`, which brings back the ones you miss.
+
+Terms you can see, such as Modal, Easing and Contrast ratio, come with a small live demo.
 
 ## Use it from your AI tool
 

@@ -288,3 +288,6 @@ h1 {
     display: none;
   }
 }
+#demo {
+  margin: 14px 0;
+}

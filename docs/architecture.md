@@ -10,6 +10,7 @@ flowchart LR
   V -->|build| T[assets/terms.js]
   T --> H[index.html: hologram]
   T --> P[list.html: plain page]
+  T --> Q[quiz.html: quiz]
   V -->|find, connect, blueprint| C[terminal and AI assistants]
   S[SKILL.md] --> C
 ```
@@ -26,6 +27,8 @@ Path | Job
 `assets/search.js` | Search for both pages
 `index.html`, `assets/hologram.*` | The hologram
 `list.html`, `assets/list.*` | The plain searchable page
+`quiz.html`, `assets/quiz.*` | A quiz that brings missed terms back
+`assets/demos.js` | Small live demos shown on all three pages
 `SKILL.md` | What an assistant reads when the repo is installed as a skill
 `.agents/skills/extend-vocab/` | Skill for agents that work on this repo
 `tests/` | Tests for the content, the search and the generated file

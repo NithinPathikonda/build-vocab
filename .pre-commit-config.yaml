@@ -36,7 +36,7 @@ repos:
           - --strict
           - --force-scope
           - --scopes
-          - terms,links,blueprints,cli,search,hologram,list,skill,docs,ci,deps,repo
+          - terms,links,blueprints,cli,search,hologram,list,quiz,demos,skill,docs,ci,deps,repo
 
   - repo: local
     hooks:

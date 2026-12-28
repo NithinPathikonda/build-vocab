@@ -48,6 +48,10 @@ Also: ecommerce, shop, sell products
 - Use four to seven stages, in the order the work happens, with two to four terms each.
 - Pick terms that change the result. A blueprint isn't a list of everything related.
 
+## Demos
+
+If seeing a term is quicker than reading about it, add a demo to `assets/demos.js` under `field/Term`. Keep it to a few lines, make it show only that idea, and use `var(--a)` for color.
+
 ## Accuracy
 
 If you aren't sure a definition is right, check a reliable source or leave it out. Write everything in your own words. Health, legal and money entries explain vocabulary and never give advice.

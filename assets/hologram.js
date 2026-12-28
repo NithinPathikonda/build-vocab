@@ -222,7 +222,7 @@
     lit = ns.map(([j, k]) => (L[k][0] === i ? [i, j] : [j, i]));
     rings = [[0, 0.62, 1]];
     const t = T[i];
-    panel(`<h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”<br>${esc(t.title)}</p><p class="ask">${esc(t.ask)}</p>
+    panel(`<h2>${esc(t.term)}</h2><p>${esc(t.means)}</p><p class="dim">You might say “${esc(t.said)}”<br>${esc(t.title)}</p><div id="demo"></div><p class="ask">${esc(t.ask)}</p>
 <div class="act"><button class="main" data-copy="ask">Copy sentence</button><button data-act="from">Trace to another term</button></div>
 ${
   ns.length
@@ -244,6 +244,7 @@ ${
           `<button class="row" data-go="${x.i}"><b>${esc(x.term)}</b><small>${esc(x.means)}</small></button>`,
       )
       .join('')}`);
+    window.showDemo($('demo'), t);
     if (push) go(t.slug);
   }
   function build(b, push = true) {

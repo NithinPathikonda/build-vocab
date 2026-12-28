@@ -154,3 +154,18 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
     )
     expected = [[f"{t.field}/{t.term}" for t in vocab.find(real.terms, q)[:10]] for q in queries]
     assert json.loads(result.stdout) == expected
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
+def test_every_demo_belongs_to_a_term(real: vocab.Vocabulary) -> None:
+    script = (
+        "const window = {}; eval(require('fs').readFileSync(process.argv[1], 'utf8'));"
+        "console.log(JSON.stringify(Object.keys(window.DEMOS)))"
+    )
+    result = subprocess.run(
+        ["node", "-e", script, str(vocab.ROOT / "assets" / "demos.js")],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert set(json.loads(result.stdout)) <= {f"{t.field}/{t.term}" for t in real.terms}
