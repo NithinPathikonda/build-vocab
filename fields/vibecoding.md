@@ -23,7 +23,7 @@ Term | What it means | What you might say without it | Say this to Claude
 Prompt | The instruction you give the model | "what I type" | Rewrite my prompt so it states the goal, constraints and output format.
 System prompt | Standing instructions that apply to the whole conversation | "tell it how to always behave" | Write a system prompt for a support bot that only answers from our help docs.
 Context | Everything the model can see while answering | "it doesn't know my project" | Before answering, read README.md and src/ for context.
-Context window | The most text the model can consider at once | "it forgot what I said" | Summarize our decisions into NOTES.md so they survive the context window filling up.
+Context window | The most text the model can consider at once | "it forgot what I said; everything it can keep in mind" | Summarize our decisions into NOTES.md so they survive the context window filling up.
 Few-shot examples | Sample inputs and outputs that show the pattern | "do it like this one" | Here are three few-shot examples of the tone I want. Match them.
 Output format | The exact shape you want back | "give it to me neatly" | Output format: a table with columns name, price and link. No other text.
 Grounding | Tying answers to real sources | "don't make stuff up" | Ground every claim in the attached file and quote the line you used.

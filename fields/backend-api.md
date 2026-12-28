@@ -14,7 +14,7 @@ WebSocket | Open two-way live connection | "live chat" | Use WebSockets for chat
 Server-sent events | One-way live stream from the server | "text typing out live" | Stream the response with server-sent events.
 Payload | The main data in a request or response | "the stuff you send" | Validate the payload and return 400 with field errors.
 Status code | Number that gives the result, like 404 | "error number" | Return the correct status code for each failure.
-Rate limiting | Cap on requests over time | "stop spam" | Rate limit login to 5 attempts per minute per IP.
+Rate limiting | Cap on requests over time | "stop spam; stop one user hammering the server" | Rate limit login to 5 attempts per minute per IP.
 API key | Secret identifying the caller | "the password for the API" | Read the API key from an environment variable, never from code.
 SDK | Ready-made toolkit for building with a service | "their official code" | Use the official SDK instead of raw HTTP calls.
 API versioning | Changing an API without breaking users | "old apps stopped working" | Version the API under /v1 and keep it backward compatible.
