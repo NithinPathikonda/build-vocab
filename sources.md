@@ -928,3 +928,43 @@ vibecoding/Diff | Diff | https://en.wikipedia.org/wiki/Diff
 vibecoding/Regression | Software regression | https://en.wikipedia.org/wiki/Software_regression
 vibecoding/Technical debt | Technical debt | https://en.wikipedia.org/wiki/Technical_debt
 vibecoding/Hardcoded | Hard coding | https://en.wikipedia.org/wiki/Hard_coding
+video-audio-photo/Aspect ratio | Aspect ratio (image) | https://en.wikipedia.org/wiki/Aspect_ratio_(image)
+video-audio-photo/Wide / medium / close-up shot | Shot (filmmaking) | https://en.wikipedia.org/wiki/Shot_(filmmaking)
+video-audio-photo/Low angle / high angle | Low-angle shot | https://en.wikipedia.org/wiki/Low-angle_shot
+video-audio-photo/Dutch angle | Dutch angle | https://en.wikipedia.org/wiki/Dutch_angle
+video-audio-photo/Rule of thirds | Rule of thirds | https://en.wikipedia.org/wiki/Rule_of_thirds
+video-audio-photo/Depth of field | Depth of field | https://en.wikipedia.org/wiki/Depth_of_field
+video-audio-photo/Bokeh | Bokeh | https://en.wikipedia.org/wiki/Bokeh
+video-audio-photo/Focal length | Focal length | https://en.wikipedia.org/wiki/Focal_length
+video-audio-photo/Exposure | Exposure (photography) | https://en.wikipedia.org/wiki/Exposure_(photography)
+video-audio-photo/ISO | Film speed | https://en.wikipedia.org/wiki/Film_speed
+video-audio-photo/Shutter speed | Shutter speed | https://en.wikipedia.org/wiki/Shutter_speed
+video-audio-photo/Golden hour | Golden hour (photography) | https://en.wikipedia.org/wiki/Golden_hour_(photography)
+video-audio-photo/Rim light | Backlighting (lighting design) | https://en.wikipedia.org/wiki/Backlighting_(lighting_design)
+video-audio-photo/Chiaroscuro | Chiaroscuro | https://en.wikipedia.org/wiki/Chiaroscuro
+video-audio-photo/Color grading | Color grading | https://en.wikipedia.org/wiki/Color_grading
+video-audio-photo/Storyboard | Storyboard | https://en.wikipedia.org/wiki/Storyboard
+video-audio-photo/B-roll | B-roll | https://en.wikipedia.org/wiki/B-roll
+video-audio-photo/Jump cut | Jump cut | https://en.wikipedia.org/wiki/Jump_cut
+video-audio-photo/Match cut | Match cut | https://en.wikipedia.org/wiki/Match_cut
+video-audio-photo/J-cut / L-cut | L cut | https://en.wikipedia.org/wiki/L_cut
+video-audio-photo/Montage | Montage (filmmaking) | https://en.wikipedia.org/wiki/Montage_(filmmaking)
+video-audio-photo/Tracking shot | Tracking shot | https://en.wikipedia.org/wiki/Tracking_shot
+video-audio-photo/Dolly / pan / tilt | Camera dolly | https://en.wikipedia.org/wiki/Camera_dolly
+video-audio-photo/Frame rate | Frame rate | https://en.wikipedia.org/wiki/Frame_rate
+video-audio-photo/Lower third | Lower third | https://en.wikipedia.org/wiki/Lower_third
+video-audio-photo/Voiceover | Voice-over | https://en.wikipedia.org/wiki/Voice-over
+video-audio-photo/Captions / SRT | SubRip | https://en.wikipedia.org/wiki/SubRip
+video-audio-photo/Codec | Video codec | https://en.wikipedia.org/wiki/Video_codec
+video-audio-photo/Bitrate | Bit rate | https://en.wikipedia.org/wiki/Bit_rate
+video-audio-photo/BPM | Tempo | https://en.wikipedia.org/wiki/Tempo
+video-audio-photo/Key and scale | Key (music) | https://en.wikipedia.org/wiki/Key_(music)
+video-audio-photo/Chord progression | Chord progression | https://en.wikipedia.org/wiki/Chord_progression
+video-audio-photo/Mixing | Audio mixing | https://en.wikipedia.org/wiki/Audio_mixing
+video-audio-photo/Mastering | Mastering (audio) | https://en.wikipedia.org/wiki/Mastering_(audio)
+video-audio-photo/EQ | Audio equalization | https://en.wikipedia.org/wiki/Audio_equalization
+video-audio-photo/Compression | Dynamic range compression | https://en.wikipedia.org/wiki/Dynamic_range_compression
+video-audio-photo/Reverb | Reverberation | https://en.wikipedia.org/wiki/Reverberation
+video-audio-photo/Foley | Foley (sound design) | https://en.wikipedia.org/wiki/Foley_(sound_design)
+video-audio-photo/Sample rate | Sampling (signal processing) | https://en.wikipedia.org/wiki/Sampling_(signal_processing)
+video-audio-photo/Text-to-speech | Speech synthesis | https://en.wikipedia.org/wiki/Speech_synthesis
