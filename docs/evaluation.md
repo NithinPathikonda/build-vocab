@@ -25,6 +25,10 @@ Plain request | 74% | 8 of 10
 Generic "think like a professional" prompt | 79% | 8 of 10
 Rewritten blueprint brief | 84% | 8 of 10
 
+Each project was meant to be judged twice. Only 15 of the 20 judgings finished.
+
+The list page's brief ("Copy as a brief") was never tested; it was updated to follow the same private-checklist framing.
+
 ## What this means for future changes
 
 - Never assume a brief helps without blind testing it against a plain request.
