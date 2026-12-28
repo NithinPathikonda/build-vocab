@@ -1,24 +1,58 @@
 # Build Vocab
 
-The exact words for what you want to build with Claude. Look something up by describing it badly; get the real term and a sentence you can paste.
+**Know the feeling, not the word?** Describe it badly, get the exact term, and see how it connects to everything else you're building.
 
-You think | The term | You tell Claude
+![The hologram assembling the terms for a multiplayer game, stage by stage](docs/hologram.gif)
+
+You think | The term | You tell your AI
 ---|---|---
-"dropdown I can type in" | **Combobox** | Replace the country select with a combobox.
 "hits feel weak" | **Hit pause** | Add 60ms of hit pause on heavy attacks.
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
+"remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-## Use it
+1,200+ terms, 32 fields, 430+ explained connections, 12 blueprints. No install, no account, no dependencies.
 
-**In a browser:** open `index.html`. It works offline.
+## The hologram
 
-**In a terminal** (Python 3, nothing to install):
+Download the repo and open `index.html`. It works offline.
+
+- **Assemble a blueprint.** Pick a SaaS app, a game, a store or a smart device. The terms you need fly into stages, and one click copies a brief for your AI.
+- **Open a term.** See what it touches and why, in sentences like "Churn lowers LTV".
+- **Trace two terms.** Find the chain between any two ideas, such as Churn and Hashing.
+
+Prefer a plain searchable page? Open `list.html`.
+
+## Use it from your AI tool
+
+This folder is a skill, so your assistant can look up terms while it works.
+
+Claude Code:
+
+```bash
+git clone https://github.com/NithinPathikonda/build-vocab.git ~/.claude/skills/build-vocab
+```
+
+Google Antigravity:
+
+```bash
+git clone https://github.com/NithinPathikonda/build-vocab.git ~/.gemini/config/skills/build-vocab
+```
+
+## Use it in a terminal
+
+Needs Python 3 only.
 
 ```bash
 python3 vocab.py find "box that pops up over the page"
 ```
 
-**Inside Claude Code, in every project:** put this folder at `~/.claude/skills/build-vocab`. Claude then looks up terms when your request is vague, or when you type `/build-vocab`.
+```bash
+python3 vocab.py connect "churn"
+```
+
+```bash
+python3 vocab.py blueprint "clothing brand"
+```
 
 ## Fields
 
@@ -55,20 +89,20 @@ python3 vocab.py find "box that pops up over the page"
 - [Web and frontend](fields/web-frontend.md)
 - [Writing and content](fields/writing-content.md)
 
-## Add a term
+## Add to it
 
-Add a row to a file in `fields/`, or create a new file with the same table layout:
+Everything is a plain table, so a good first contribution is one row.
 
-```
-Term | What it means | What you might say without it | Say this to Claude
-```
+- **A term:** add a row to a file in `fields/`. The third column matters most: write what someone would really say when they don't know the word.
+- **A connection:** add a row to `links.md`. It has to read as a true sentence, left to right.
+- **A blueprint:** add a section to `blueprints.md`.
 
-Then check it and refresh the page:
+Then check your work, which also refreshes the pages:
 
 ```bash
 python3 vocab.py build
 ```
 
-The third column matters most, because it is how people find a word they don't know yet. Write what someone would really say.
+Working with an AI agent? It should read [AGENTS.md](AGENTS.md) first.
 
 The health, property, stocks, finance, crypto and legal entries explain vocabulary. They are not advice.

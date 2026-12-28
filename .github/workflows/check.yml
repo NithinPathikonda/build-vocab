@@ -1,0 +1,13 @@
+name: Check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every entry, connection and blueprint is valid
+        run: python3 vocab.py build
+      - name: terms.js matches the tables
+        run: git diff --exit-code terms.js
