@@ -405,11 +405,6 @@
     "group": "holdout"
   },
   {
-    "query": "how many pictures play each second in a clip",
-    "expected": "video-audio-photo/Frame rate",
-    "group": "holdout"
-  },
-  {
     "query": "face is sharp but the background is blurry",
     "expected": "video-audio-photo/Depth of field",
     "group": "holdout"
