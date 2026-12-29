@@ -89,6 +89,7 @@ Read it back one sentence at a time:
 - **Does each word do what the sentence says?** "Ambient occlusion so corners stay readable" is wrong, because ambient occlusion darkens corners.
 - **Do any two sentences disagree?** For example, a two-story house and a first version with one floor.
 - **Is anything from step 1 still vague or missing?** Check the platform, the size, and what counts as finished.
+- **What is the easiest way to cheat this?** Imagine someone reaching the goal while skipping the point of it. If the request allows that, find the word for what prevents it. A horror game was built with every word followed, yet sprinting won it in 10 seconds because nothing limited running. The missing word was "stamina".
 - **Would plain words do the same job?** If so, take the special word out.
 
 ### 10. Report, and save only if asked
@@ -184,7 +185,7 @@ Find the 10 to 20 professional words that would make this request exact, then re
    - Coding agent: one short, precise request.
    - Chat app: one self-contained message.
    - Video or image generator: subject, action, shot, camera movement, light, style, then things to avoid.
-7. Check it sentence by sentence before showing me. Does each word really do what the sentence says? Do any sentences disagree? Is the platform, size or finish line missing? Fix what you find.
+7. Check it sentence by sentence before showing me. Does each word really do what the sentence says? Do any sentences disagree? Is the platform, size or finish line missing? What is the easiest way to cheat it, and does the request prevent that? Fix what you find.
 
 Give me the final request first, then the words grouped by decision (meaning under 12 words, with a link), then what you couldn't confirm.
 ```
