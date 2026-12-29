@@ -10,7 +10,7 @@ You think | The term | You tell your AI
 "it charged twice" | **Idempotency** | Make the payment endpoint idempotent with an idempotency key.
 "remind me before I forget" | **Spaced repetition** | Build flashcards with spaced repetition.
 
-1,395 terms, 37 fields, 1,201 explained connections, 26 blueprints and 66 live demos. 1,163 terms link to a source. No account, no dependencies.
+1,414 terms, 37 fields, 1,223 explained connections, 26 blueprints and 66 live demos. 1,182 terms link to a source. No account, no dependencies.
 
 **© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
