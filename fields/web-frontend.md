@@ -65,7 +65,7 @@ Perceived performance | How fast a page feels to the person using it | "feels sl
 Live region | ARIA area announcing updates without moving keyboard focus | "screen reader misses status changes on the page" | Announce interviewer state changes in a polite ARIA live region.
 View Transition API | Browser API animating smooth changes between DOM states | "layout snaps sharply when views swap" | Use the View Transition API to animate swapping the camera and interviewer tiles.
 @starting-style | CSS rule setting starting values for first-display transitions | "popup appears abruptly with no entrance animation" | Use @starting-style so the popover fades and slides in on first display.
-CSS custom properties | Reusable CSS variables inherited through the cascade | "switch the whole color theme with one toggle" | Drive both Studio and Arena themes from CSS custom properties on the root element.
+CSS custom properties | Reusable CSS variables inherited through the cascade | "change colors everywhere from one place" | Drive both Studio and Arena themes from CSS custom properties on the root element.
 oklch() | CSS color format using lightness, chroma and hue | "vivid colors that stay readable at the same brightness" | Define the dark and light palettes in oklch() with consistent contrast.
 :focus-visible | CSS selector showing focus rings for keyboard use only | "outline appears after clicks, but keyboard users need one" | Style keyboard focus rings with :focus-visible so mouse clicks stay clean.
 Canvas API | Browser 2D drawing surface for animations and visuals | "draw live graphics and particles in the browser" | Draw the audio-reactive halo and particle burst with the 2D Canvas API.
