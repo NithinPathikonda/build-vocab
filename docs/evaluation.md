@@ -30,7 +30,7 @@ Rewritten blueprint brief | 75.2% | 6.6 | 13
 - **One failure decides the average.** Its online course page had a script error, loaded blank and scored 0. That is a real result, so it stays in. Across the other nine projects it averaged 84%, against 74% for the plain request.
 - **Early numbers misled us.** With 8 projects judged it looked 9 points ahead. The crash was in the last two.
 
-Limits: one model, one build per prompt, single-page builds, and AI judges. The list page's brief ("Copy as a brief") and looking up single terms were never tested.
+Limits: one model, one build per prompt, single-page builds, and AI judges. The list page's brief ("Copy as a brief") and looking up single terms were never tested. The line asking for a small first version was later removed from both briefs, so these scores belong to the earlier wording.
 
 ## Plain request against a vocabulary request
 

@@ -795,7 +795,7 @@ ${steps
       '- Use only the items that change the result here. Skip the rest without mentioning them.',
       '- Never show these terms, the stages or your planning to the people who will use it. Everything they see is in everyday words.',
       '- Think about what usually goes wrong for real people and handle it.',
-      '- Keep the first version small and finished. Suggest a default for each choice, and ask me only when a wrong guess would be costly.',
+      '- Finish everything you include, and don’t make the project smaller than I asked for. Suggest a default for each choice, and ask me only when a wrong guess would be costly.',
       '',
       b.stages
         .map((s) => s.name + '\n' + s.terms.map((i) => `- ${T[i].term}: ${T[i].means}`).join('\n'))
