@@ -539,3 +539,37 @@ crypto-web3/Reentrancy | hacker calls withdraw twice before balance updates; sne
 crypto-web3/Audit | outside experts hunt bugs before launch day; paid security check reviewing every code line; independent test checking contract protects user cash; safety exam catching holes prior to live
 crypto-web3/Multisig | needs two of three bosses to approve move; shared safe requiring multiple keys to spend; group wallet stopping one hacker stealing all; team lock needing several signatures first
 crypto-web3/Cold storage | keep secret keys offline on metal or USB; unplugged hardware device safe from web hackers; lock coin access away from internet threats; offline backup protecting big long term savings
+data-analytics/Data cleaning | fix messy spreadsheet errors and blanks; tidy dirty rows before making charts; scrub typos weird dates and broken text; clean up raw info for honest sums
+data-analytics/Missing values | empty cells messing up my column math; blank spots where answers never got typed; handle gaps before taking average score; spot incomplete entries inside table
+data-analytics/Outlier | crazy huge number wrecking the average; weird spike far away from other dots; single extreme sale bending whole chart; check unusual row before deleting anything
+data-analytics/Deduplication | erase copycat rows of same person; merge twin email accounts inside list; remove repeat signups inflating user count; keep latest copy drop duplicate records
+data-analytics/ETL | pull info fix it save into warehouse; daily job moving sales from app to reports; gather raw files reshape and load table; copy transform and store analytics automatically
+data-analytics/Data pipeline | automatic pipe moving numbers every night; self running flow feeding fresh charts daily; chain of steps keeping reports updated; safe job you can rerun without repeats
+data-analytics/Web scraping | automatically copy prices off web pages; robot gathers public listings into sheet; pull table text straight from online site; grab website info when no feed exists
+data-analytics/Data warehouse | giant central store for company reports; one big home merging all sales history; dedicated storage built for heavy analytics; keep years of records ready to chart
+data-analytics/Data dictionary | plain guide explaining every column name; sheet telling what weird table codes mean; legend translating labels for new teammates; reference list defining each stored field
+data-analytics/Pivot table | group totals by month and store name; quick Excel summary flipping rows sideways; cross tab counting orders by region; roll long list into neat category grid
+data-analytics/EDA | quick first peek inside brand new dataset; hunt surprises patterns and bugs right away; explore numbers with fast starter graphs; check what raw sheet is hiding
+data-analytics/Mean vs median | regular average versus true middle person; huge boss pay skews normal math; pick middle value ignoring rare billionaires; compare two ways summarizing typical salary
+data-analytics/Percentile | score beating ninety percent of everyone else; line marking top ten or slowest five; rank showing where my value sits; typical versus worst case wait times
+data-analytics/Distribution | shape showing how values scatter across range; check if scores bunch up or spread wide; see common answers beside rare extremes; plot full spread instead of one average
+data-analytics/Correlation vs causation | two lines rise together without causing each; ice cream sales do not cause sunburns; linked numbers versus proven real trigger; check if A truly creates B
+data-analytics/Confounder | secret third thing fooling both numbers; hidden factor driving two unrelated trends; sneaky variable tricking your study result; check what else explains the link
+data-analytics/Statistical significance | is this win real or pure luck; check if test difference beats random chance; math proof gap is not a fluke; tell lucky flip from true effect
+data-analytics/Confidence interval | honest error bar showing likely true range; low to high guess around survey score; how wiggle room big is our estimate; range where real answer probably lands
+data-analytics/Sample size | how many people must answer my survey; enough test visits to spot real win; count needed so results stop bouncing; pick crowd size before starting quiz
+data-analytics/Selection bias | unfair poll because only friends replied; skewed survey missing half real crowd; bad group pick ruins whole result; check who never got asked at all
+data-analytics/Hypothesis | clear guess we can test with numbers; concrete claim proven true or false; turn hunch into fair checkable test; predict outcome before running experiment
+data-analytics/Cohort analysis | group buyers by month they first joined; check if January users stick longer; compare loyalty across signup start dates; track rookie waves side by side
+data-analytics/Funnel analysis | spot exact step where shoppers quit; count visitors dropping between cart and pay; see which page leaks most buyers; step by step drop off percentage chart
+data-analytics/Time series | numbers lined up week after week; chart tracking daily sales over years; ordered readings showing ups downs trends; analyze monthly growth and yearly waves
+data-analytics/Seasonality | sales always jump every December holiday; repeating summer dip or Monday rush; predictable calendar pattern inside yearly graph; adjust numbers for regular holiday spikes
+data-analytics/Dashboard | single screen showing vital business scores; live wall of key charts at glance; simple control view answering three questions; quick summary tracking wins every morning
+data-analytics/Data visualization | turn dry spreadsheet rows into clear pictures; pick best graph matching my story; show numbers visually people read fast; build clean charts replacing giant tables
+data-analytics/Histogram | bar chart counting ages inside buckets; see which score range happens most; group numbers into bins showing shape; vertical bars showing how often values hit
+data-analytics/Scatter plot | graph of dots comparing two numbers; spot trend cloud linking price and sales; XY points checking if two items climb; see clustered dots and lone weird ones
+data-analytics/Heatmap | color grid where dark means super busy; rainbow table showing hot hours each day; spot peak times using warm cool squares; quick shaded map of high low activity
+data-analytics/Box plot | whisker chart comparing spread across groups; see middle range and weird dots fast; compact side by side score summary; show lowest typical and highest per team
+data-analytics/Sankey diagram | wide flowing ribbons tracing where money goes; split budget streams across stages visually; band graph showing paths buyers travel; thick arrows mapping input into outcomes
+data-analytics/Drill-down | click big bar to inspect smaller details; zoom straight from region down to store; tap chart piece to peek underneath; dig deeper inside summary report numbers
+data-analytics/Event tracking | record every button tap inside my app; log signup clicks and video plays; save user actions to measure later; plan names for every tracked interaction
