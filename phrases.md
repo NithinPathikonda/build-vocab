@@ -403,3 +403,30 @@ architecture-construction/Change order | written deal altering work mid build; e
 architecture-construction/Rough-in | put pipes wires and ducts inside open walls; early hookups installed before plaster boards close; skeleton plumbing placed behind bare wooden studs; pre wall step inspected before insulation goes up
 architecture-construction/Punch list (snag list) | short list of small fixes before final handover; paint touchups and sticky doors left at end; final walkthrough checklist builder must finish; remaining tiny repairs before paying last bill
 architecture-construction/Retainage | hold back part of pay until work finishes; keep ten percent cash ensuring builder returns; delayed last slice of money until defects fixed; withheld payment protecting owner at job end
+automation-integration/Workflow automation | run boring repeat steps without me; robot handles daily tasks by itself; connect jobs so computer finishes them; stop doing same clicks every morning
+automation-integration/Trigger | event that starts the whole flow; kick off job when new email lands; alert begins tasks after form arrives; row added to sheet wakes system
+automation-integration/Action | next step carried out after event; automatically send text or make draft; robot saves file once started; actual job performed when rule fires
+automation-integration/Conditional logic | take path A or B by rule; if bill exceeds budget pause step; branch tasks based on yes or no; pick different routes for big orders
+automation-integration/Approval step | stop and ask human before continuing; wait for boss thumbs up first; pause flow until I click okay; check with person before sending live
+automation-integration/Batch processing | handle five hundred files all together; run huge pile in one go; process whole folder overnight automatically; do many items at once cleanly
+automation-integration/Dry run | test steps without changing real stuff; pretend mode showing what would happen; safe preview before deleting or sending; practice pass listing edits with zero risk
+automation-integration/Script | tiny program built for one chore; quick file renaming photos by date; short helper code automating small task; simple recipe computer follows every Friday
+automation-integration/CLI | tool controlled by typing text commands; run app right inside black terminal; text box utility with no buttons; program started by typing short flags
+automation-integration/Regex | search pattern catching all phone numbers; smart filter matching email shapes in text; weird code finding dates inside notes; find lines fitting strict text rule
+automation-integration/Parsing | pull tidy columns out of messy text; break raw notes into usable pieces; read receipt lines into date and price; extract neat fields from long log
+automation-integration/Browser automation | robot clicks buttons on website for me; code drives Chrome to fill forms; automatic script logs in and downloads; pretend user tapping links by itself
+automation-integration/No-code / low-code | build useful apps without heavy programming; drag visual blocks instead of typing; make simple tool with almost zero typing; easy visual builder for non coders
+automation-integration/Bot | little helper living inside chat app; Discord friend answering slash commands automatically; program replying inside Slack or Telegram; robot user posting daily group reminders
+automation-integration/Browser extension | tiny add on button inside Chrome; extra tool plugged into web toolbar; mini helper running on visited pages; installable widget adding website shortcuts
+automation-integration/JSON | curly bracket text file holding neat info; standard data file websites swap around; nested key value text format apps read; readable pack of lists and labels
+automation-integration/CSV | simple text table split by commas; plain spreadsheet file Excel opens cleanly; flat rows exported from web app; easy list sharing data between tools
+automation-integration/YAML | clean indented settings file with no braces; human friendly text list for app options; simple config format using spaces and colons; tidy setup sheet easy to edit
+automation-integration/Markdown | quick text formatting with stars and hashes; bold words and headings in plain notes; simple typing symbols turning into styled doc; lightweight notes format used on GitHub
+automation-integration/Data mapping | match old field name to new column; connect first name here to full name there; chart showing where each piece lands; link fields properly across two different apps
+automation-integration/Two-way sync | keep both calendars matching all the time; edit on phone updates laptop copy too; changes bounce back and forth cleanly; keep two lists identical after edits
+automation-integration/Import / export | pull files in or push mine out; bring contacts into new app easily; download my saved stuff as a copy; move records between old and new tools
+automation-integration/Integration | connect two apps so they share news; make store orders appear in Slack; tie calendar and email together smoothly; plug two tools into one flow
+automation-integration/OCR | read typed words right off a photo; scan paper receipt into editable text; pull letters out of picture or PDF; turn camera snap into searchable words
+automation-integration/Fallback | backup plan when main tool breaks; switch to option B if website dies; spare path keeping job running on failure; safe alternate route during an outage
+automation-integration/Error notification | text me right away when job fails; alert when nightly task quietly stops; warning email showing broken step details; tell me immediately something went wrong
+automation-integration/Log | diary listing every time job ran; history record showing wins and errors; saved trail checking if task happened; text record of past runs and results
