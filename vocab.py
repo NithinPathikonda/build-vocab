@@ -183,6 +183,15 @@ def spellings(term: str) -> set[str]:
     return {term.lower(), bare.lower(), *(part.strip().lower() for part in bare.split(" / "))}
 
 
+def known_spellings(term: str) -> set[str]:
+    """Return accepted spellings plus parenthetical aliases for `vocab.py known`.
+
+    Kept separate from `spellings()` so `Resolver` stays strict on domain disambiguators.
+    """
+    aliases = {part.strip().lower() for part in re.findall(r"\(([^)]+)\)", term) if part.strip()}
+    return spellings(term) | aliases
+
+
 class Resolver:
     """Turns a name written in links.md or blueprints.md into a position in the term list."""
 
@@ -491,9 +500,11 @@ def command_pack(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
 
 
 def find_known(terms: list[Term], name: str) -> list[Term]:
-    """Return the terms saved under a name, ignoring case, hyphens and plurals."""
+    """Return the terms saved under a name or bracketed alias, ignoring case and plurals."""
     wanted = words(name)
-    return [term for term in terms if any(words(way) == wanted for way in spellings(term.term))]
+    return [
+        term for term in terms if any(words(way) == wanted for way in known_spellings(term.term))
+    ]
 
 
 def command_known(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
