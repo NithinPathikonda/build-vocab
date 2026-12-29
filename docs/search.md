@@ -5,7 +5,7 @@ Search has to turn "it charged twice" into Idempotency. It uses word matching, n
 1. **Split** the description into lowercase words and drop a final plural or verb s.
 2. **Skip** common words such as "the", "without" and "make", unless nothing else is left.
 3. **Match** each word against every column. A word also matches if one starts with the other, so "tax" finds "taxation". That counts for half at most, and less when the lengths differ more, so "soft" barely matches "software". British and American spellings, such as colour and color, also match and count for 0.6.
-4. **Weigh** each match by column: name 5, what you might say 5, meaning 4, example 1. Only the best column counts for each word.
+4. **Weigh** each match by column: name 5, what you might say 5, meaning 4, everyday phrases 1, example 1. Only the best column counts for each word.
 5. **Boost** rare words. A word found in 3 entries says more than one found in 300.
 6. **Favor** entries that match more of the description. An entry matching every word keeps its full score, and one matching few words loses up to half.
 7. **Add a bonus** if the whole phrase appears in the name or in what you might say.
@@ -41,6 +41,23 @@ Right first results it flags, `tune` | 9 of 61 | 6 of 61
 Many wrong results still come without a warning.
 
 **Everyday synonyms were tried and removed.** About 60 groups, such as picture, image, photo and frame, put two more `tune` cases first but changed nothing on `holdout`: 37 of 59 first and 46 in the first five, with or without them. They also made the warning miss more wrong results on `tune`.
+
+## Everyday search phrases (`phrases.md`)
+
+On 29 December 2026 we added `phrases.md` with four handcrafted everyday descriptions (5 to 12 words each, never using the term's own name) for every term in six fields: `gaming` (54), `web-frontend` (59), `finance-accounting` (34), `law-contracts` (37), `video-audio-photo` (46), and `product-project` (35) — 265 rows total. Phrases feed search only and are never displayed on the pages.
+
+Weight tested on `tune` (80 cases, `holdout` not run):
+
+Weight | Top 1 | Top 5
+---|---|---
+None (baseline) | 61/80 (76.2%) | 68/80 (85.0%)
+**1 (kept)** | **62/80 (77.5%)** | **68/80 (85.0%)**
+2 | 62/80 (77.5%) | 66/80 (82.5%)
+3 | 61/80 (76.2%) | 66/80 (82.5%)
+4 | 58/80 (72.5%) | 66/80 (82.5%)
+5 | 53/80 (66.2%) | 64/80 (80.0%)
+
+Weights 3, 4 and 5 lowered Top 5 because only 6 of 37 fields have phrases yet, so common words inside four extra sentences drowned out the other 31 fields. Keeping weight **1** (matching `ask`) raises Top 1 to 62/80 while holding Top 5 at 68/80.
 
 ## Limits
 
