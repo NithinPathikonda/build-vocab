@@ -14,6 +14,8 @@ You think | The term | You tell your AI
 
 **© 2026 Nithin Pathikonda. All rights reserved.** You're welcome to look around and star it. Using, copying or changing it needs written permission: see [LICENSE](LICENSE).
 
+**New here?** The [user guide](docs/user-guide.md) covers setup, everyday use and prompts to copy.
+
 ## The hologram
 
 Open `index.html`. It works offline.
