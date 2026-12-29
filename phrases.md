@@ -573,3 +573,36 @@ data-analytics/Box plot | whisker chart comparing spread across groups; see midd
 data-analytics/Sankey diagram | wide flowing ribbons tracing where money goes; split budget streams across stages visually; band graph showing paths buyers travel; thick arrows mapping input into outcomes
 data-analytics/Drill-down | click big bar to inspect smaller details; zoom straight from region down to store; tap chart piece to peek underneath; dig deeper inside summary report numbers
 data-analytics/Event tracking | record every button tap inside my app; log signup clicks and video plays; save user actions to measure later; plan names for every tracked interaction
+databases/Schema | blueprint listing tables columns and links; exact layout organizing all app records; decide what boxes store user info; plan database structure before coding
+databases/Relational database | tidy connected tables queried like smart spreadsheets; strict structured rows linked by IDs; classic SQL store keeping orders clean; reliable tables matching facts together
+databases/NoSQL | flexible document store without rigid tables; save messy varied items inside one bucket; skip strict columns for changing shapes; loose storage built for giant scale
+databases/Primary key | unique ID stamp naming every single row; secret serial number no two items share; permanent label picking exact one record; badge identifying user safely forever
+databases/Foreign key | link pointing row to another table ID; connect each order back to real buyer; enforce valid matching user on posts; bridge tying child record to parent
+databases/One-to-many | single buyer owns plenty of past orders; one teacher teaches thirty separate students; parent row linked to multiple child rows; user profile holding lots of comments
+databases/Many-to-many | students join many classes and vice versa; tags belong to lots of blog posts; middle helper table linking both sides; connect items when both can multiply
+databases/Normalization | store each phone number just one place; cut repeating text across messy tables; split info cleanly avoiding update mismatches; tidy design keeping facts non redundant
+databases/Denormalization | copy count right onto row for speed; trade extra space to skip slow links; duplicate user name inside order record; flatten data so reads fly fast
+databases/Constraint | strict rule blocking bad duplicate entries; force unique email on every signup; guard rails stopping empty required names; safety check enforced right by storage
+databases/Enum | locked dropdown allowing only three statuses; fixed list rejecting random made up words; limit column strictly to draft or live; preset valid choices keeping text neat
+databases/Migration | safe versioned script adding new column; step by step table change history; track edits cleanly across team computers; undoable file upgrading live storage structure
+databases/Seed data | fake starter rows filling empty test app; fifty sample products for local practice; dummy users loaded so screen looks real; quick starter pack for fresh setup
+databases/Soft delete | hide deleted row instead of erasing; keep trashed note for easy undo later; mark timestamp so user restores account; pretend erase preserving old audit trail
+databases/Audit log | permanent diary showing who changed price; history table tracking edits and times; blame free record of every update; see exact old and new values saved
+databases/CRUD | add view edit and remove app records; four basic buttons managing any list; create save update and erase customers; standard page actions for stored items
+databases/Query | ask storage to fetch top ten buyers; lookup command pulling matching rows fast; request filtering orders from last week; question returning exact saved facts
+databases/Join | stitch order row with matching buyer name; combine two linked tables in single lookup; glue user email beside their invoice; merge related columns side by side
+databases/Aggregation | roll raw rows into sum or count; add weekly sales total inside one ask; calculate average score across all students; group records to find totals fast
+databases/Index | sorted lookup map making slow search fly; book back guide skipping full page scan; speed trick helping find email instantly; shortcut cutting database wait time massively
+databases/Query plan | peek under hood why lookup runs slow; step chart showing scans and work done; inspect how server fetches my rows; diagnose heavy search before guessing fixes
+databases/N+1 query | loop firing hundred tiny lookups accidentally; list screen crawls asking one by one; hidden repeat calls hammering order table; fetch everything together instead of looping
+databases/Transaction | bank transfer where both halves finish together; undo everything if middle step crashes; money never vanishes halfway between accounts; all or nothing safe batch write
+databases/ACID | strict safety promises guarding money moves; never lose or half write bank transfer; rock solid rules keeping totals honest; dependable guarantees during sudden power crash
+databases/Deadlock | two tasks freeze waiting on each other; stuck traffic jam locking same rows; circle wait hanging whole app forever; fix lock order so writes unfreeze
+databases/Full-text search | find typed words inside long blog articles; rank matching news stories like mini Google; smart phrase lookup across text paragraphs; search inside notes without external engine
+databases/Vector database | find notes sharing similar hidden meaning; match vibe instead of exact spelling words; store AI number lists for smart search; look up closest related ideas fast
+databases/ORM | edit table rows using normal code objects; skip writing raw SQL by hand; friendly wrapper turning classes into queries; safer helper library speaking to storage
+databases/Connection pool | reuse open database lines instead of reopening; shared lane stopping too many visitor crashes; cap active links for bursty cloud apps; recycle ready pipes keeping lookups snappy
+databases/Replication | live backup copies staying matched in real time; spread read traffic onto extra mirror box; keep spare twin running if main dies; copy records automatically for safer uptime
+databases/Sharding | chop giant table across separate servers; split users A to M onto box one; scale huge data when single machine chokes; divide huge records into smaller slices
+databases/Row-level security | lock rows so users see only theirs; block Alice reading Bob private messages; automatic rule filtering every table ask; built in privacy guard per account
+databases/Backup and restore | nightly safety snapshot plus practice bringing back; recover wiped tables after big mistake; test saved copy actually loads cleanly; insurance folder protecting lost customer info
