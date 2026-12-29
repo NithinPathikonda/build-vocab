@@ -10,6 +10,7 @@ window.searchTerms = (() => {
     ['term', 5],
     ['said', 5],
     ['means', 4],
+    ['phrases', 1],
     ['ask', 1],
   ];
   const PREFIX_FACTOR = 0.5;
@@ -60,7 +61,7 @@ window.searchTerms = (() => {
     if (others && others.has(w) && SPELLING_FACTOR > best) best = SPELLING_FACTOR;
     return best;
   };
-  const index = T.map((t) => KEYS.map(([k]) => words(t[k])));
+  const index = T.map((t) => KEYS.map(([k]) => words(t[k] || '')));
   const keep = (text) => {
     const all = words(text),
       kept = all.filter((w) => !STOP.has(w));
@@ -119,7 +120,7 @@ window.searchTerms = (() => {
     } else {
       const meaningful = new Set(words(text).filter((w) => !STOP.has(w)));
       total = meaningful.size;
-      const haystack = new Set(KEYS.flatMap(([k]) => words(term[k])));
+      const haystack = new Set(KEYS.flatMap(([k]) => words(term[k] || '')));
       hits = 0;
       for (const q of meaningful) {
         for (const w of haystack) {

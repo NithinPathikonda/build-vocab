@@ -67,7 +67,7 @@ SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
 # Keep the weights, bonuses and stop words in step with assets/search.js.
-WEIGHTS = {"term": 5, "said": 5, "means": 4, "ask": 1}
+WEIGHTS = {"term": 5, "said": 5, "means": 4, "phrases": 1, "ask": 1}
 BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
