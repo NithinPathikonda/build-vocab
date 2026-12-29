@@ -7,10 +7,10 @@ description: Looks up or researches the exact professional term for something de
 
 The entries are tables in `fields/*.md` next to this file. Each has a term, its meaning, what people say without it, and a sentence to give Claude.
 
-1. For a project or a domain covered thinly here, follow `docs/finding-words.md`.
+1. For a project or a domain covered thinly here, follow `docs/finding-words.md` from start to finish. It says how deep to go and when to stop. Don't skip the coverage table (step 6) or the check of the finished request (step 9).
 2. Check the repository first: run `python3.15 <this folder>/vocab.py fields`, then read the whole matching files in `fields/` instead of trusting a single search. For quick single-term lookups, run `python3.15 <this folder>/vocab.py find "<words>"` (add `--field gaming` to narrow it).
 3. If `vocab.py find` prints a weak match warning, do not present that result as the answer. Read the matching file in `fields/` or follow `docs/finding-words.md` instead.
-4. When coverage in `fields/` is thin or missing, research authoritative sources using the steps in `docs/finding-words.md`, confirm every definition and URL by opening the page, and label anything unconfirmed.
+4. When coverage in `fields/` is thin or missing, research authoritative sources using the steps in `docs/finding-words.md`, confirm every definition and URL by opening the page, and label anything unconfirmed. Run `python3.15 <this folder>/vocab.py known "<name>" "<name>"` to see which names are already saved.
 5. For "what is it called?", give the best term, a plain meaning and one example sentence. Mention a close alternative only if it could be the one they mean.
 6. For a vague build request, restate it in one short paragraph using the right terms, explain any the user may not know in a few words, then carry on with the work. Pick only terms that change the result.
 7. For a project vocabulary list, choose 10 to 20 terms from every field involved, grouped by the decision they help with.
