@@ -1,118 +1,144 @@
 # Finding the right words for a project
 
-No fixed vocabulary can cover every domain. When you start a project in a field this repository covers thinly — or does not cover yet — follow this workflow to find the exact working words professionals use and hand them to the tool doing the work.
+No vocabulary can cover every domain, and no one can read everything written about one. This workflow maps the whole subject cheaply, then reads closely only what the request needs.
 
-## The 10-step workflow
+It should end with two things: a short list of confirmed words, and a request that uses them correctly.
 
-### 1. Frame the job
+## How much to do
 
-Write down three things before searching:
+Level | Use it when | Sources to open
+---|---|---
+Quick | One missing word | 1 or 2
+Standard | A normal project (the default) | 5 to 10
+Deep | An unfamiliar subject, or mistakes would be costly | 15 to 25, including book chapters or papers
 
-- **What is being made** (for example, a 30-second animated short or a farm irrigation planner).
-- **For whom** (the audience or user).
-- **Which tool will receive the words** (a coding agent, a chat app, or an image or video generator).
+Say which level you used. Move up a level if the coverage table in step 6 still has gaps.
 
-### 2. Check this repository first
+## The workflow
 
-Run `python3.15 vocab.py fields` to see which fields exist, then read the whole matching files in `fields/`.
+### 1. Take the request apart
 
-Do not rely on a single `vocab.py find` query. Search only matches words, so it misses ideas described differently; reading the full file lets you spot every relevant term by meaning. Also run `python3.15 vocab.py blueprint "<idea>"` — if a blueprint fits, use it as a private decision checklist, not a list of features to show users.
+Copy the request, then list:
 
-### 3. Map the domain
+- **Goal:** what is being made, for whom, and which tool will receive the words.
+- **Vague parts:** every phrase that leaves a decision open, such as "scary" or "something hunts you". These are what you need words for.
+- **Missing parts:** what the request never says, such as the platform, the size, or what counts as finished.
 
-Name the professionals who do this job, then split the work into 4 to 7 decisions they make.
+Ask the owner only about a missing part that would change the whole project. Otherwise choose a sensible default and say so.
 
-Example for a short film (director, cinematographer, gaffer, sound designer, editor):
+### 2. Read what we already have
 
-1. Story
-2. Shot
-3. Light
-4. Movement
-5. Sound
-6. Edit
-7. Consistency
+Run `python3.15 vocab.py fields`, then read every matching file in `fields/` in full. Search only matches words. Reading matches meaning.
 
-### 4. Search where professionals name things (best first)
+### 3. Map the whole subject
 
-Work down this list in order until your 4 to 7 decisions are covered:
+Open two or three sources that show the shape of the subject, and read only their structure:
 
-1. **Wikipedia "Glossary of…" and "Outline of…" pages**, for breadth.
-   - Example: `"Glossary of motion picture terms" site:en.wikipedia.org`
-   - Example: `"Outline of finance" site:en.wikipedia.org`
-2. **Trade body, standards, university and museum glossaries**, for verified definitions.
-   - Example: `"evapotranspiration" "field capacity" irrigation glossary site:edu OR site:gov OR site:fao.org`
-   - Example: `"silhouette" "drape" fashion glossary site:edu OR site:vam.ac.uk`
-3. **Official manuals of the main software** (menu labels are working words).
-   - Example: `"piano roll" site:image-line.com OR site:ableton.com`
-   - Example: `camera focal length site:docs.blender.org`
-4. **The target AI tool's own prompt guide**, for tool-specific controls and terms.
-   - Example: `Gemini Omni Flash prompt guide camera movement site:aistudio.google.com`
-   - Example: `image generation prompt guide lighting style site:aistudio.google.com`
-5. **Course outlines, textbook tables of contents and survey papers**, for structure.
-   - Example: `"irrigation scheduling" syllabus OR "table of contents" site:edu`
-6. **Job descriptions**, for what professionals are actually asked to do.
-   - Example: `"cinematographer" OR "director of photography" job description responsibilities`
-7. **Forums**, only for how beginners describe problems — never for definitions.
-   - Example: `"face changes between shots" AI video site:reddit.com`
+- the contents page of a professional book
+- a course outline
+- an encyclopedia outline or the headings of its main article
 
-### 5. Make three passes
+Merge them into 4 to 7 decisions the professionals make. This shows you the parts of the subject you didn't know to ask about.
 
-Search each decision from three angles:
+### 4. Collect candidate words
 
-- **Stages of the work**: what happens in order from start to finish.
-- **Settings you can change**: the knobs, units and options professionals tune.
-- **What goes wrong**: failure modes in plain words (such as *"the face changes between shots"* or *"water runs off the field before soaking in"*).
+For each decision, gather names from the sources in [Where to look](#where-to-look). Look from three sides: the stages of the work, the settings people adjust, and what goes wrong. Only note the name and where you saw it. Don't study it yet.
 
-### 6. When the name is unknown, search from the feeling
+If you know the feeling but not the name, search for the description, collect 3 to 5 possible names, and check each one in step 7.
 
-1. Describe the symptom or visual effect in plain words.
-2. Collect 3 to 5 candidate professional names from the results.
-3. Look up each candidate in a glossary, standard or official manual.
-4. Confirm it means the exact thing you want, not a cousin with a similar name.
+Open independent pages at the same time if your tool can, but send requests to any one site one after another. If a site refuses, use another one.
 
-### 7. Filter hard
+### 5. Remove what we already have
 
-Keep a word only if it passes all three tests:
+```bash
+python3.15 vocab.py known "vision cone" "pathfinding" "FSM"
+```
 
-1. **It changes the result**: using the term instead of plain words makes the instruction more specific.
-2. **It is verified**: two independent sources, or one official manual or standard, use it in this sense.
-3. **It is not a duplicate**: it is not already in `fields/` under another name (check with `python3.15 vocab.py find`).
+This says which names are already saved. It compares names, not meanings, so also check the files you read in step 2 for the same idea under another name.
 
-Aim for **10 to 20 words**. A short, sharp list beats a long glossary dump.
+### 6. Check coverage and decide when to stop
 
-### 8. Confirm every definition and link
+Fill in one row per decision:
 
-Open and read every source page yourself before keeping a word. Never write a definition or URL from memory. Write the meaning in your own words, and mark anything you could not open and confirm as **unconfirmed**.
+Decision | Vague part it settles | Words found | Still missing
+---|---|---|---
 
-Check that the page is current too. A page can open normally and still describe a tool that has been shut down, so look for warnings and dates, especially in guides for AI tools.
+Stop when every decision has at least one word that settles it, and the last two sources added nothing worth keeping. Otherwise search again, only for the gaps. If a gap stays open, say so rather than filling it with a weak word.
 
-### 9. Hand over in the right shape
+### 7. Confirm each word
 
-Format the final output for the tool that will use it:
+Open the page and read the passage that explains the word. Keep the word only if all of these are true:
 
-- **Coding agents (Claude Code, Antigravity)**: one short, precise request using the chosen terms.
-- **Chat apps (ChatGPT, Gemini, Claude)**: one self-contained paste with context, constraints and the chosen terms.
-- **Video and image generators**: write in order — **subject, action, shot, camera movement, light, style**, followed by **things to avoid** if that tool supports negative prompts.
+1. It settles a vague or missing part of the request.
+2. Two independent sources use it in this sense, or one official manual or standard does. Two pages that copy each other count as one.
+3. The source is current. A page can open normally and still describe a tool that has been shut down, so look for dates and warnings.
+4. You can say what it does **and what it doesn't do**.
 
-### 10. Save only if the owner asks
+Write the meaning in your own words. Never write a definition or link from memory. Mark anything you couldn't open as **unconfirmed**. Aim for 10 to 20 words, counting the ones we already had.
 
-Do not add new terms to `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks you to. Instead, list any terms that are not in the repository under **"Not in the vocabulary yet"**.
+### 8. Write the request
 
-Earlier automatic drafts picked up weak or nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). After a project, you can record which words actually made a difference in [word-log.md](word-log.md).
+- **Coding agents:** one short, precise request.
+- **Chat apps:** one self-contained message with the context included.
+- **Video and image generators:** subject, action, shot, camera movement, light, style, then things to avoid if the tool supports that.
 
-## Worked example: one moody rain scene for an AI video generator
+### 9. Test the request before handing it over
 
-- **Frame**: a 6-second noir alley clip for a short film teaser, sent to a video generator.
-- **Repo check**: read `fields/video-audio-photo.md` — already has *Wide / medium / close-up shot*, *Low angle*, *Tracking shot*, *Dolly*, *Depth of field*, *Rim light*, *Chiaroscuro*, *Color grading*, *Foley*.
-- **Research gap**: checked [Yale Film Analysis](https://filmanalysis.yale.edu/) and [Wikipedia's Glossary of motion picture terms](https://en.wikipedia.org/wiki/Glossary_of_motion_picture_terms) for two missing words:
-  - **Rack focus** (*not in the vocabulary yet*): shifting focus during a shot from one subject to another.
-  - **Establishing shot** (*not in the vocabulary yet*): opening wide shot that shows where the scene takes place.
-- **Handover (video generator shape)**:
-  > Subject: a tired detective in a wet trench coat. Action: pauses under a streetlamp and looks down a narrow alley. Shot: establishing wide shot, then a rack focus from rain on the foreground railing to his face, shallow depth of field. Camera movement: slow dolly in from a low angle. Light: chiaroscuro streetlamp with a cool rim light on wet shoulders. Style: 35mm noir color grading with deep shadows, realistic rain foley. Avoid: sudden cuts, drifting facial features, extra limbs.
+Read it back one sentence at a time:
+
+- **Does each word do what the sentence says?** "Ambient occlusion so corners stay readable" is wrong, because ambient occlusion darkens corners.
+- **Do any two sentences disagree?** For example, a two-story house and a first version with one floor.
+- **Is anything from step 1 still vague or missing?** Check the platform, the size, and what counts as finished.
+- **Would plain words do the same job?** If so, take the special word out.
+
+### 10. Report, and save only if asked
+
+Give the owner the request, the words grouped by decision with their sources, the coverage table, and what you couldn't open or confirm. List new words under **"Not in the vocabulary yet"**.
+
+Don't change `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks. Earlier automatic drafts picked nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). If a source was especially good, offer to add it to the starting pages below, so the next search is faster. After the project, [word-log.md](word-log.md) can record which words made a difference.
+
+## Where to look
+
+Best first. You don't need every kind, only enough to fill the coverage table.
+
+Kind of source | Good for | How to find it
+---|---|---
+Encyclopedias | Breadth, and names for things | Wikipedia "Glossary of…" and "Outline of…" pages, and the main article's headings
+Books | The shape of a subject, and depth | See [Using books](#using-books)
+Trade bodies, standards, universities and museums | Confirmed definitions | `"field capacity" irrigation glossary site:edu OR site:gov OR site:fao.org`
+Official software manuals | Working words, because they are on the menus | `focal length site:docs.blender.org`
+The target AI tool's own guide | Words that tool documents | `prompt guide camera movement site:aistudio.google.com`
+Research papers | New subjects without books yet | Survey papers on [arXiv](https://arxiv.org/)
+Talks and articles by people who did the work | How words are used in practice | `stealth enemy AI vision site:gamedeveloper.com`
+Job descriptions | What professionals are asked to do | `"lighting artist" responsibilities`
+Forums | How beginners describe a problem, never definitions | `"face changes between shots" AI video site:reddit.com`
+
+Don't use marketing blogs or AI-written pages.
+
+### Using books
+
+Most books can't be read free online, but their contents pages usually can, and those are enough for step 3.
+
+- **Find books:** [Open Library](https://openlibrary.org/) lists books by subject and shows which can be read or borrowed.
+- **See the chapters of a closed book:** many academic publishers list them in Crossref. Put the ISBN, without dashes, in `https://api.crossref.org/works?filter=isbn:9781003199250&rows=60&select=title,DOI`. That example lists the chapters of a book on horror game design.
+- **Read free books in full:** [OpenStax](https://openstax.org/subjects) for textbooks, [OAPEN](https://library.oapen.org/) and [DOAB](https://doabooks.org/) for academic books, and [Wikibooks](https://en.wikibooks.org/wiki/Main_Page).
+
+A chapter title shows that a topic exists. It doesn't confirm a definition. Never say you read a book when you saw only its contents page, and never use pirated copies.
+
+## Worked example: "a scary game where something hunts you in a dark house"
+
+- **Vague parts:** "something hunts you" doesn't say how it finds you. "Scary" doesn't say what creates the tension.
+- **Already here:** `fields/gaming.md` has *Core loop*, *Greybox*, *Pathfinding*, *Finite state machine* and *Raycast*.
+- **Map:** the chapter list of a book on horror game design, found through Crossref, and the free contents page of [Game AI Pro](https://www.gameaipro.com/), which has a chapter on how enemies notice the player in a stealth game.
+- **Gaps:** how the hunter sees, and what controls the pacing. Two words settled them, each confirmed in two sources:
+  - **Vision cone** (*not in the vocabulary yet*): the area in front of an enemy where it can notice you. It doesn't check for walls, so it needs a line-of-sight test too. Sources: the Game AI Pro chapter and [an article on Splinter Cell: Blacklist](https://www.gamedeveloper.com/design/bringing-balance-to-stealth-ai-in-splinter-cell-blacklist).
+  - **AI director** (*not in the vocabulary yet*): a system that watches the player and adjusts the pressure. It doesn't control the enemy's moves directly. Sources: [an article on Alien: Isolation](https://www.gamedeveloper.com/design/the-perfect-organism-the-ai-of-alien-isolation) and [Wikipedia on difficulty balancing](https://en.wikipedia.org/wiki/Dynamic_game_difficulty_balancing).
+- **Part of the request:**
+  > The hunter notices the player through a vision cone, confirmed by a raycast so it can't see through walls. A simple AI director sends it toward the player's area when things are quiet, and pulls it back after a long chase.
 
 ## Starting pages for four areas
 
-Every page below was opened, read and checked with `curl` (HTTP 200). No vendor marketing blogs or AI-written pages.
+These save time in steps 3 and 4. Each page was opened and read before it was added.
 
 Area | Starting page | What it is good for
 ---|---|---
@@ -122,6 +148,7 @@ AI video and film | [Gemini Omni Flash guide (Google AI Studio)](https://aistudi
 Games | [Glossary of video game terms (Wikipedia)](https://en.wikipedia.org/wiki/Glossary_of_video_game_terms) | Broad map of game mechanics, genres and player-facing concepts
 Games | [Key concepts overview (Godot Engine Docs)](https://docs.godotengine.org/en/stable/getting_started/introduction/key_concepts_overview.html) | Official manual explaining scenes, nodes, signals and game structure
 Games | [Unity User Manual (Unity Docs)](https://docs.unity.com/en-us/engine/6000.7/manual) | Official engine manual for physics, rendering, animation, UI and audio
+Games | [Game AI Pro](https://www.gameaipro.com/) | Free book chapters by game programmers on how enemies see, move and decide
 Games | [Game development (MDN)](https://developer.mozilla.org/en-US/docs/Games) | Official browser game guides covering loops, input and rendering
 Trading and finance | [Futures Glossary (CFTC)](https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm) | U.S. regulator definitions for orders, margin, derivatives and market structure
 Trading and finance | [Outline of finance (Wikipedia)](https://en.wikipedia.org/wiki/Outline_of_finance) | Top-down map of markets, instruments, risk and corporate finance
@@ -147,15 +174,17 @@ I am starting a project:
 - Who it is for: [audience or user]
 - Tool that will receive the final request: [coding agent / chat app / video or image generator]
 
-Find 10 to 20 exact professional terms for this work by following these steps:
-1. Name the professionals who do this job and split the work into 4 to 7 key decisions.
-2. Search authoritative sources first: Wikipedia glossaries/outlines, trade bodies, standards, university or museum glossaries, official software manuals, and the target tool's prompt guide. Do not use marketing blogs or social media for definitions.
-3. Cover three angles: the stages of the work, the settings or units you can tune, and what usually goes wrong.
-4. Keep a term only if using it instead of plain words would change the result, and only if you opened and verified a source page (mark anything you could not open as UNCONFIRMED; never invent URLs; skip guides for tools that have been shut down).
-5. Return:
-   - The 10 to 20 terms grouped by decision, each with a plain meaning under 12 words and its verified source link.
-   - One ready-to-paste request formatted for my target tool:
-     * Coding agent: one short, precise request.
-     * Chat app: one self-contained paste.
-     * Video/image generator: subject, action, shot, camera movement, light, style, then things to avoid.
+Find the 10 to 20 professional words that would make this request exact, then rewrite it:
+1. List the vague phrases in my request and anything important it leaves out.
+2. Map the whole subject first. Use the contents pages of professional books, course outlines and encyclopedia outlines. Split the work into 4 to 7 decisions.
+3. For each decision, collect words from encyclopedias, books, universities, trade bodies, official manuals and the target tool's own guide. Cover the stages of the work, the settings people adjust and what goes wrong. Don't use marketing blogs or social media for definitions.
+4. Make a table: decision, vague part it settles, words found, still missing. Search again only for the gaps. Stop when two sources in a row add nothing useful.
+5. Keep a word only if it settles something in my request and you opened a page that explains it. Use two independent sources, or one official manual. Mark anything else UNCONFIRMED. Never invent links, never say you read a book when you saw only its contents, and skip guides for tools that have been shut down.
+6. Write one ready-to-paste request for my target tool:
+   - Coding agent: one short, precise request.
+   - Chat app: one self-contained message.
+   - Video or image generator: subject, action, shot, camera movement, light, style, then things to avoid.
+7. Check it sentence by sentence before showing me. Does each word really do what the sentence says? Do any sentences disagree? Is the platform, size or finish line missing? Fix what you find.
+
+Give me the final request first, then the words grouped by decision (meaning under 12 words, with a link), then what you couldn't confirm.
 ```
