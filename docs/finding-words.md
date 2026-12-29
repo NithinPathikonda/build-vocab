@@ -53,7 +53,9 @@ For each problem, give the word, what should change, and how to tell it's fixed:
 
 > Add stamina: running drains it in about 5 seconds and it refills in about 8. Fixed when sprinting straight from the key to the exit usually gets you caught.
 
-Ask for only these fixes, and say that everything else should stay as it is.
+Write one request, not several versions to choose from. Ask for only these fixes, and say that everything else should stay as it is. If something has several states, the test must name each one. "Add a status icon" passes with an icon that never changes.
+
+End your answer with the [proof list](#proof-list).
 
 ### 6. Check it again
 
@@ -140,6 +142,8 @@ Write the meaning in your own words. Never write a definition or link from memor
 
 Keep the owner's ambition. Don't add limits they didn't ask for: exact words should sharpen the request, not shrink it.
 
+Write one request, not several versions to choose from.
+
 - **Coding agents:** one short, precise request.
 - **Chat apps:** one self-contained message with the context included.
 - **Video and image generators:** subject, action, shot, camera movement, light, style, then things to avoid if the tool supports that.
@@ -156,9 +160,25 @@ Read it back one sentence at a time:
 
 ### 10. Report, and save only if asked
 
-Give the owner the request, the words grouped by decision with their sources, the coverage table, and what you couldn't open or confirm. List new words under **"Not in the vocabulary yet"**.
+Give the owner the request, the words grouped by decision, the coverage table and the [proof list](#proof-list). List new words under **"Not in the vocabulary yet"**.
 
 Don't change `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks. Earlier automatic drafts picked nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). If a source was especially good, offer to add it to the starting pages below, so the next search is faster. After the project, [word-log.md](word-log.md) can record which words made a difference.
+
+## Proof list
+
+End every answer that gives words for a project with this list, so the owner can see what was really checked. A quick "what is this called?" doesn't need it.
+
+Word | Status | Page opened | Sentence that explains it
+---|---|---|---
+Idempotency | Saved here | `fields/backend-api.md` | Not needed
+Vision cone | Confirmed | Link to the exact page | Copied from the page
+Suggestion chip | **Unconfirmed** | None, only seen in search results | None
+
+- **Saved here** means you found the word and its meaning in `fields/`. Name the file.
+- **Confirmed** needs a page you opened in this task, its link and the copied sentence. A search result, a site's name or your own memory isn't enough. Neither is "confirmed from the docs" without a link.
+- Everything else is **Unconfirmed**. That's fine to report, but not to hide.
+
+Above the list, say how many pages you opened and which level of research that matches. If you opened none, say so.
 
 ## Where to look
 
@@ -239,7 +259,7 @@ What feels wrong: [your own words]
 2. Find the professional word for that cause. Look it up in glossaries, official manuals or books, open the page that explains it, read all of it, then link it and quote the sentence. A home page doesn't count. If nothing fits, say so and describe the fix plainly with a number. Never invent a word or a link.
 3. Write one request I can paste into [tool]. For each problem, give the word, what should change, and how I can tell it's fixed, tested from several positions or inputs. Ask for only these fixes and keep everything else the same.
 
-Give me the request first, then the words with a short meaning and a link.
+Give me the request first, just one version. Then list every word with a short meaning, the link you opened and the sentence that explains it. Mark a word UNCONFIRMED if you only saw it in search results or know it from memory.
 ```
 
 When a subject is new to you or needs words outside this repository, use this prompt in ChatGPT, Gemini or Claude. Replace the bracketed lines at the top before sending.
@@ -262,5 +282,5 @@ Find the 10 to 20 professional words that would make this request exact, then re
    - Video or image generator: subject, action, shot, camera movement, light, style, then things to avoid.
 7. Check it sentence by sentence before showing me. Does each word really do what the sentence says? Do any sentences disagree? Is the platform, size or finish line missing? What is the easiest way to cheat it, and does the request prevent that? Fix what you find.
 
-Give me the final request first, then the words grouped by decision (meaning under 12 words, with a link), then what you couldn't confirm.
+Give me the final request first, just one version. Then list the words grouped by decision, each with a meaning under 12 words, the link you opened and the sentence that explains it. Mark a word UNCONFIRMED if you only saw it in search results or know it from memory. Say how many pages you opened.
 ```

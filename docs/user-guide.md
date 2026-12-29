@@ -84,8 +84,10 @@ What feels wrong:
 1. [in your own words]
 2. [in your own words]
 
-Find the cause and the exact word for each problem. Show me the words, with a link and the sentence that explains each one. Then fix only these problems and keep everything else the same. Test each fix from several positions or with several inputs, and list each test as pass or fail.
+Find the cause and the exact word for each problem. Show me the words and the proof list. Then fix only these problems and keep everything else the same. Test each fix from several positions or with several inputs, and list each test as pass or fail.
 ```
+
+The proof list shows which words were really checked. Don't trust a word marked "confirmed" without a link and a sentence.
 
 Don't stop at the report. Try it yourself, and send another round if something is still wrong.
 
@@ -98,7 +100,7 @@ I want to make: [your idea]
 It's for: [who]
 I'll give the request to: [tool]
 
-Give me the finished request first, then the words with their sources, then anything you couldn't confirm. Don't save anything to the vocabulary.
+Give me one finished request first, then the words, then the proof list. Don't save anything to the vocabulary.
 ```
 
 Use the "deep" level when the subject is unfamiliar or mistakes would be costly.
