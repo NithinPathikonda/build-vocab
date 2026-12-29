@@ -28,6 +28,10 @@ Prefer a plain searchable page? Open `list.html`. Want to learn the words? Open 
 
 Terms you can see, such as Modal, Easing and Contrast ratio, come with a small live demo.
 
+## Made while testing it
+
+[Dark House](https://nithinpathikonda.github.io/dark-house/) is a horror game you can play in your browser on a computer. It began as a plain request, and exact words were then used to describe what to fix. The [evaluation](docs/evaluation.md#fixing-the-plain-game-with-exact-words) shows what worked and what didn't. Be warned: it has a loud jump scare and flashing light.
+
 ## Use it from your AI tool
 
 This folder is a skill, so an assistant can look up terms while it works. These steps are for the owner and people with permission.
