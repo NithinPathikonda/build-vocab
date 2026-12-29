@@ -43,6 +43,7 @@ OUTPUT = Path("assets") / "terms.js"
 TERM_COLUMNS = 4
 LINK_COLUMNS = 3
 SOURCE_COLUMNS = 3
+PHRASE_COLUMNS = 2
 GENERAL_WORDS = frozenset(
     (
         "app application website web site online tool software platform page product project "
@@ -122,6 +123,7 @@ class Term:
     field: str
     title: str
     section: str
+    phrases: str = ""
 
 
 @dataclass(frozen=True)
@@ -167,6 +169,7 @@ class Vocabulary:
     blueprints: list[Blueprint]
     sources: dict[int, Source]
     errors: list[str]
+    phrases: dict[int, str] = field(default_factory=dict)
 
 
 # ---- Reading the tables
@@ -331,6 +334,71 @@ def load_sources(path: Path, resolve: Resolver) -> dict[int, Source]:
     return sources
 
 
+def phrase_contains_term(phrase: str, term_name: str) -> bool:
+    """Tell whether a phrase contains any form of the term's own name."""
+    low = phrase.lower()
+    for name in sorted(spellings(term_name) | _term_aliases(term_name), key=len, reverse=True):
+        if not name:
+            continue
+        left = r"(?<![a-z0-9])" if name[0].isalnum() else ""
+        right = r"(?![a-z0-9])" if name[-1].isalnum() else ""
+        if re.search(left + re.escape(name) + right, low):
+            return True
+    return False
+
+
+_DOMAIN_DISAMBIGUATORS = frozenset({"price", "property", "company", "travel", "rooms", "auth"})
+
+
+def _term_aliases(term_name: str) -> set[str]:
+    """Return bracketed aliases/acronyms, skipping short domain disambiguators."""
+    out: set[str] = set()
+    for part in re.findall(r"\(([^)]+)\)", term_name):
+        clean = part.strip().lower()
+        if clean and clean not in _DOMAIN_DISAMBIGUATORS:
+            out.add(clean)
+    return out
+
+
+def load_phrases(path: Path, resolve: Resolver) -> dict[int, str]:
+    """Read phrases.md, checking field/Term names, duplicates, and own-name leaks."""
+    phrases: dict[int, str] = {}
+    if not path.exists():
+        return phrases
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not is_data_row(line):
+            continue
+        where = f"{path.name}:{number}"
+        cells = split_row(line)
+        if len(cells) != PHRASE_COLUMNS or not all(cells):
+            resolve.errors.append(f"{where}: needs {PHRASE_COLUMNS} filled columns")
+            continue
+        name, raw_phrases = cells
+        prefix, _, rest = name.partition("/")
+        if not rest or prefix not in resolve.fields:
+            resolve.errors.append(f"{where}: term must be written as field/Term, got '{name}'")
+            continue
+        position = resolve(name, where)
+        if position is None:
+            continue
+        if position in phrases:
+            resolve.errors.append(f"{where}: '{name}' already has phrases")
+            continue
+        parts = [part.strip() for part in raw_phrases.split(";")]
+        if not parts or any(not part for part in parts):
+            resolve.errors.append(f"{where}: phrases must be non-empty and separated by ';'")
+            continue
+        term_name = resolve.terms[position].term
+        bad = [part for part in parts if phrase_contains_term(part, term_name)]
+        if bad:
+            resolve.errors.append(
+                f"{where}: phrase for '{term_name}' contains its own name: '{bad[0]}'"
+            )
+            continue
+        phrases[position] = "; ".join(parts)
+    return phrases
+
+
 def load(root: Path = ROOT) -> Vocabulary:
     """Read and check the whole vocabulary."""
     errors: list[str] = []
@@ -340,7 +408,13 @@ def load(root: Path = ROOT) -> Vocabulary:
     links = load_links(root / "links.md", resolve)
     blueprints = load_blueprints(root / "blueprints.md", resolve)
     sources = load_sources(root / "sources.md", resolve)
-    return Vocabulary(terms, links, blueprints, sources, errors)
+    phrases = load_phrases(root / "phrases.md", resolve)
+    for position, text in phrases.items():
+        t = terms[position]
+        terms[position] = Term(
+            t.term, t.means, t.said, t.ask, t.field, t.title, t.section, phrases=text
+        )
+    return Vocabulary(terms, links, blueprints, sources, errors, phrases=phrases)
 
 
 # ---- Searching. assets/search.js does the same for the pages, and the tests compare the two.
@@ -459,6 +533,8 @@ def render(vocabulary: Vocabulary) -> str:
     term_rows = []
     for position, term in enumerate(vocabulary.terms):
         row = asdict(term)
+        if not row["phrases"]:
+            del row["phrases"]
         if position in vocabulary.sources:
             row["source"] = asdict(vocabulary.sources[position])
         term_rows.append(row)
@@ -631,8 +707,8 @@ def command_build(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
     (ROOT / OUTPUT).write_text(render(vocabulary), encoding="utf-8")
     print(
         f"{len(vocabulary.terms)} entries, {len(vocabulary.links)} connections, "
-        f"{len(vocabulary.blueprints)} blueprints and {len(vocabulary.sources)} sources "
-        f"written to {OUTPUT.as_posix()}"
+        f"{len(vocabulary.blueprints)} blueprints, {len(vocabulary.sources)} sources "
+        f"and {len(vocabulary.phrases)} phrase rows written to {OUTPUT.as_posix()}"
     )
 
 

@@ -144,6 +144,43 @@ def test_bad_sources_are_reported(root: Path, row: str, problem: str) -> None:
     assert errors[0].startswith("sources.md:4")
 
 
+def test_bad_phrases_are_reported(root: Path) -> None:
+    header = "field/Term | Everyday phrases\n---|---\n"
+    cases = [
+        ("web/Modal | one; two", "already has phrases"),
+        ("web/Missing | some phrase here", "'web/Missing' is not in fields/"),
+        ("Token | some phrase here", "written as field/Term"),
+        ("web/Token |", "needs 2 filled columns"),
+        ("ai/Token | good phrase; ", "non-empty and separated by ';'"),
+        ("web/Token | this token proves my login", "contains its own name"),
+    ]
+    for row, problem in cases:
+        (root / "phrases.md").write_text(
+            f"{header}web/Modal | pops over the page until closed\n{row}\n",
+            encoding="utf-8",
+        )
+        errors = vocab.load(root).errors
+        assert len(errors) == 1, (row, errors)
+        assert problem in errors[0], (row, errors)
+        assert errors[0].startswith("phrases.md:4")
+
+
+def test_phrases_load_and_render_only_when_present(root: Path) -> None:
+    (root / "phrases.md").write_text(
+        "field/Term | Everyday phrases\n---|---\n"
+        "web/Modal | blocks clicks behind the dialog box; dimmed screen waiting for my choice\n",
+        encoding="utf-8",
+    )
+    loaded = vocab.load(root)
+    assert loaded.errors == []
+    rendered = vocab.render(loaded)
+    assert (
+        '"phrases": "blocks clicks behind the dialog box; dimmed screen waiting for my choice"'
+        in rendered
+    )
+    assert loaded.terms[0].phrases == ""
+
+
 def test_bad_terms_are_reported(root: Path) -> None:
     with (root / "fields" / "ai.md").open("a", encoding="utf-8") as file:
         file.write("Agent | Works in a loop | missing the last column\n")
