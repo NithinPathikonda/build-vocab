@@ -430,3 +430,43 @@ automation-integration/OCR | read typed words right off a photo; scan paper rece
 automation-integration/Fallback | backup plan when main tool breaks; switch to option B if website dies; spare path keeping job running on failure; safe alternate route during an outage
 automation-integration/Error notification | text me right away when job fails; alert when nightly task quietly stops; warning email showing broken step details; tell me immediately something went wrong
 automation-integration/Log | diary listing every time job ran; history record showing wins and errors; saved trail checking if task happened; text record of past runs and results
+backend-api/API | doorway letting two programs talk nicely; connect my site to weather info; official pipe fetching data from another app; rules for asking server for facts
+backend-api/Endpoint | one web address giving back user info; exact link app calls to fetch orders; specific door on server for one job; URL returning list of products
+backend-api/REST | standard web style using normal verbs; common way servers handle get and save; classic app links using clean URLs; everyday web service setup for CRUD
+backend-api/GraphQL | ask server only for fields you want; one smart query skipping extra unneeded info; grab user name without pulling whole profile; flexible request shaped by frontend app
+backend-api/Webhook | other app pings me when payment happens; instant alert sent straight to my server; tell my site right after user subscribes; automatic doorbell notice for online events
+backend-api/Polling | keep asking server every few seconds; check again and again until job finishes; repeat calls waiting for status update; ping repeatedly asking if ready yet
+backend-api/WebSocket | live two way pipe for instant chat; open line pushing messages both directions; real time connection without page refresh; multiplayer game link staying open live
+backend-api/Server-sent events | live one way stream from server screen; AI words typing out as they finish; continuous updates flowing only toward browser; server pushes news down open line
+backend-api/Payload | actual data packed inside web request; box of fields sent to server; message body holding new order details; stuff carried back in server reply
+backend-api/Status code | three digit reply like 404 or 200; quick number telling if request worked; server answer showing missing page or crash; numeric result sent with web response
+backend-api/Rate limiting | stop one person spamming my server; cap logins to five tries each minute; slow down bots hammering web link; max request count allowed per user
+backend-api/API key | secret code proving who calls service; private password unlocked outside data feed; hidden string kept out of public code; paid account badge sent with calls
+backend-api/SDK | official ready made helper toolkit to install; company library skipping messy web code; easy plug in pack for their service; prebuilt code wrapping raw server calls
+backend-api/API versioning | update server without breaking older phone apps; keep old v1 working beside new v2; safe numbered path for changing web links; avoid crashing users on older versions
+backend-api/CORS | browser blocking my site from calling server; error stopping frontend talking to another domain; security rule controlling cross site requests; allow only my website address through
+backend-api/Middleware | shared check running before every page loads; security gate sitting in front of routes; helper inspecting requests before main code; filter running automatically on each call
+backend-api/Authentication | prove you really own this account; check email and password during sign in; confirm who is trying to enter app; verify visitor identity before showing profile
+backend-api/Authorization | decide which buttons this user can click; block regular members from admin pages; allow owners to edit only own posts; check permission level after sign in
+backend-api/Session | server remembers I already logged in; keep user signed in for thirty days; cookie tracking active visit across pages; stay signed in without retyping password
+backend-api/JWT | signed digital pass carrying my user ID; tamper proof login card stored by app; encoded badge server trusts without lookup; short lived token proving identity quickly
+backend-api/OAuth | sign in using Google or GitHub account; let app peek without sharing password; safe permission ticket from big provider; third party login connecting two apps
+backend-api/Background job | do slow PDF work outside web page; move heavy email task off user wait; run long chore quietly behind scenes; stop page spinning while server builds file
+backend-api/Queue | waiting line processing tasks one by one; stack jobs safely so none get lost; orderly line running emails in turn; retry line handling bursts of requests
+backend-api/Cron job | scheduled task running every morning at nine; automatic timer firing nightly backup script; repeat job ticking on exact calendar clock; run weekly summary email by itself
+backend-api/Idempotency | double click charges card only one time; retry same action with zero extra effect; repeat request gives identical safe outcome; stop accidental duplicate orders on lag
+backend-api/Race condition | weird timing bug appearing only sometimes; two buyers grab the very last seat; simultaneous clicks corrupt shared balance; crash happening when steps finish out order
+backend-api/Exponential backoff | wait longer and longer between retry tries; retry after one two four eight seconds; slow down pings when server is busy; give struggling site breathing room before retry
+backend-api/Timeout | stop waiting if other site hangs forever; give up after ten seconds with error; cap slow web calls so app recovers; quit frozen connection instead of stalling
+backend-api/Error handling | catch crashes and show friendly plain message; handle broken calls without freezing whole site; graceful plan when unexpected bug pops up; log full problem show calm notice
+backend-api/Caching | save answer temporarily so next load flies; remember slow lookup instead of redoing work; keep fresh copy nearby for five minutes; skip repeating same heavy database ask
+backend-api/Multi-tenancy | one shared app serving many separate companies; each customer workspace stays totally private; isolate business data inside single site; stop team A ever reading team B
+backend-api/Monolith | whole app kept inside one single project; ship backend and pages together as one; simple unified codebase before splitting up; one deploy running all features together
+backend-api/Microservices | break huge app into tiny separate programs; split checkout email and search apart; independent small servers talking over network; deploy each feature piece on its own
+backend-api/Serverless | run code on demand without renting box; host small functions that wake per click; skip managing Linux patches and servers; pay only when tiny function actually runs
+backend-api/Event-driven | parts wake up reacting to news messages; order created triggers email and stock update; loose pieces listening for shared announcements; publish news instead of calling every app
+backend-api/Separation of concerns | split screen code rules and storage cleanly; give each file one clear single job; avoid cramming whole app in one script; tidy layers making code easier to change
+backend-api/Dependency injection | pass fake mailer easily while running tests; hand helpers inside instead of locking hard; swap real tool with pretend test copy; keep code flexible by passing parts in
+backend-api/Latency | how long user waits for reply; slow lag between click and screen answer; delay time measuring web speed response; milliseconds from request until answer returns
+backend-api/Throughput | how much work server finishes each second; count of users site handles at once; heavy traffic capacity under busy rush; total requests completed every minute
+backend-api/Horizontal scaling | add extra server copies for big traffic; handle viral rush using more cheap machines; spread crowd across several identical computers; grow app sideways instead of buying giant box
