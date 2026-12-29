@@ -172,6 +172,10 @@ def test_everyday_words_find_the_term(real: vocab.Vocabulary, query: str, expect
         ("pathfinding", ["gaming/Pathfinding"]),
         ("Finite State Machines", ["gaming/Finite state machine"]),
         ("hurtbox", ["gaming/Hitbox / hurtbox"]),
+        ("juice", ["gaming/Game feel (juice)"]),
+        ("hitstop", ["gaming/Hit pause (hitstop)"]),
+        ("FPS", ["gaming/Frame rate (FPS)"]),
+        ("a11y", ["design-ui-ux/Accessibility (a11y)"]),
         ("path", []),
         ("vision", []),
     ],
@@ -275,6 +279,11 @@ IDEAS = (
     "farming irrigation planner",
     "game design for a horror game",
     "designer portfolio",
+    "local interview practice page",
+    "small weather app",
+    "public weather map",
+    "internal note tool",
+    "local business website",
 )
 
 
@@ -298,6 +307,11 @@ def test_pages_and_terminal_pick_the_same_blueprint(real: vocab.Vocabulary) -> N
     assert json.loads(result.stdout) == list(picked.values())
     assert picked["dog walking app"] is None, "a general word such as 'app' isn't a fit"
     assert picked["farming irrigation planner"] is None
+    assert picked["local interview practice page"] is None
+    assert picked["small weather app"] is None
+    assert picked["public weather map"] is None
+    assert picked["internal note tool"] is None
+    assert picked["local business website"] == "Local business website"
     assert picked["ai generated short movie"] == "AI short film"
     assert picked["game design for a horror game"] is not None
     assert picked["designer portfolio"] is not None

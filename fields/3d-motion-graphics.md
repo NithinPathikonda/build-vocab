@@ -41,3 +41,5 @@ Morphing | One shape becoming another | "turns into" | Morph the play icon into 
 Reduced motion | Setting for people who avoid motion | "makes me dizzy" | Respect prefers-reduced-motion.
 SVG | Scalable vector image | "logo gets blurry" | Make this icon as a clean SVG.
 Particle system | Many small moving bits | "sparks and smoke; rain, fire or confetti effect" | Add a particle system for confetti.
+linear() easing | Piecewise CSS curve enabling spring physics without JS loops | "bouncy spring feel in pure CSS" | Build the button spring curve using CSS linear() easing.
+Follow-through and overlapping action | Secondary parts settling slightly after the main movement stops | "animations feel stiff when everything stops at once" | Use follow-through and overlapping action so status badges settle 50ms after the tile.

@@ -56,3 +56,7 @@ Reverb | Sense of space | "sounds like a hall" | Add a short room reverb.
 Foley | Everyday sounds recreated | "footsteps; sound effects recorded for movement" | List the foley for this scene.
 Sample rate | Measurements per second | "audio quality" | Convert it to a 48 kHz sample rate.
 Text-to-speech | Voice made from text | "read it aloud" | Add text-to-speech with speed control.
+VU meter | Visual bar showing live microphone or audio signal level | "see if my mic is picking up my voice" | Add a live VU meter in the pre-call check so I can test my microphone.
+Voice activity detection (VAD) | Detecting when human speech starts or stops in audio | "know automatically when someone is talking or silent" | Use voice activity detection to pulse the speaking ring around the active speaker.
+Push-to-talk (PTT) | Holding a button or key to speak, releasing to stop | "hold Spacebar to speak so pauses aren't cut off" | Add a push-to-talk mode on Spacebar alongside open-mic mode.
+Barge-in | Interrupting a spoken prompt immediately with speech or input | "cut off the AI voice when I start talking" | Add barge-in so pressing Talk immediately cancels text-to-speech playback.

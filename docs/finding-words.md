@@ -101,9 +101,12 @@ Open two or three sources that show the shape of the subject, and read only thei
 
 Merge them into 4 to 7 decisions the professionals make. This shows you the parts of the subject you didn't know to ask about.
 
-### 4. Collect candidate words
+### 4. Collect candidate words (repo sources + freehand pass)
 
-For each decision, gather names from the sources in [Where to look](#where-to-look). Look from three sides: the stages of the work, the settings people adjust, and what goes wrong. Only note the name and where you saw it. Don't study it yet.
+Do both before filtering:
+
+- **Source pass:** for each decision, gather names from the sources in [Where to look](#where-to-look). Look from three sides: the stages of the work, the settings people adjust, and what goes wrong. Only note the name and where you saw it. Don't study it yet.
+- **Freehand pass:** without limiting yourself to `fields/` or the repo's lists, independently write down the exact domain words, mechanics, settings, and APIs you would reach for with free hands. Treat these strictly as candidates—they must still go through step 5 (`vocab.py known`) and step 7 (confirmed on an opened authoritative page), never accepted from memory alone.
 
 If you know the feeling but not the name, search for the description, collect 3 to 5 possible names, and check each one in step 7.
 
@@ -160,7 +163,7 @@ Read it back one sentence at a time:
 
 ### 10. Report, and save only if asked
 
-Give the owner the request, the words grouped by decision, the coverage table and the [proof list](#proof-list). List new words under **"Not in the vocabulary yet"**.
+Give the owner one merged request, the words grouped by decision, the coverage table, a short **Repo vs Freehand** note (which kept words came from `fields/`, which came from the freehand pass and were confirmed, and any freehand terms dropped as redundant, weak, or unconfirmed), and the [proof list](#proof-list). List new words under **"Not in the vocabulary yet"**.
 
 Don't change `fields/`, `links.md`, `blueprints.md` or `sources.md` unless the owner asks. Earlier automatic drafts picked nonsense terms, so saving stays a deliberate step that follows [writing-entries.md](writing-entries.md). If a source was especially good, offer to add it to the starting pages below, so the next search is faster. After the project, [word-log.md](word-log.md) can record which words made a difference.
 
