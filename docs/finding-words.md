@@ -57,7 +57,9 @@ Ask for only these fixes, and say that everything else should stay as it is.
 
 ### 6. Check it again
 
-Repeat the exact test that showed the problem. If it isn't fixed, the word or the cause was wrong, so go back to step 2. Stop when no important problem is left.
+Repeat the exact test that showed the problem, then try it from several other positions, directions or inputs. One good result proves little: a jump scare that worked facing north showed the back of the monster's head facing east. Check too that nothing else changed.
+
+If it isn't fixed, the word or the cause was wrong, so go back to step 2. Stop when no important problem is left.
 
 ## Research a subject
 
@@ -124,7 +126,7 @@ Stop when every decision has at least one word that settles it, and the last two
 
 ### 7. Confirm each word
 
-Open the page and read the passage that explains the word. Keep the word only if all of these are true:
+Open the page that explains the word, and copy the sentence that does it into your notes. A home page or a manual's front page doesn't count, and neither does a page that only mentions the word in passing. Keep the word only if all of these are true:
 
 1. It settles a vague or missing part of the request.
 2. Two independent sources use it in this sense, or one official manual or standard does. Two pages that copy each other count as one.
@@ -132,7 +134,7 @@ Open the page and read the passage that explains the word. Keep the word only if
 4. You can say what it does **and what it doesn't do**.
 5. The AI probably wouldn't do it without being told. Common words such as "pathfinding" in a game request often change nothing.
 
-Write the meaning in your own words. Never write a definition or link from memory. Mark anything you couldn't open as **unconfirmed**. Aim for 10 to 20 words, counting the ones we already had.
+Write the meaning in your own words. Never write a definition or link from memory. Mark anything you couldn't open or find explained as **unconfirmed**, but read the whole page first: the meaning you need may be further down. Wikipedia's page on "grace period" starts with law and gives the games meaning just after it. Aim for 10 to 20 words, counting the ones we already had.
 
 ### 8. Write the request
 
@@ -234,8 +236,8 @@ Here is what I made: [describe it, or attach it]
 What feels wrong: [your own words]
 
 1. For each problem, work out the cause in plain words.
-2. Find the professional word for that cause. Look it up in glossaries, official manuals or books, open the page, and link it. If nothing fits, say so and describe the fix plainly with a number. Never invent a word or a link.
-3. Write one request I can paste into [tool]. For each problem, give the word, what should change, and how I can tell it's fixed. Ask for only these fixes and keep everything else the same.
+2. Find the professional word for that cause. Look it up in glossaries, official manuals or books, open the page that explains it, read all of it, then link it and quote the sentence. A home page doesn't count. If nothing fits, say so and describe the fix plainly with a number. Never invent a word or a link.
+3. Write one request I can paste into [tool]. For each problem, give the word, what should change, and how I can tell it's fixed, tested from several positions or inputs. Ask for only these fixes and keep everything else the same.
 
 Give me the request first, then the words with a short meaning and a link.
 ```
@@ -253,7 +255,7 @@ Find the 10 to 20 professional words that would make this request exact, then re
 2. Map the whole subject first. Use the contents pages of professional books, course outlines and encyclopedia outlines. Split the work into 4 to 7 decisions.
 3. For each decision, collect words from encyclopedias, books, universities, trade bodies, official manuals and the target tool's own guide. Cover the stages of the work, the settings people adjust and what goes wrong. Don't use marketing blogs or social media for definitions.
 4. Make a table: decision, vague part it settles, words found, still missing. Search again only for the gaps. Stop when two sources in a row add nothing useful.
-5. Keep a word only if it settles something in my request and you opened a page that explains it. Use two independent sources, or one official manual. Mark anything else UNCONFIRMED. Never invent links, never say you read a book when you saw only its contents, and skip guides for tools that have been shut down.
+5. Keep a word only if it settles something in my request and you opened the page that explains it, not a home page. Read the whole page before giving up on a word. Use two independent sources, or one official manual. Mark anything else UNCONFIRMED. Never invent links, never say you read a book when you saw only its contents, and skip guides for tools that have been shut down.
 6. Write one ready-to-paste request for my target tool. Don't add limits I didn't ask for:
    - Coding agent: one short, precise request.
    - Chat app: one self-contained message.
