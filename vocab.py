@@ -71,12 +71,11 @@ BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
 PREFIX_FACTOR = 0.5
-SYNONYM_FACTOR = 0.6
+SPELLING_FACTOR = 0.6
 COVERAGE_FLOOR = 0.5
 WEAK_LOW_MARGIN = 0.35
 WEAK_TIE_MARGIN = 0.1
-SYNONYM_GROUPS: tuple[tuple[str, ...], ...] = (
-    # US/UK spellings
+SPELLING_GROUPS: tuple[tuple[str, ...], ...] = (
     ("color", "colour"),
     ("behavior", "behaviour"),
     ("favor", "favour"),
@@ -97,67 +96,6 @@ SYNONYM_GROUPS: tuple[tuple[str, ...], ...] = (
     ("dialog", "dialogue"),
     ("canceled", "cancelled"),
     ("labeled", "labelled"),
-    # Everyday visual, audio and general words
-    ("picture", "image", "photo", "pic", "frame"),
-    ("movie", "film", "video"),
-    ("sound", "audio"),
-    ("talk", "speak", "speech"),
-    ("word", "text"),
-    ("chart", "graph", "diagram"),
-    ("drawing", "sketch", "diagram"),
-    ("buy", "purchase"),
-    ("money", "cash"),
-    ("cost", "price", "fee"),
-    ("bill", "expense"),
-    ("job", "task"),
-    ("fix", "repair"),
-    ("check", "verify", "confirm"),
-    ("stop", "prevent", "block"),
-    ("fast", "quick"),
-    ("big", "large", "huge"),
-    ("small", "tiny", "little"),
-    ("old", "previous"),
-    ("new", "fresh", "latest"),
-    ("fake", "mock", "dummy"),
-    ("hide", "conceal"),
-    ("show", "display"),
-    ("change", "modify", "edit", "update"),
-    ("mix", "blend", "combine"),
-    ("split", "divide", "separate"),
-    ("swap", "replace", "exchange"),
-    ("keep", "save", "store", "hold"),
-    ("find", "search", "lookup"),
-    ("remove", "delete", "erase"),
-    ("error", "bug", "mistake"),
-    ("limit", "cap"),
-    ("track", "follow", "monitor"),
-    ("speed", "pace", "rate"),
-    ("company", "business", "firm"),
-    ("worker", "employee", "staff"),
-    ("stock", "inventory"),
-    ("trip", "travel"),
-    ("start", "begin", "launch"),
-    ("end", "finish", "complete"),
-    ("copy", "duplicate"),
-    ("build", "create"),
-    ("reply", "respond", "answer"),
-    ("safe", "secure"),
-    ("bright", "vivid"),
-    ("dark", "dim"),
-    ("cut", "trim"),
-    ("warn", "alert", "notify"),
-    ("choose", "pick", "select"),
-    ("repeat", "retry"),
-    ("link", "connect"),
-    ("send", "deliver"),
-    ("rule", "policy"),
-    ("same", "identical"),
-    ("move", "shift"),
-    ("shuffle", "mix"),
-    ("try", "test"),
-    ("real", "actual"),
-    ("pay", "spend"),
-    ("group", "batch"),
 )
 STOP_WORDS = frozenset(
     (
@@ -423,8 +361,8 @@ def matches(query: str, word: str) -> bool:
     )
 
 
-def _build_synonyms(groups: tuple[tuple[str, ...], ...]) -> dict[str, frozenset[str]]:
-    """Map each normalized word to the other normalized words in its synonym groups."""
+def _build_spellings(groups: tuple[tuple[str, ...], ...]) -> dict[str, frozenset[str]]:
+    """Map each normalized word to the other normalized words in its spelling groups."""
     mapping: dict[str, set[str]] = {}
     for group in groups:
         normalized = [words(item)[0] for item in group]
@@ -434,11 +372,11 @@ def _build_synonyms(groups: tuple[tuple[str, ...], ...]) -> dict[str, frozenset[
     return {word: frozenset(others) for word, others in mapping.items()}
 
 
-SYNONYMS = _build_synonyms(SYNONYM_GROUPS)
+SPELLINGS = _build_spellings(SPELLING_GROUPS)
 
 
 def match_score(query: str, word: str) -> float:
-    """Return 1.0 for an exact match, a scaled fraction for a prefix or synonym match, or 0.0."""
+    """Return 1.0 for an exact match, a scaled fraction for a prefix or spelling match, or 0.0."""
     if query == word:
         return 1.0
     best = 0.0
@@ -446,9 +384,9 @@ def match_score(query: str, word: str) -> float:
         best = PREFIX_FACTOR * (len(query) / len(word))
     elif len(word) > SHORTEST_PREFIX and query.startswith(word):
         best = PREFIX_FACTOR * (len(word) / len(query))
-    syns = SYNONYMS.get(query)
-    if syns and word in syns and best < SYNONYM_FACTOR:
-        best = SYNONYM_FACTOR
+    others = SPELLINGS.get(query)
+    if others and word in others and best < SPELLING_FACTOR:
+        best = SPELLING_FACTOR
     return best
 
 
@@ -492,7 +430,7 @@ def rank_terms(
 def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
     """Return the terms that fit a description, best first.
 
-    A match counts by column (see WEIGHTS), exact vs synonym/prefix quality, rarity, and coverage.
+    A match counts by column (see WEIGHTS), exact vs partial quality, rarity, and coverage.
     """
     return [term for _, _, term in rank_terms(terms, query, only_field)]
 
@@ -577,14 +515,14 @@ def is_weak_match(
 def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the best matches for a description."""
     query = " ".join(args.query)
-    ranked = rank_terms(vocabulary.terms, query, args.field)[: args.n]
+    ranked = rank_terms(vocabulary.terms, query, args.field)
     if not ranked:
         sys.exit(NO_MATCH_MESSAGE)
     top_score, top_matched, top_term = ranked[0]
     runner_up = ranked[1][0] if len(ranked) > 1 else 0.0
     if is_weak_match(query, top_term, score=top_score, runner_up=runner_up, matched=top_matched):
         print(f"{WEAK_MATCH_MESSAGE}\n")
-    for _, _, term in ranked:
+    for _, _, term in ranked[: args.n]:
         position = vocabulary.terms.index(term)
         source = vocabulary.sources.get(position)
         extra = f"\n  Source: {source.title} ({source.url})" if source else ""

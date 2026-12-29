@@ -251,14 +251,17 @@ def test_exact_match_beats_prefix_match() -> None:
     assert vocab.match_score("ai", "air") == 0.0
 
 
-def test_synonym_match_scores_less_than_exact(real: vocab.Vocabulary) -> None:
+def test_other_spelling_scores_less_than_exact(real: vocab.Vocabulary) -> None:
     assert 0.0 < vocab.match_score("colour", "color") < 1.0
-    assert 0.0 < vocab.match_score("picture", "frame") < 1.0
-    assert vocab.match_score("picture", "picture") == 1.0
     assert vocab.find(real.terms, "colour palette")[0].term == "Color palette"
-    assert vocab.find(real.terms, "How many pictures play each second")[0].term.startswith(
-        "Frame rate"
-    )
+
+
+def test_weak_match_warning_shows_with_one_result(
+    real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]
+) -> None:
+    args = vocab.make_parser().parse_args(["find", "farming irrigation planner", "-n", "1"])
+    vocab.command_find(real, args)
+    assert capsys.readouterr().out.startswith("Weak match.")
 
 
 def test_weak_match_uses_margin_and_parity(real: vocab.Vocabulary) -> None:

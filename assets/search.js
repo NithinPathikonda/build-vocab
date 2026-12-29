@@ -13,11 +13,11 @@ window.searchTerms = (() => {
     ['ask', 1],
   ];
   const PREFIX_FACTOR = 0.5;
-  const SYNONYM_FACTOR = 0.6;
+  const SPELLING_FACTOR = 0.6;
   const COVERAGE_FLOOR = 0.5;
   const WEAK_LOW_MARGIN = 0.35;
   const WEAK_TIE_MARGIN = 0.1;
-  const SYNONYM_GROUPS = [
+  const SPELLING_GROUPS = [
     ['color', 'colour'],
     ['behavior', 'behaviour'],
     ['favor', 'favour'],
@@ -38,75 +38,15 @@ window.searchTerms = (() => {
     ['dialog', 'dialogue'],
     ['canceled', 'cancelled'],
     ['labeled', 'labelled'],
-    ['picture', 'image', 'photo', 'pic', 'frame'],
-    ['movie', 'film', 'video'],
-    ['sound', 'audio'],
-    ['talk', 'speak', 'speech'],
-    ['word', 'text'],
-    ['chart', 'graph', 'diagram'],
-    ['drawing', 'sketch', 'diagram'],
-    ['buy', 'purchase'],
-    ['money', 'cash'],
-    ['cost', 'price', 'fee'],
-    ['bill', 'expense'],
-    ['job', 'task'],
-    ['fix', 'repair'],
-    ['check', 'verify', 'confirm'],
-    ['stop', 'prevent', 'block'],
-    ['fast', 'quick'],
-    ['big', 'large', 'huge'],
-    ['small', 'tiny', 'little'],
-    ['old', 'previous'],
-    ['new', 'fresh', 'latest'],
-    ['fake', 'mock', 'dummy'],
-    ['hide', 'conceal'],
-    ['show', 'display'],
-    ['change', 'modify', 'edit', 'update'],
-    ['mix', 'blend', 'combine'],
-    ['split', 'divide', 'separate'],
-    ['swap', 'replace', 'exchange'],
-    ['keep', 'save', 'store', 'hold'],
-    ['find', 'search', 'lookup'],
-    ['remove', 'delete', 'erase'],
-    ['error', 'bug', 'mistake'],
-    ['limit', 'cap'],
-    ['track', 'follow', 'monitor'],
-    ['speed', 'pace', 'rate'],
-    ['company', 'business', 'firm'],
-    ['worker', 'employee', 'staff'],
-    ['stock', 'inventory'],
-    ['trip', 'travel'],
-    ['start', 'begin', 'launch'],
-    ['end', 'finish', 'complete'],
-    ['copy', 'duplicate'],
-    ['build', 'create'],
-    ['reply', 'respond', 'answer'],
-    ['safe', 'secure'],
-    ['bright', 'vivid'],
-    ['dark', 'dim'],
-    ['cut', 'trim'],
-    ['warn', 'alert', 'notify'],
-    ['choose', 'pick', 'select'],
-    ['repeat', 'retry'],
-    ['link', 'connect'],
-    ['send', 'deliver'],
-    ['rule', 'policy'],
-    ['same', 'identical'],
-    ['move', 'shift'],
-    ['shuffle', 'mix'],
-    ['try', 'test'],
-    ['real', 'actual'],
-    ['pay', 'spend'],
-    ['group', 'batch'],
   ];
   const words = (s) =>
     (s.toLowerCase().match(/[a-z0-9]+/g) || []).map((w) => w.replace(/(?<=[a-z]{2}[^su\W])s$/, ''));
-  const SYNONYMS = new Map();
-  for (const group of SYNONYM_GROUPS) {
+  const SPELLINGS = new Map();
+  for (const group of SPELLING_GROUPS) {
     const norm = group.map((item) => words(item)[0]);
     for (const w of norm) {
-      if (!SYNONYMS.has(w)) SYNONYMS.set(w, new Set());
-      for (const other of norm) if (other !== w) SYNONYMS.get(w).add(other);
+      if (!SPELLINGS.has(w)) SPELLINGS.set(w, new Set());
+      for (const other of norm) if (other !== w) SPELLINGS.get(w).add(other);
     }
   }
   const match = (q, w) =>
@@ -116,8 +56,8 @@ window.searchTerms = (() => {
     let best = 0;
     if (q.length > 2 && w.startsWith(q)) best = PREFIX_FACTOR * (q.length / w.length);
     else if (w.length > 3 && q.startsWith(w)) best = PREFIX_FACTOR * (w.length / q.length);
-    const syns = SYNONYMS.get(q);
-    if (syns && syns.has(w) && SYNONYM_FACTOR > best) best = SYNONYM_FACTOR;
+    const others = SPELLINGS.get(q);
+    if (others && others.has(w) && SPELLING_FACTOR > best) best = SPELLING_FACTOR;
     return best;
   };
   const index = T.map((t) => KEYS.map(([k]) => words(t[k])));
