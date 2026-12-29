@@ -66,15 +66,22 @@ SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
 # Keep the weights, bonuses and stop words in step with assets/search.js.
-WEIGHTS = {"term": 6, "said": 5, "means": 3, "ask": 1}
+WEIGHTS = {"term": 5, "said": 5, "means": 4, "ask": 1}
 BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
+PREFIX_FACTOR = 0.5
+COVERAGE_FLOOR = 0.5
 STOP_WORDS = frozenset(
     (
-        "a an and are as at be but by can do for from how i in is it its me my of on or so that "
-        "the then there this to up want was what when with you your thing something make need "
-        "get over too many people"
+        "a about across after again against all also always an and another any are around as at "
+        "away be because been before being between both but by can could did do does doing done "
+        "down during each either else ever every for from get had has have having here him his "
+        "how i if in into is it its just let like make many me more most much must my need never "
+        "no not now of off on once only or other our out own over people should since so some "
+        "something still such than that the their them then there these they thing this those "
+        "through to too under until up very want was we well were what when where which while "
+        "who whom whose why will with within without would yet you your yours yourself"
     ).split()
 )
 
@@ -329,31 +336,52 @@ def matches(query: str, word: str) -> bool:
     )
 
 
+def match_score(query: str, word: str) -> float:
+    """Return 1.0 for an exact word match, a scaled fraction for a prefix match, or 0.0."""
+    if query == word:
+        return 1.0
+    if len(query) >= SHORTEST_PREFIX and word.startswith(query):
+        return PREFIX_FACTOR * (len(query) / len(word))
+    if len(word) > SHORTEST_PREFIX and query.startswith(word):
+        return PREFIX_FACTOR * (len(word) / len(query))
+    return 0.0
+
+
 def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
     """Return the terms that fit a description, best first.
 
-    A match counts by column (see WEIGHTS) and by how rare the word is across all terms.
+    A match counts by column (see WEIGHTS), exact vs prefix quality, word rarity, and coverage.
     """
     wanted = [word for word in words(query) if word not in STOP_WORDS] or words(query)
     columns = [[(w, words(getattr(term, key))) for key, w in WEIGHTS.items()] for term in terms]
     scores = [0.0] * len(terms)
+    matched = [0] * len(terms)
     for word in wanted:
         found = [
-            max(weight if any(matches(word, w) for w in cell) else 0 for weight, cell in row)
+            max(
+                (weight * max((match_score(word, w) for w in cell), default=0.0))
+                for weight, cell in row
+            )
             for row in columns
         ]
         rarity = math.log(1 + len(terms) / (1 + sum(map(bool, found))))
         scores = [score + hit * rarity for score, hit in zip(scores, found, strict=True)]
+        matched = [count + bool(hit) for count, hit in zip(matched, found, strict=True)]
 
     phrase = query.lower().strip()
     ranked: list[tuple[float, Term]] = []
-    for term, score in zip(terms, scores, strict=True):
+    for term, score, count in zip(terms, scores, matched, strict=True):
         if not score or (only_field and only_field not in term.field):
             continue
+        base = (
+            score * (COVERAGE_FLOOR + (1.0 - COVERAGE_FLOOR) * (count / len(wanted)))
+            if len(wanted) > 1
+            else score
+        )
         name = term.term.lower()
         bonus = BONUS_IN_NAME * (phrase in name) + BONUS_EXACT_NAME * (phrase == name)
         bonus += BONUS_IN_SAID * (phrase in term.said.lower())
-        ranked.append((score + bonus, term))
+        ranked.append((base + bonus, term))
     return [term for _, term in sorted(ranked, key=lambda pair: -pair[0])]
 
 

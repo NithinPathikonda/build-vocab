@@ -244,6 +244,13 @@ def test_blueprint_lookup(real: vocab.Vocabulary) -> None:
     assert vocab.GENERAL_BLUEPRINT in {blueprint.name for blueprint in real.blueprints}
 
 
+def test_exact_match_beats_prefix_match() -> None:
+    assert vocab.match_score("soft", "soft") == 1.0
+    assert 0.0 < vocab.match_score("soft", "software") < 0.5
+    assert vocab.match_score("soft", "hard") == 0.0
+    assert vocab.match_score("ai", "air") == 0.0
+
+
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
 def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
     script = """
@@ -254,7 +261,13 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
       console.log(JSON.stringify(queries.map(top)));
     """
     files = [str(vocab.ROOT / "assets" / name) for name in ("terms.js", "search.js")]
-    queries = list(LOOKUPS)
+    queries = [
+        *LOOKUPS,
+        "soft dark shading tucked inside corners",
+        "two-way live connection for instant updates",
+        "cut off the AI voice when I start talking",
+        "change colors everywhere from one place",
+    ]
     result = subprocess.run(
         ["node", "-e", script, *files, json.dumps(queries)],
         capture_output=True,

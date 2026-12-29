@@ -2,20 +2,28 @@
 window.searchTerms = (() => {
   const T = window.TERMS || [];
   const STOP = new Set(
-    'a an and are as at be but by can do for from how i in is it its me my of on or so that the then there this to up want was what when with you your thing something make need get over too many people'.split(
+    'a about across after again against all also always an and another any are around as at away be because been before being between both but by can could did do does doing done down during each either else ever every for from get had has have having here him his how i if in into is it its just let like make many me more most much must my need never no not now of off on once only or other our out own over people should since so some something still such than that the their them then there these they thing this those through to too under until up very want was we well were what when where which while who whom whose why will with within without would yet you your yours yourself'.split(
       ' ',
     ),
   );
   const KEYS = [
-    ['term', 6],
+    ['term', 5],
     ['said', 5],
-    ['means', 3],
+    ['means', 4],
     ['ask', 1],
   ];
+  const PREFIX_FACTOR = 0.5;
+  const COVERAGE_FLOOR = 0.5;
   const words = (s) =>
     (s.toLowerCase().match(/[a-z0-9]+/g) || []).map((w) => w.replace(/(?<=[a-z]{2}[^su\W])s$/, ''));
   const match = (q, w) =>
     w === q || (q.length > 2 && w.startsWith(q)) || (w.length > 3 && q.startsWith(w));
+  const matchScore = (q, w) => {
+    if (w === q) return 1;
+    if (q.length > 2 && w.startsWith(q)) return PREFIX_FACTOR * (q.length / w.length);
+    if (w.length > 3 && q.startsWith(w)) return PREFIX_FACTOR * (w.length / q.length);
+    return 0;
+  };
   const index = T.map((t) => KEYS.map(([k]) => words(t[k])));
   const keep = (text) => {
     const all = words(text),
@@ -25,20 +33,35 @@ window.searchTerms = (() => {
 
   function searchTerms(text, field) {
     const phrase = text.toLowerCase().trim(),
-      score = T.map(() => 0);
+      score = T.map(() => 0),
+      matched = T.map(() => 0);
     const inField = (t) => !field || t.field === field;
     if (!phrase) return T.filter(inField);
-    for (const q of keep(text)) {
+    const wanted = keep(text);
+    for (const q of wanted) {
       const found = index.map((cols) =>
-        Math.max(...KEYS.map(([, n], k) => (cols[k].some((w) => match(q, w)) ? n : 0))),
+        Math.max(
+          ...KEYS.map(([, n], k) =>
+            cols[k].reduce((best, w) => Math.max(best, n * matchScore(q, w)), 0),
+          ),
+        ),
       );
       const rarity = Math.log(1 + T.length / (1 + found.filter(Boolean).length));
-      found.forEach((n, i) => (score[i] += n * rarity));
+      found.forEach((n, i) => {
+        if (n) {
+          score[i] += n * rarity;
+          matched[i] += 1;
+        }
+      });
     }
     return T.map((t, i) => {
       const name = t.term.toLowerCase();
+      const base =
+        wanted.length > 1
+          ? score[i] * (COVERAGE_FLOOR + (1 - COVERAGE_FLOOR) * (matched[i] / wanted.length))
+          : score[i];
       return [
-        score[i] +
+        base +
           (name.includes(phrase) ? 30 : 0) +
           (name === phrase ? 60 : 0) +
           (t.said.toLowerCase().includes(phrase) ? 20 : 0),
