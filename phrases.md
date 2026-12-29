@@ -342,3 +342,24 @@ ai-ml/Inference | running a finished model on real users; speed up replies once 
 ai-ml/Neural network | brain-like layers learning tricky patterns automatically; deep connected math nodes spotting faces easily; stacked weighted steps solving hard vision tasks; when is deep learning overkill for tables
 ai-ml/Computer vision | app counts cars in street camera photos; let code see and understand pictures live; find faces defects or text inside images; detect helmets automatically in warehouse video clips
 ai-ml/Bias | model treats one group worse than another; unfair error rates hiding inside past data; check predictions for slanted skewed decisions always; skewed training examples make hiring tool unfair
+ai-video/Text-to-video | type a story line get moving clip; turn written words straight into short movie; generate film scenes from plain prompt sentences; make video clip with zero camera gear
+ai-video/Image-to-video | bring one still photo to life moving; animate a drawing into five second clip; make painted character blink walk and turn; turn storyboard picture into smooth motion clip
+ai-video/First and last frame | pick exact start photo and end photo; glide smoothly from picture A to B; lock opening and closing frames of clip; morph morning sky into starry night cleanly
+ai-video/Reference image | attach hero photo so style stays steady; guide AI look using sample pictures first; upload outfit picture to match every shot; keep colors matching one sample art piece
+ai-video/Character consistency | hero face keeps changing in every scene; keep same person looking identical across clips; stop jacket color shifting between movie cuts; same actor look from start to end
+ai-video/Negative prompt | tell AI what junk to leave out; stop extra fingers blurry eyes or flicker; list bad stuff to skip from video; block ugly watermarks and warped faces automatically
+ai-video/Guidance scale (CFG) | video ignores my instructions and wanders off; crank knob so clip obeys prompt tighter; balance strict prompt match against smooth motion; lower number makes wilder more natural look
+ai-video/Random seed | love this clip want to replay it; freeze starting noise number to repeat results; change only lighting keeping exact same shot; lock number so reruns look nearly identical
+ai-video/Temporal consistency | video background flickers and melts between frames; keep walls and hats steady while moving; stop shimmering wobbling edges in AI clips; smooth motion with no jumping object shapes
+ai-video/Establishing shot | viewer has no clue where scene happens; wide opening view showing city or house; start movie showing whole room before talking; zoom out first so setting makes sense
+ai-video/Rack focus | shift sharp blur from front to back; start on ringing phone then clear doorway; smooth lens pull between two talking people; guide viewer eye by moving sharp zone
+ai-video/Blocking | actors stand stiffly bumping into each other; plan where people stand walk and turn; mark actor steps across room before filming; decide who crosses toward window when speaking
+ai-video/Over-the-shoulder shot | film past one person neck at friend; listener back shoulder frames the talking face; classic angle showing two people chatting face-to-face; peek past Maya head to watch Ben
+ai-video/POV shot | see dark hallway right through hero eyes; shaky first person view looking down hands; camera acts like character own eyeballs looking; put viewer right inside the running actor
+ai-video/Whip pan | fast sideways blur jumping into next scene; spin camera hard right to hide cut; snappy dizzy swing connecting rooftop and street; quick blurry turn swapping two movie spots
+ai-video/180-degree rule | two talkers keep flipping left and right; keep camera on same side of line; never confuse viewers about who faces whom; keep Maya left and Ben right always
+ai-video/Shot/reverse shot | flip back and forth between two speakers; show actor A talking then actor B; normal movie cut style for two-person chat; alternate close angles across diner table talk
+ai-video/Match on action | hide a cut right inside door swing; switch angles mid kick so motion flows; cut halfway through jumping to feel seamless; change camera while actor turns her head
+ai-video/Eyeline match | hero looks up then show broken roof; pair a glance with what they see; show person staring then show scary spider; cut from eyes toward the object spotted
+ai-video/Lip sync | talking mouth moves totally off from voice; line up jaw shapes with spoken words; fix lagging speech on close up face; dub words matching actor mouth opens cleanly
+ai-video/Diegetic sound | noises characters themselves can actually hear onscreen; rain footsteps and ticking clock in room; skip background music use only real noises; sound coming straight from inside the scene
