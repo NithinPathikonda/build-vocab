@@ -11,7 +11,7 @@ A subject the owner or the AI doesn't know well | [Research a subject](#research
 Mistakes would be costly, or the result can't easily be redone | [Research a subject](#research-a-subject) first
 "What is this called?" | Steps 2 to 4 of [Fix it with exact words](#fix-it-with-exact-words)
 
-Why plain first: in [one comparison](evaluation.md#plain-request-against-a-vocabulary-request), a plain request made a better game than a detailed one full of exact words. The AI already knew the words, and the extra limits held it back. This order is a sensible next step, not a proven one.
+Why plain first: in [one comparison](evaluation.md#plain-request-against-a-vocabulary-request), a plain request made a better game than a detailed one full of exact words. The AI already knew the words, and the extra limits held it back. In [a first try](evaluation.md#fixing-the-plain-game-with-exact-words), fixing the plain game this way worked after two rounds. That is one game, so the order is sensible but not proven.
 
 ## Fix it with exact words
 

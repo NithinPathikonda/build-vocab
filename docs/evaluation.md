@@ -51,7 +51,24 @@ Opening view | 86% nearly black | Readable
 
 Limits: one pair of games, one model, and a tester who knew which was which. The requests differed in more than vocabulary, so this doesn't measure the words alone.
 
-Because of this, [finding words](finding-words.md) now starts most projects with a plain request and uses exact words to fix the result. That order hasn't been tested yet.
+Because of this, [finding words](finding-words.md) now starts most projects with a plain request and uses exact words to fix the result. The next section is the first try of that order.
+
+## Fixing the plain game with exact words
+
+On the same day, the plain game from the test above was fixed in two rounds. Each request named the problem, its cause and how to tell it was fixed. The words were telegraphing, grace period, headroom, smooth shading and organic modeling.
+
+Problem | Plain game | After round 1 | After round 2
+---|---|---|---
+Caught right after taking the key | 0.4 and 4.3 seconds later | 5.3 seconds at the soonest, in 5 runs | 5.3 and 17.8 seconds later
+Face missing from the jump scare | Top of the head cut off, or facing away | Face shown in 4 of 9 catches | Face shown in 6 of 6 catches, one of them very dark
+Monster made of boxes | Boxes | Smooth, but like a striped egg with a beak | A clear skull with eyes, mouth and teeth
+
+- **Round 1 looked finished but wasn't.** The monster was drawn backwards when it faced east or west, and was sometimes placed behind a wall. The plain game had both faults too. They only showed when the jump scare was tried in several positions.
+- **Round 2 worked because each problem came with its cause and a clear test.** The words alone weren't enough.
+- **Sources needed checking.** Round 1 cited two home pages that didn't explain the word. Round 2 marked "grace period" unconfirmed, although the page it opened gives a games meaning.
+- **The game can still be won.** The script escaped 1 of 8 times in the plain game, 0 of 8 after round 1 and 2 of 8 after round 2. One plain run and one round 2 run got stuck at the key. These numbers are too small to compare difficulty.
+
+Limits: one game, one model, few runs, and a tester who knew which version was which. No version was fixed with plain words for comparison, so this doesn't show that the exact words caused the improvement. No person has judged which version is scarier.
 
 ## What this means for future changes
 
