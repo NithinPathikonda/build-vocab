@@ -1,20 +1,77 @@
 # Finding the right words for a project
 
-No vocabulary can cover every domain, and no one can read everything written about one. This workflow maps the whole subject cheaply, then reads closely only what the request needs.
+Exact words help most when something is wrong and you can't name it. So the usual order is: make a first version from a plain request, look at it, then use exact words to fix what's wrong.
 
-It should end with two things: a short list of confirmed words, and a request that uses them correctly.
+## Which way to start
 
-## How much to do
+Situation | Start with
+---|---
+Most projects | A plain request, then [Fix it with exact words](#fix-it-with-exact-words)
+A subject the owner or the AI doesn't know well | [Research a subject](#research-a-subject) first
+Mistakes would be costly, or the result can't easily be redone | [Research a subject](#research-a-subject) first
+"What is this called?" | Steps 2 to 4 of [Fix it with exact words](#fix-it-with-exact-words)
+
+Why plain first: in [one comparison](evaluation.md#plain-request-against-a-vocabulary-request), a plain request made a better game than a detailed one full of exact words. The AI already knew the words, and the extra limits held it back. This order is a sensible next step, not a proven one.
+
+## Fix it with exact words
+
+### 1. Make the first version from a plain request
+
+Say what is wanted, who it's for and what counts as finished, in the owner's own words. Don't add limits the owner didn't ask for, such as "small", "minimal" or "no detail".
+
+### 2. Look at the result and write down what's wrong
+
+Use the thing, don't just read the code. Try the easiest way to cheat it. Write each problem in plain words, then add its **cause**, because causes are much easier to look up than feelings:
+
+What feels wrong | Cause in plain words | Word
+---|---|---
+"It's too easy" | Running costs nothing, so I can outrun it | Stamina
+"I can't see anything" | Nothing lights what the flashlight misses | Ambient light, or fill light
+"It doesn't look like the same person" | The face changes between shots | Character consistency
+
+Fix the two or three problems that matter most first.
+
+### 3. Look for the word here
+
+Search for the cause with `python3.15 vocab.py find "<cause>"`, then read the matching file in `fields/`. A result counts only if its meaning really names the cause. Search often returns something unrelated **without** a weak match warning, so never accept a word just because it came first.
+
+### 4. If it isn't here, fetch it
+
+Work down this list and stop as soon as the word is confirmed:
+
+1. Describe the cause three ways: what happens, what should happen instead, and what a professional would measure or adjust.
+2. Search the web for each description with the subject added, such as `limit sprinting so the player can't outrun the enemy game design`. Collect 3 to 5 names.
+3. Look the names up in a glossary, an official manual or a book chapter. See [Where to look](#where-to-look).
+4. Try the neighbouring professions. A game that is too dark is a lighting problem, so film and photography have words for it.
+5. Confirm the word with step 7 of [Research a subject](#research-a-subject).
+
+If nothing fits, say so and give the fix as a plain instruction with a number in it, such as "running lasts 5 seconds, then takes 8 to recover". Don't use a doubtful word, and never invent a name.
+
+### 5. Ask for the fix
+
+For each problem, give the word, what should change, and how to tell it's fixed:
+
+> Add stamina: running drains it in about 5 seconds and it refills in about 8. Fixed when sprinting straight from the key to the exit usually gets you caught.
+
+Ask for only these fixes, and say that everything else should stay as it is.
+
+### 6. Check it again
+
+Repeat the exact test that showed the problem. If it isn't fixed, the word or the cause was wrong, so go back to step 2. Stop when no important problem is left.
+
+## Research a subject
+
+No vocabulary can cover every domain, and no one can read everything written about one. This part maps the whole subject cheaply, then reads closely only what the request needs. It ends with a short list of confirmed words and a request that uses them correctly.
+
+### How much to do
 
 Level | Use it when | Sources to open
 ---|---|---
 Quick | One missing word | 1 or 2
-Standard | A normal project (the default) | 5 to 10
+Standard | The usual choice when you research a project | 5 to 10
 Deep | An unfamiliar subject, or mistakes would be costly | 15 to 25, including book chapters or papers
 
 Say which level you used. Move up a level if the coverage table in step 6 still has gaps.
-
-## The workflow
 
 ### 1. Take the request apart
 
@@ -73,10 +130,13 @@ Open the page and read the passage that explains the word. Keep the word only if
 2. Two independent sources use it in this sense, or one official manual or standard does. Two pages that copy each other count as one.
 3. The source is current. A page can open normally and still describe a tool that has been shut down, so look for dates and warnings.
 4. You can say what it does **and what it doesn't do**.
+5. The AI probably wouldn't do it without being told. Common words such as "pathfinding" in a game request often change nothing.
 
 Write the meaning in your own words. Never write a definition or link from memory. Mark anything you couldn't open as **unconfirmed**. Aim for 10 to 20 words, counting the ones we already had.
 
 ### 8. Write the request
+
+Keep the owner's ambition. Don't add limits they didn't ask for: exact words should sharpen the request, not shrink it.
 
 - **Coding agents:** one short, precise request.
 - **Chat apps:** one self-contained message with the context included.
@@ -167,7 +227,20 @@ If your project fits fields already in this repository, print a compact word lis
 python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
 ```
 
-When a project needs words outside this repository, use this prompt in ChatGPT, Gemini or Claude. Replace the bracketed lines at the top before sending.
+To fix something that already exists, use this prompt in ChatGPT, Gemini or Claude:
+
+```text
+Here is what I made: [describe it, or attach it]
+What feels wrong: [your own words]
+
+1. For each problem, work out the cause in plain words.
+2. Find the professional word for that cause. Look it up in glossaries, official manuals or books, open the page, and link it. If nothing fits, say so and describe the fix plainly with a number. Never invent a word or a link.
+3. Write one request I can paste into [tool]. For each problem, give the word, what should change, and how I can tell it's fixed. Ask for only these fixes and keep everything else the same.
+
+Give me the request first, then the words with a short meaning and a link.
+```
+
+When a subject is new to you or needs words outside this repository, use this prompt in ChatGPT, Gemini or Claude. Replace the bracketed lines at the top before sending.
 
 ```text
 I am starting a project:
@@ -181,7 +254,7 @@ Find the 10 to 20 professional words that would make this request exact, then re
 3. For each decision, collect words from encyclopedias, books, universities, trade bodies, official manuals and the target tool's own guide. Cover the stages of the work, the settings people adjust and what goes wrong. Don't use marketing blogs or social media for definitions.
 4. Make a table: decision, vague part it settles, words found, still missing. Search again only for the gaps. Stop when two sources in a row add nothing useful.
 5. Keep a word only if it settles something in my request and you opened a page that explains it. Use two independent sources, or one official manual. Mark anything else UNCONFIRMED. Never invent links, never say you read a book when you saw only its contents, and skip guides for tools that have been shut down.
-6. Write one ready-to-paste request for my target tool:
+6. Write one ready-to-paste request for my target tool. Don't add limits I didn't ask for:
    - Coding agent: one short, precise request.
    - Chat app: one self-contained message.
    - Video or image generator: subject, action, shot, camera movement, light, style, then things to avoid.
