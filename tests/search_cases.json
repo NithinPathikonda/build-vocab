@@ -693,5 +693,485 @@
     "query": "fixed two week block of work for the team",
     "expected": "product-project/Sprint",
     "group": "holdout"
+  },
+  {
+    "query": "reuse bullets instead of creating and deleting them every shot",
+    "expected": "gaming/Object pooling",
+    "group": "tune"
+  },
+  {
+    "query": "the thing that annoys customers most",
+    "expected": "product-project/Pain point",
+    "group": "tune"
+  },
+  {
+    "query": "google's numbers for how fast and stable my page is",
+    "expected": "web-frontend/Core Web Vitals",
+    "group": "tune"
+  },
+  {
+    "query": "letter telling someone to stop copying my stuff",
+    "expected": "law-contracts/Cease and desist",
+    "group": "tune"
+  },
+  {
+    "query": "hear the next scene before you see it",
+    "expected": "video-audio-photo/J-cut / L-cut",
+    "group": "tune"
+  },
+  {
+    "query": "pay once a season and unlock rewards by playing",
+    "expected": "gaming/Battle pass",
+    "group": "tune"
+  },
+  {
+    "query": "short document saying we plan to make a deal but nothing is final",
+    "expected": "law-contracts/Letter of intent",
+    "group": "tune"
+  },
+  {
+    "query": "how zoomed in the lens is",
+    "expected": "video-audio-photo/Focal length",
+    "group": "tune"
+  },
+  {
+    "query": "keep the same data in sync across all the screens of my app",
+    "expected": "web-frontend/State management",
+    "group": "tune"
+  },
+  {
+    "query": "make sure my books match the bank statement",
+    "expected": "finance-accounting/Reconciliation",
+    "group": "tune"
+  },
+  {
+    "query": "my site downloads too much javascript",
+    "expected": "web-frontend/Bundle size",
+    "group": "tune"
+  },
+  {
+    "query": "little panel that opens next to a button when I click it",
+    "expected": "web-frontend/Popover",
+    "group": "tune"
+  },
+  {
+    "query": "final polish so the song sounds good and loud everywhere",
+    "expected": "video-audio-photo/Mastering",
+    "group": "tune"
+  },
+  {
+    "query": "dramatic painting look with strong light and deep shadow",
+    "expected": "video-audio-photo/Chiaroscuro",
+    "group": "tune"
+  },
+  {
+    "query": "let my brother sign papers for me while I am away",
+    "expected": "law-contracts/Power of attorney",
+    "group": "tune"
+  },
+  {
+    "query": "file with the words that show under the video",
+    "expected": "video-audio-photo/Captions / SRT",
+    "group": "tune"
+  },
+  {
+    "query": "sell the game before it is finished and get feedback",
+    "expected": "gaming/Early access",
+    "group": "tune"
+  },
+  {
+    "query": "starts easy and slowly gets harder",
+    "expected": "gaming/Difficulty curve",
+    "group": "tune"
+  },
+  {
+    "query": "make every jump and hit feel satisfying",
+    "expected": "gaming/Game feel (juice)",
+    "group": "tune"
+  },
+  {
+    "query": "press a shortcut and type what you want to do",
+    "expected": "web-frontend/Command palette",
+    "group": "tune"
+  },
+  {
+    "query": "yearly percentage an investment really earns over its life",
+    "expected": "finance-accounting/IRR",
+    "group": "tune"
+  },
+  {
+    "query": "standard text at the end of every contract",
+    "expected": "law-contracts/Boilerplate clauses",
+    "group": "tune"
+  },
+  {
+    "query": "pay less to the government at the end of the year",
+    "expected": "finance-accounting/Tax deduction / credit",
+    "group": "tune"
+  },
+  {
+    "query": "report showing what we earned and spent this quarter",
+    "expected": "finance-accounting/Income statement (P&L)",
+    "group": "tune"
+  },
+  {
+    "query": "how many times per second the sound is measured",
+    "expected": "video-audio-photo/Sample rate",
+    "group": "tune"
+  },
+  {
+    "query": "my menu shows up underneath the picture",
+    "expected": "web-frontend/Z-index",
+    "group": "tune"
+  },
+  {
+    "query": "line up boxes in a row and space them evenly",
+    "expected": "web-frontend/Flexbox",
+    "group": "tune"
+  },
+  {
+    "query": "link that opens one exact screen inside the app",
+    "expected": "web-frontend/Deep link",
+    "group": "tune"
+  },
+  {
+    "query": "camera moves along with the person walking",
+    "expected": "video-audio-photo/Tracking shot",
+    "group": "tune"
+  },
+  {
+    "query": "people who spend money beat everyone else",
+    "expected": "gaming/Pay-to-win",
+    "group": "tune"
+  },
+  {
+    "query": "the main thing players do again and again",
+    "expected": "gaming/Core loop",
+    "group": "tune"
+  },
+  {
+    "query": "loud parts and quiet parts of my voice are too different",
+    "expected": "video-audio-photo/Compression",
+    "group": "tune"
+  },
+  {
+    "query": "small hint when I hover over an icon",
+    "expected": "web-frontend/Tooltip",
+    "group": "tune"
+  },
+  {
+    "query": "shoot an invisible line to see what the player is looking at",
+    "expected": "gaming/Raycast",
+    "group": "tune"
+  },
+  {
+    "query": "one side did not do what the contract said",
+    "expected": "law-contracts/Breach",
+    "group": "tune"
+  },
+  {
+    "query": "document listing exactly what the freelancer will do and for how much",
+    "expected": "product-project/Statement of work",
+    "group": "tune"
+  },
+  {
+    "query": "getting stronger and unlocking things over time",
+    "expected": "gaming/Player progression",
+    "group": "tune"
+  },
+  {
+    "query": "big list of everything we still have to do",
+    "expected": "product-project/Backlog",
+    "group": "tune"
+  },
+  {
+    "query": "different ways to move the camera",
+    "expected": "video-audio-photo/Dolly / pan / tilt",
+    "group": "tune"
+  },
+  {
+    "query": "money clients still owe us",
+    "expected": "finance-accounting/Accounts receivable",
+    "group": "tune"
+  },
+  {
+    "query": "money the court makes them pay me for my loss",
+    "expected": "law-contracts/Damages",
+    "group": "tune"
+  },
+  {
+    "query": "which notes fit together in my song",
+    "expected": "video-audio-photo/Key and scale",
+    "group": "tune"
+  },
+  {
+    "query": "test the level with plain blocks before making the art",
+    "expected": "gaming/Greybox",
+    "group": "tune"
+  },
+  {
+    "query": "layout switches to one column on phones",
+    "expected": "web-frontend/Breakpoint",
+    "group": "tune"
+  },
+  {
+    "query": "put the person a bit to the side instead of the middle",
+    "expected": "video-audio-photo/Rule of thirds",
+    "group": "tune"
+  },
+  {
+    "query": "show the like right away before the server answers",
+    "expected": "web-frontend/Optimistic UI",
+    "group": "tune"
+  },
+  {
+    "query": "photos look grainy when I shoot at night",
+    "expected": "video-audio-photo/ISO",
+    "group": "tune"
+  },
+  {
+    "query": "balance the volume of the drums and vocals",
+    "expected": "video-audio-photo/Mixing",
+    "group": "tune"
+  },
+  {
+    "query": "change one number and the whole 3d model updates",
+    "expected": "hardware-iot-robotics/Parametric design",
+    "group": "tune"
+  },
+  {
+    "query": "someone checks my grammar and spelling before publishing",
+    "expected": "writing-content/Copyediting",
+    "group": "tune"
+  },
+  {
+    "query": "money we can count on from subscriptions each month",
+    "expected": "business-startup/MRR / ARR",
+    "group": "tune"
+  },
+  {
+    "query": "people who check the product works before release",
+    "expected": "testing-debugging/QA",
+    "group": "tune"
+  },
+  {
+    "query": "save a snapshot of my code with a message",
+    "expected": "devops-cloud/Commit",
+    "group": "tune"
+  },
+  {
+    "query": "ball gets flat when it hits the floor and long when it flies",
+    "expected": "3d-motion-graphics/Squash and stretch",
+    "group": "tune"
+  },
+  {
+    "query": "only looking at the winners and forgetting the companies that died",
+    "expected": "stocks-investing/Survivorship bias",
+    "group": "tune"
+  },
+  {
+    "query": "ingredient that can make some people sick like nuts",
+    "expected": "food-cooking/Allergen",
+    "group": "tune"
+  },
+  {
+    "query": "go look at the venue before booking it",
+    "expected": "events-planning/Site visit",
+    "group": "tune"
+  },
+  {
+    "query": "put people in groups by chance",
+    "expected": "science-research/Randomization",
+    "group": "tune"
+  },
+  {
+    "query": "one page that sums up how the company makes money",
+    "expected": "business-startup/Business model canvas",
+    "group": "tune"
+  },
+  {
+    "query": "city rules about what I can build on this land",
+    "expected": "real-estate/Zoning",
+    "group": "tune"
+  },
+  {
+    "query": "pack my app with everything it needs so it runs anywhere",
+    "expected": "devops-cloud/Container",
+    "group": "tune"
+  },
+  {
+    "query": "show the ai a couple of samples of what I want",
+    "expected": "vibecoding/Few-shot examples",
+    "group": "tune"
+  },
+  {
+    "query": "build an app by dragging blocks without programming",
+    "expected": "automation-integration/No-code / low-code",
+    "group": "tune"
+  },
+  {
+    "query": "explain how we did the study",
+    "expected": "science-research/Methodology",
+    "group": "tune"
+  },
+  {
+    "query": "the pirate steps from getting users to earning from them",
+    "expected": "marketing-growth/AARRR",
+    "group": "tune"
+  },
+  {
+    "query": "how many people work here",
+    "expected": "hr-hiring-careers/Headcount",
+    "group": "tune"
+  },
+  {
+    "query": "let people buy without making an account",
+    "expected": "ecommerce-payments/Guest checkout",
+    "group": "tune"
+  },
+  {
+    "query": "test and release my code automatically every time I push",
+    "expected": "devops-cloud/CI/CD",
+    "group": "tune"
+  },
+  {
+    "query": "how the values are spread out",
+    "expected": "data-analytics/Distribution",
+    "group": "tune"
+  },
+  {
+    "query": "how strictly the generator follows my prompt",
+    "expected": "ai-video/Guidance scale (CFG)",
+    "group": "tune"
+  },
+  {
+    "query": "classic setup with a main light, a softer one and one behind",
+    "expected": "3d-motion-graphics/Three-point lighting",
+    "group": "tune"
+  },
+  {
+    "query": "extras at the hotel like pool, gym and wifi",
+    "expected": "travel-hospitality/Amenities",
+    "group": "tune"
+  },
+  {
+    "query": "tiny cheap computer like a raspberry pi",
+    "expected": "hardware-iot-robotics/Single-board computer",
+    "group": "tune"
+  },
+  {
+    "query": "motor that turns to an exact position",
+    "expected": "hardware-iot-robotics/Servo / stepper motor",
+    "group": "tune"
+  },
+  {
+    "query": "character crouches a little before jumping",
+    "expected": "3d-motion-graphics/Anticipation",
+    "group": "tune"
+  },
+  {
+    "query": "work on a separate copy of the code without breaking the main one",
+    "expected": "devops-cloud/Branch",
+    "group": "tune"
+  },
+  {
+    "query": "automatically move and clean information from one place to another",
+    "expected": "data-analytics/Data pipeline",
+    "group": "tune"
+  },
+  {
+    "query": "rules so all our writers sound the same",
+    "expected": "writing-content/Style guide",
+    "group": "tune"
+  },
+  {
+    "query": "just watch people without changing anything",
+    "expected": "science-research/Observational study",
+    "group": "tune"
+  },
+  {
+    "query": "is this result real or just luck",
+    "expected": "data-analytics/Statistical significance",
+    "group": "tune"
+  },
+  {
+    "query": "title that makes people want to read the article",
+    "expected": "writing-content/Headline",
+    "group": "tune"
+  },
+  {
+    "query": "hacker tries every possible password",
+    "expected": "security-privacy/Brute force",
+    "group": "tune"
+  },
+  {
+    "query": "how much to put in shares, bonds and cash",
+    "expected": "stocks-investing/Asset allocation",
+    "group": "tune"
+  },
+  {
+    "query": "both sides balance out and nothing changes anymore",
+    "expected": "science-research/Equilibrium",
+    "group": "tune"
+  },
+  {
+    "query": "robot clicks through the whole app like a real user",
+    "expected": "testing-debugging/End-to-end test",
+    "group": "tune"
+  },
+  {
+    "query": "send an alert when someone enters an area",
+    "expected": "mobile/Geofencing",
+    "group": "tune"
+  },
+  {
+    "query": "beat in my headphones to keep time while recording",
+    "expected": "music-production/Click track",
+    "group": "tune"
+  },
+  {
+    "query": "story feels too slow in the middle",
+    "expected": "writing-content/Pacing",
+    "group": "tune"
+  },
+  {
+    "query": "metal strip that stops rain leaking around the chimney",
+    "expected": "architecture-construction/Flashing",
+    "group": "tune"
+  },
+  {
+    "query": "house that stays warm from the sun without heating",
+    "expected": "architecture-construction/Passive solar design",
+    "group": "tune"
+  },
+  {
+    "query": "what I earn each year compared to the money I put into the property",
+    "expected": "real-estate/Cash-on-cash return",
+    "group": "tune"
+  },
+  {
+    "query": "move my joints freely without feeling stiff",
+    "expected": "health-fitness/Mobility",
+    "group": "tune"
+  },
+  {
+    "query": "price jumps up and down a lot",
+    "expected": "stocks-investing/Volatility",
+    "group": "tune"
+  },
+  {
+    "query": "space between all the letters",
+    "expected": "design-ui-ux/Tracking",
+    "group": "tune"
+  },
+  {
+    "query": "eat less than I burn to lose weight",
+    "expected": "health-fitness/Calorie deficit / surplus",
+    "group": "tune"
+  },
+  {
+    "query": "code written the way experienced people in that language do it",
+    "expected": "vibecoding/Idiomatic",
+    "group": "tune"
   }
 ]

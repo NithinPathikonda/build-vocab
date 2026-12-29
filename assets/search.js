@@ -10,14 +10,13 @@ window.searchTerms = (() => {
     ['term', 5],
     ['said', 5],
     ['means', 4],
-    ['phrases', 2],
+    ['phrases', 3],
     ['ask', 1],
   ];
   const PREFIX_FACTOR = 0.5;
   const SPELLING_FACTOR = 0.6;
   const COVERAGE_FLOOR = 0.5;
-  const WEAK_LOW_MARGIN = 0.35;
-  const WEAK_TIE_MARGIN = 0.1;
+  const WEAK_LEAD = 0.2;
   const SPELLING_GROUPS = [
     ['color', 'colour'],
     ['behavior', 'behaviour'],
@@ -105,41 +104,19 @@ window.searchTerms = (() => {
           (t.said.toLowerCase().includes(phrase) ? 20 : 0),
         term: t,
         hit: score[i],
-        matched: matched[i],
       };
     })
       .filter((x) => x.hit && inField(x.term))
       .sort((a, b) => b.score - a.score);
   }
 
-  function isWeakMatch(text, term, score, runnerUp, matchedCount) {
-    let total, hits;
-    if (typeof matchedCount === 'number') {
-      total = words(text).filter((w) => !STOP.has(w)).length;
-      hits = matchedCount;
-    } else {
-      const meaningful = new Set(words(text).filter((w) => !STOP.has(w)));
-      total = meaningful.size;
-      const haystack = new Set(KEYS.flatMap(([k]) => words(term[k] || '')));
-      hits = 0;
-      for (const q of meaningful) {
-        for (const w of haystack) {
-          if (matchScore(q, w) > 0) {
-            hits += 1;
-            break;
-          }
-        }
-      }
-    }
-    if (total < 2) return false;
-    const lowCov = hits * 3 <= total;
-    if (typeof score === 'number' && score > 0 && typeof runnerUp === 'number') {
-      const margin = (score - runnerUp) / score;
-      return (
-        (lowCov && margin < WEAK_LOW_MARGIN) || (hits * 2 <= total && margin < WEAK_TIE_MARGIN)
-      );
-    }
-    return lowCov;
+  // Search phrases don't count as coverage, because they are loose wording.
+  function isWeakMatch(text, term, score, runnerUp) {
+    const wanted = words(text).filter((w) => !STOP.has(w));
+    if (wanted.length < 2) return false;
+    const entry = KEYS.flatMap(([k]) => (k === 'phrases' ? [] : words(term[k])));
+    const covered = wanted.filter((q) => entry.some((w) => matchScore(q, w) > 0)).length;
+    return covered * 2 <= wanted.length && score - runnerUp < WEAK_LEAD * score;
   }
 
   function searchTerms(text, field) {
@@ -151,13 +128,7 @@ window.searchTerms = (() => {
     const weak =
       !!text.trim() &&
       ranked.length > 0 &&
-      isWeakMatch(
-        text,
-        ranked[0].term,
-        ranked[0].score,
-        ranked[1] ? ranked[1].score : 0,
-        ranked[0].matched,
-      );
+      isWeakMatch(text, ranked[0].term, ranked[0].score, ranked[1] ? ranked[1].score : 0);
     return { terms: ranked.map((x) => x.term), weak };
   };
   searchTerms.weakMessage =

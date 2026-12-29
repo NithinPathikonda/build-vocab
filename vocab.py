@@ -67,15 +67,15 @@ SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
 # Keep the weights, bonuses and stop words in step with assets/search.js.
-WEIGHTS = {"term": 5, "said": 5, "means": 4, "phrases": 2, "ask": 1}
+WEIGHTS = {"term": 5, "said": 5, "means": 4, "phrases": 3, "ask": 1}
 BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
 PREFIX_FACTOR = 0.5
 SPELLING_FACTOR = 0.6
 COVERAGE_FLOOR = 0.5
-WEAK_LOW_MARGIN = 0.35
-WEAK_TIE_MARGIN = 0.1
+WEAK_LEAD = 0.2
+"""A first result needs this much lead over the second when its entry covers few query words."""
 SPELLING_GROUPS: tuple[tuple[str, ...], ...] = (
     ("color", "colour"),
     ("behavior", "behaviour"),
@@ -466,8 +466,8 @@ def match_score(query: str, word: str) -> float:
 
 def rank_terms(
     terms: list[Term], query: str, only_field: str | None = None
-) -> list[tuple[float, int, Term]]:
-    """Return `(score, matched_words, term)` tuples for a description, best first."""
+) -> list[tuple[float, Term]]:
+    """Return `(score, term)` pairs for a description, best first."""
     wanted = [word for word in words(query) if word not in STOP_WORDS] or words(query)
     columns = [[(w, words(getattr(term, key))) for key, w in WEIGHTS.items()] for term in terms]
     scores = [0.0] * len(terms)
@@ -485,7 +485,7 @@ def rank_terms(
         matched = [count + bool(hit) for count, hit in zip(matched, found, strict=True)]
 
     phrase = query.lower().strip()
-    ranked: list[tuple[float, int, Term]] = []
+    ranked: list[tuple[float, Term]] = []
     for term, score, count in zip(terms, scores, matched, strict=True):
         if not score or (only_field and only_field not in term.field):
             continue
@@ -497,7 +497,7 @@ def rank_terms(
         name = term.term.lower()
         bonus = BONUS_IN_NAME * (phrase in name) + BONUS_EXACT_NAME * (phrase == name)
         bonus += BONUS_IN_SAID * (phrase in term.said.lower())
-        ranked.append((base + bonus, count, term))
+        ranked.append((base + bonus, term))
     return sorted(ranked, key=lambda pair: -pair[0])
 
 
@@ -506,7 +506,7 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
 
     A match counts by column (see WEIGHTS), exact vs partial quality, rarity, and coverage.
     """
-    return [term for _, _, term in rank_terms(terms, query, only_field)]
+    return [term for _, term in rank_terms(terms, query, only_field)]
 
 
 def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
@@ -553,39 +553,18 @@ def render(vocabulary: Vocabulary) -> str:
 # ---- Commands
 
 
-def is_weak_match(
-    query: str,
-    term: Term,
-    *,
-    score: float | None = None,
-    runner_up: float | None = None,
-    matched: int | None = None,
-) -> bool:
-    """Tell whether a top match is too weak to trust without warning the user.
+def is_weak_match(query: str, term: Term, score: float, runner_up: float) -> bool:
+    """Tell whether the first result is too shaky to show without a warning.
 
-    Queries with fewer than two meaningful words are never flagged as weak. When scores
-    for the top two matches are supplied, a low-coverage result with a decisive lead is
-    kept quiet, while a half-or-less match that is nearly tied with #2 is flagged.
+    It is when the entry's own text covers half of the query or less, and the second result
+    is close behind. Search phrases don't count as coverage, because they are loose wording.
     """
-    if matched is not None:
-        wanted = [word for word in words(query) if word not in STOP_WORDS]
-        total, hits = len(wanted), matched
-    else:
-        meaningful = {word for word in words(query) if word not in STOP_WORDS}
-        total = len(meaningful)
-        haystack = {word for key in WEIGHTS for word in words(getattr(term, key))}
-        hits = sum(
-            1 for query_word in meaningful if any(match_score(query_word, w) > 0 for w in haystack)
-        )
-    if total < 2:  # noqa: PLR2004
+    wanted = [word for word in words(query) if word not in STOP_WORDS]
+    if len(wanted) < 2:  # noqa: PLR2004
         return False
-    low_cov = hits * 3 <= total
-    if score is not None and score > 0 and runner_up is not None:
-        margin = (score - runner_up) / score
-        return (low_cov and margin < WEAK_LOW_MARGIN) or (
-            hits * 2 <= total and margin < WEAK_TIE_MARGIN
-        )
-    return low_cov
+    entry = [w for key in WEIGHTS if key != "phrases" for w in words(getattr(term, key))]
+    covered = sum(any(match_score(word, w) > 0 for w in entry) for word in wanted)
+    return covered * 2 <= len(wanted) and score - runner_up < WEAK_LEAD * score
 
 
 def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
@@ -594,11 +573,11 @@ def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     ranked = rank_terms(vocabulary.terms, query, args.field)
     if not ranked:
         sys.exit(NO_MATCH_MESSAGE)
-    top_score, top_matched, top_term = ranked[0]
+    top_score, top_term = ranked[0]
     runner_up = ranked[1][0] if len(ranked) > 1 else 0.0
-    if is_weak_match(query, top_term, score=top_score, runner_up=runner_up, matched=top_matched):
+    if is_weak_match(query, top_term, top_score, runner_up):
         print(f"{WEAK_MATCH_MESSAGE}\n")
-    for _, _, term in ranked[: args.n]:
+    for _, term in ranked[: args.n]:
         position = vocabulary.terms.index(term)
         source = vocabulary.sources.get(position)
         extra = f"\n  Source: {source.title} ({source.url})" if source else ""

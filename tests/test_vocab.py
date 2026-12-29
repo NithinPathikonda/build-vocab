@@ -249,7 +249,7 @@ def test_weak_match_warning(real: vocab.Vocabulary, capsys: pytest.CaptureFixtur
     assert out_good.startswith("Idempotency")
 
     seo = vocab.find(real.terms, "SEO")[0]
-    assert not vocab.is_weak_match("SEO", seo)
+    assert not vocab.is_weak_match("SEO", seo, score=1.0, runner_up=1.0)
 
     args_miss = vocab.make_parser().parse_args(["find", "zzzyyyxxx"])
     with pytest.raises(SystemExit, match=r"docs/finding-words\.md"):
@@ -311,16 +311,14 @@ def test_weak_match_warning_shows_with_one_result(
     assert capsys.readouterr().out.startswith("Weak match.")
 
 
-def test_weak_match_uses_margin_and_parity(real: vocab.Vocabulary) -> None:
-    args = vocab.make_parser().parse_args(["find", "farming", "irrigation", "planner"])
+def test_weak_match_needs_low_coverage_and_a_close_second(real: vocab.Vocabulary) -> None:
     ranked = vocab.rank_terms(real.terms, "farming irrigation planner")
     assert vocab.is_weak_match(
         "farming irrigation planner",
-        ranked[0][2],
+        ranked[0][1],
         score=ranked[0][0],
-        runner_up=ranked[1][0] if len(ranked) > 1 else 0.0,
+        runner_up=ranked[1][0],
     )
-    assert args.n == 8
 
     # High margin keeps a low-coverage right match quiet, while a near tie flags it.
     drawdown = vocab.find(real.terms, "largest peak-to-trough drop in my account value")[0]
@@ -372,15 +370,14 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         ranked = vocab.rank_terms(real.terms, q)
         expected.append(
             {
-                "top": [f"{t.field}/{t.term}" for _, _, t in ranked[:10]],
+                "top": [f"{t.field}/{t.term}" for _, t in ranked[:10]],
                 "weak": bool(
                     ranked
                     and vocab.is_weak_match(
                         q,
-                        ranked[0][2],
+                        ranked[0][1],
                         score=ranked[0][0],
                         runner_up=ranked[1][0] if len(ranked) > 1 else 0.0,
-                        matched=ranked[0][1],
                     )
                 ),
             }
