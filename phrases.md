@@ -303,3 +303,42 @@ product-project/Timebox | open-ended research spirals chew entire weeks chasing 
 3d-motion-graphics/Particle system | burst of tiny glowing sparks on click; fake falling rain snow or smoke clouds; hundreds of small dots flying like confetti; campfire embers floating up into the sky
 3d-motion-graphics/linear() easing | bouncy curve using only css no code; smooth wobble feel without heavy javascript loops; write spring speed points right inside stylesheet; pure stylesheet bounce curve for buttons
 3d-motion-graphics/Follow-through and overlapping action | hair stops dead when character halts suddenly; cape keeps swinging after hero lands down; parts settle a split second after body; badge stops slightly later than moving card
+ai-ml/LLM | smart text brain that powers modern chatbots; AI that reads and writes human answers; program guessing the next word in sentences; pick a model to summarize emails
+ai-ml/Token | AI bill charges by tiny word pieces; split sentence into chunks the model reads; why long chats hit the size limit; how many word bits fit one prompt
+ai-ml/Embedding | turn a sentence into a math list; numbers showing how close two ideas are; compare meaning instead of exact matching words; find notes that talk about similar topics
+ai-ml/Semantic search | search misses posts using different everyday words; find results by meaning not exact spelling; search box that understands what I meant; match synonyms when looking up old notes
+ai-ml/RAG | chatbot makes things up about my files; look up my PDFs before answering questions; cite real pages from my company docs; hook an AI up to private notes
+ai-ml/Chunking | AI misses answers inside giant text files; chop long PDFs into smaller overlapping pieces; split books by heading before storing them; how big should each text slice be
+ai-ml/Reranking | best answer hides down at spot ten; sort search hits so closest sits first; second quick check reordering found doc pieces; push the most helpful paragraph to top
+ai-ml/Fine-tuning | teach an AI my company's exact tone; train a base model on my examples; bake custom answers right into model weights; customize how a chatbot replies to tickets
+ai-ml/Tool use | chatbot can talk but never do anything; let AI call my weather check function; give model buttons to look up orders; connect chat brain to real app actions
+ai-ml/Agent | AI plans steps and finishes tasks alone; assistant running tools in a smart loop; bot that keeps trying until goal done; give an AI steps and a limit
+ai-ml/Structured output | AI replies with chatty text breaking parser; force answers into strict clean data fields; get predictable brackets instead of messy paragraphs; make model always return exact list format
+ai-ml/Temperature | answers feel robotic or wildly random each time; turn creativity up or down for replies; make extraction steady instead of silly guesses; dial randomness lower for strict fact checks
+ai-ml/Streaming | blank screen waits forever for full reply; show words appearing one by one live; typing animation as AI builds the answer; make long chat answers feel faster immediately
+ai-ml/Prompt caching | paying full price for same long instructions; save repeated opening text to cut bills; speed up chats reusing identical system rules; stop resending giant rule books every turn
+ai-ml/Guardrails | chatbot says rude or risky stuff freely; block off topic or unsafe user messages; safety fence checking replies before users read; keep AI inside polite helpful rules
+ai-ml/Human in the loop | scared to let AI send emails alone; pause so a person approves risky steps; person checks answers before anything goes live; keep me in charge of final click
+ai-ml/Evals | no idea if new prompt improved answers; test AI on fifty saved real examples; report card checking accuracy after every tweak; prove chatbot got smarter not just luckier
+ai-ml/LLM as judge | reading hundreds of AI replies takes hours; let a strong model score draft answers; automatic grader checking replies against clear rules; check if AI grades match my scores
+ai-ml/Multimodal | chatbot cannot read photos or hear voice; AI handling pictures sound and text together; upload a receipt photo to ask questions; one model that sees hears and reads
+ai-ml/Supervised learning | teach computer using labeled right answer pairs; train model from tagged past spam emails; learn patterns when you already have answers; predict churn from marked old customer rows
+ai-ml/Unsupervised learning | sort messy data with zero answer tags; find hidden groups inside unlabeled customer lists; let algorithm spot natural patterns all alone; cluster shoppers when nobody tagged them first
+ai-ml/Reinforcement learning | bot learns games by winning reward points; improve moves through trial error and score; teach robot walking by rewarding staying upright; learn best path without labeled example moves
+ai-ml/Classification | sort incoming emails into spam or inbox; guess which bucket a new item fits; predict yes or no from past rows; label photos as cat dog or bird
+ai-ml/Regression model | predict a dollar price from house size; guess a number not a simple category; estimate tomorrow sales from past weather trends; forecast exact score instead of pass fail
+ai-ml/Clustering | split shoppers into a few similar crowds; group close items together automatically without labels; find natural tribes inside messy survey notes; bundle lookalike songs into neat moods
+ai-ml/Feature | pick which table columns help predict best; useful input clue fed to a model; drop useless columns that confuse predictions badly; turn dates into day of week clues
+ai-ml/Label | mark each photo with the right answer; human tag telling computer what picture shows; missing answer column stops training from starting; write clear rules for tagging support tickets
+ai-ml/Train/validation/test split | never check scores on data used learning; hold back unseen rows for honest grading; split dataset into three separate clean piles; save future dates to test predictions fairly
+ai-ml/Overfitting | amazing practice score yet terrible real results; model memorized answers instead of real patterns; fails badly whenever fresh new examples arrive; stop model from learning random noise too tightly
+ai-ml/Data leakage | accuracy looks impossibly good before real launch; future clues accidentally snuck into training columns; answer secretly hides inside the input fields; test score drops hard on live users
+ai-ml/Baseline | no clue if fancy model is worthwhile; build one simple guess to beat first; basic starting score before spending days tuning; compare smart AI against plain average rule
+ai-ml/Precision | alert box cries wolf way too often; make flagged warnings mostly true real hits; cut down annoying false positive alarms fast; share of caught emails that are truly spam
+ai-ml/Recall | spam filter lets too much junk through; catch nearly every real sick case out there; fewer missed positives when safety matters most; share of real bugs our scanner found
+ai-ml/Confusion matrix | accuracy hides which two classes get mixed; grid comparing real answers against model guesses; see exactly where classifier slips up most; table showing false alarms and missed hits
+ai-ml/Hyperparameter | knobs you pick before training even starts; learning speed and layer count choices tuned; settings adjusted outside the model's learned math; try different batch sizes to boost scores
+ai-ml/Inference | running a finished model on real users; speed up replies once training is done; lower cloud cost per live chat question; make picture tagging finish in half second
+ai-ml/Neural network | brain-like layers learning tricky patterns automatically; deep connected math nodes spotting faces easily; stacked weighted steps solving hard vision tasks; when is deep learning overkill for tables
+ai-ml/Computer vision | app counts cars in street camera photos; let code see and understand pictures live; find faces defects or text inside images; detect helmets automatically in warehouse video clips
+ai-ml/Bias | model treats one group worse than another; unfair error rates hiding inside past data; check predictions for slanted skewed decisions always; skewed training examples make hiring tool unfair
