@@ -75,8 +75,8 @@ backend-api/Idempotency | Idempotence | https://en.wikipedia.org/wiki/Idempotenc
 field/Term | phrase one; phrase two; phrase three; phrase four
 ```
 
-- Write four phrases per term (5 to 12 words each) from four angles: what goes wrong, what you want, how you'd tell a friend, and a question you'd ask.
-- Use different main words in each phrase so search covers more ways beginners describe the idea.
+- Write four plain search-box phrases per term (4 to 10 words each, no filler) using words a 12-year-old knows.
+- Across the four phrases, use different main words and common everyday synonyms (such as money, cash and pay) so search covers more ways beginners describe the idea.
 - Never include the term's own name or alias. `vocab.py build` rejects unknown terms, missing `field/` prefixes, duplicate rows, empty phrases, and own-name leaks.
 
 ## Accuracy

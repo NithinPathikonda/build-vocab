@@ -5,7 +5,7 @@ Search has to turn "it charged twice" into Idempotency. It uses word matching, n
 1. **Split** the description into lowercase words and drop a final plural or verb s.
 2. **Skip** common words such as "the", "without" and "make", unless nothing else is left.
 3. **Match** each word against every column. A word also matches if one starts with the other, so "tax" finds "taxation". That counts for half at most, and less when the lengths differ more, so "soft" barely matches "software". British and American spellings, such as colour and color, also match and count for 0.6.
-4. **Weigh** each match by column: name 5, what you might say 5, meaning 4, everyday phrases 1, example 1. Only the best column counts for each word.
+4. **Weigh** each match by column: name 5, what you might say 5, meaning 4, everyday phrases 2, example 1. Only the best column counts for each word.
 5. **Boost** rare words. A word found in 3 entries says more than one found in 300.
 6. **Favor** entries that match more of the description. An entry matching every word keeps its full score, and one matching few words loses up to half.
 7. **Add a bonus** if the whole phrase appears in the name or in what you might say.
@@ -44,20 +44,22 @@ Many wrong results still come without a warning.
 
 ## Everyday search phrases (`phrases.md`)
 
-On 29 December 2026 we added `phrases.md` with four handcrafted everyday descriptions (5 to 12 words each, never using the term's own name) for every term in six fields: `gaming` (54), `web-frontend` (59), `finance-accounting` (34), `law-contracts` (37), `video-audio-photo` (46), and `product-project` (35) — 265 rows total. Phrases feed search only and are never displayed on the pages.
+On 29 December 2026 we added `phrases.md` with four handcrafted plain everyday search-box descriptions (4 to 10 words each, never using the term's own name) for every term across all 37 fields (1,414 rows, 5,656 phrases total). Phrases feed search only and are never displayed on the pages.
 
-Weight tested on `tune` (80 cases, `holdout` not run):
+Earlier on the same day, the first 6 fields (265 rows) were tested in a slightly longer 5–12 word style, which kept weight 1 (`62/80` Top 1, `68/80` Top 5 on `tune`) because the other 31 fields had no phrases yet. On 96 new reviewer searches, those 6 fields rose from `18/48` to `24/48` first while the other fields stayed at `26/48`.
+
+After expanding to all 37 fields and rewriting the first 6 fields in the plain 4–10 word style, weights 1 to 5 were re-tested on `tune` (80 cases, `holdout` not run):
 
 Weight | Top 1 | Top 5
 ---|---|---
 None (baseline) | 61/80 (76.2%) | 68/80 (85.0%)
-**1 (kept)** | **62/80 (77.5%)** | **68/80 (85.0%)**
-2 | 62/80 (77.5%) | 66/80 (82.5%)
-3 | 61/80 (76.2%) | 66/80 (82.5%)
-4 | 58/80 (72.5%) | 66/80 (82.5%)
-5 | 53/80 (66.2%) | 64/80 (80.0%)
+1 | 66/80 (82.5%) | 72/80 (90.0%)
+**2 (kept)** | **69/80 (86.2%)** | **75/80 (93.8%)**
+3 | 69/80 (86.2%) | 75/80 (93.8%)
+4 | 66/80 (82.5%) | 78/80 (97.5%)
+5 | 64/80 (80.0%) | 78/80 (97.5%)
 
-Weights 3, 4 and 5 lowered Top 5 because only 6 of 37 fields have phrases yet, so common words inside four extra sentences drowned out the other 31 fields. Keeping weight **1** (matching `ask`) raises Top 1 to 62/80 while holding Top 5 at 68/80.
+Weights 2 and 3 tied for the highest Top 1 (**69/80**) and Top 5 (**75/80**). Weight **2** is kept as the smaller, more conservative weight, keeping `phrases` clearly below `means` (4), `said` (5) and `term` (5).
 
 ## Limits
 
