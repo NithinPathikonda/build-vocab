@@ -514,3 +514,28 @@ business-startup/Supply chain | full path from factory parts to buyer; journey g
 business-startup/Lead time | wait from placing order to box arriving; total days needed delivering finished goods; gap between buying parts and receiving stock; delay deciding when to reorder early
 business-startup/Economies of scale | cost per item drops making huge batches; buy in bulk so each piece gets cheaper; bigger factory runs lower unit price fast; spreading fixed bills makes mass goods cheap
 business-startup/Outsourcing | pay outside firm to do side work; hire freelance team instead of full staff; hand non core chores to external helpers; contract another company for payroll or support
+crypto-web3/Blockchain | shared digital ledger nobody can secretly erase; chain of public blocks locking records forever; tamper proof database run by many computers; shared notebook checking history with math
+crypto-web3/Wallet | app holding secret keys to digital coins; digital pocket sending and receiving online money; account storing crypto coins and login proof; software keeping coin access safely tucked away
+crypto-web3/Private key | hidden secret string controlling all my coins; master password letting someone empty my balance; never share or log this digital code; mathematical proof giving full spending power
+crypto-web3/Seed phrase | twelve or twenty four backup words; secret word list restoring lost crypto phone; recovery words nobody legit ever asks for; write these paper words store locked offline
+crypto-web3/Gas fee | tiny network charge paid sending coins; miner or validator toll processing each move; cost running smart program on chain; fluctuates higher when network gets busy
+crypto-web3/Smart contract | automatic code running on shared ledger; self executing rules holding money in middle; digital deal paying automatically when met; tamper proof app deployed to blockchain
+crypto-web3/Token | digital coin issued inside another network; custom asset built for app rewards or votes; virtual chip traded across crypto apps; transferable balance tracked by shared code
+crypto-web3/Tokenomics | rules showing coin supply and who gets what; reward math keeping holders interested long term; plan covering printing burning and unlock dates; money design explaining if coin holds value
+crypto-web3/Stablecoin | digital coin tied closely to US dollar; steady priced crypto avoiding wild swings; online dollar backed by cash reserves; safe parking coin between market trades
+crypto-web3/NFT | one of a kind digital ownership badge; unique collectible card recorded on chain; rare receipt linked to art or ticket; non copyable serial number proving creator item
+crypto-web3/Testnet | safe practice chain using fake pretend coins; sandbox network testing code with zero risk; free trial ledger before spending real cash; debug apps safely without losing money
+crypto-web3/Consensus mechanism | rule helping thousands of computers agree together; mining or staking picking next valid block; shared voting method stopping fake money copies; group agreement checking ledger stays honest
+crypto-web3/Layer 2 | faster cheaper network stacked on top Ethereum; side road cutting tiny transaction tolls; rollup speeding up slow busy main chain; piggyback lane keeping main chain security
+crypto-web3/Oracle | bridge feeding real world prices onto chain; helper telling smart code current dollar rate; outside weather or score reporter for contracts; trusted pipe bringing external facts inside
+crypto-web3/DeFi | banking loans and swaps without real bank; open money apps run purely by code; borrow lend and earn using smart deals; finance tools open worldwide with zero boss
+crypto-web3/DEX | swap coins directly without central company; trade directly between wallets using pool math; peer run coin market with zero account; open exchange replacing big trading firms
+crypto-web3/Liquidity pool | lock pair of coins to earn trade fees; shared pot helping others swap tokens easily; deposit cash pair get cut of swaps; community bucket enabling instant coin trades
+crypto-web3/Impermanent loss | ending worth less than just holding coins; weird drop from big price swing inside pool; pool balance loses compared to wallet stash; hidden cost when one coin shoots upward
+crypto-web3/Staking | lock coins up to earn yearly rewards; tie up crypto helping run network safely; park tokens for interest with wait period; bond coins securing chain for extra yield
+crypto-web3/Slippage tolerance | max price jump allowed before swap cancels; guard stopping bad trade during fast spikes; protect order if price moves too far; safety cap preventing surprise worse coin rate
+crypto-web3/Rug pull | sneaky makers vanish taking all user cash; scam coin empties shared pot overnight; sudden cash grab leaving buyers stuck worthless; founders dump locked funds and disappear
+crypto-web3/Reentrancy | hacker calls withdraw twice before balance updates; sneaky loop draining shared money contract; recursive trick pulling cash before flag flips; classic bug stealing funds mid payout
+crypto-web3/Audit | outside experts hunt bugs before launch day; paid security check reviewing every code line; independent test checking contract protects user cash; safety exam catching holes prior to live
+crypto-web3/Multisig | needs two of three bosses to approve move; shared safe requiring multiple keys to spend; group wallet stopping one hacker stealing all; team lock needing several signatures first
+crypto-web3/Cold storage | keep secret keys offline on metal or USB; unplugged hardware device safe from web hackers; lock coin access away from internet threats; offline backup protecting big long term savings
