@@ -182,21 +182,13 @@ def test_phrases_load_and_render_only_when_present(root: Path) -> None:
     assert vocab.find(loaded.terms, "dimmed screen waiting for my choice")[0].term == "Modal"
 
 
-def test_six_fields_each_have_four_phrases(real: vocab.Vocabulary) -> None:
-    target = {
-        "gaming",
-        "web-frontend",
-        "finance-accounting",
-        "law-contracts",
-        "video-audio-photo",
-        "product-project",
-    }
+def test_all_terms_have_four_plain_phrases(real: vocab.Vocabulary) -> None:
+    assert len({term.field for term in real.terms}) == 37
     for term in real.terms:
-        if term.field in target:
-            parts = [p.strip() for p in term.phrases.split(";") if p.strip()]
-            assert len(parts) == 4, f"{term.field}/{term.term} has {len(parts)} phrases"
-            for part in parts:
-                assert 5 <= len(part.split()) <= 12, f"{term.field}/{term.term}: {part!r}"
+        parts = [p.strip() for p in term.phrases.split(";") if p.strip()]
+        assert len(parts) == 4, f"{term.field}/{term.term} has {len(parts)} phrases"
+        for part in parts:
+            assert 4 <= len(part.split()) <= 10, f"{term.field}/{term.term}: {part!r}"
 
 
 def test_bad_terms_are_reported(root: Path) -> None:

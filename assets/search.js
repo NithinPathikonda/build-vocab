@@ -10,7 +10,7 @@ window.searchTerms = (() => {
     ['term', 5],
     ['said', 5],
     ['means', 4],
-    ['phrases', 1],
+    ['phrases', 2],
     ['ask', 1],
   ];
   const PREFIX_FACTOR = 0.5;
