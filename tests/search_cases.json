@@ -7,7 +7,7 @@
   {
     "query": "soft dark shading tucked inside corners",
     "expected": "3d-motion-graphics/Ambient occlusion",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "wrap a flat picture cleanly around a 3d box",
@@ -22,7 +22,7 @@
   {
     "query": "answers score well in practice but fail on fresh examples",
     "expected": "ai-ml/Overfitting",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "stop the chatbot from saying unsafe nonsense",
@@ -37,7 +37,7 @@
   {
     "query": "concrete base poured under a support column",
     "expected": "architecture-construction/Footing",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "preview what the script would change without modifying files",
@@ -47,7 +47,7 @@
   {
     "query": "run the same cleanup job across hundreds of uploads",
     "expected": "automation-integration/Batch processing",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "stop one noisy user from hammering our server",
@@ -57,12 +57,12 @@
   {
     "query": "browser blocks requests sent to a different domain",
     "expected": "backend-api/CORS",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "two-way live connection for instant updates",
     "expected": "backend-api/WebSocket",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "change direction after customers say they want something else",
@@ -72,7 +72,7 @@
   {
     "query": "grow the company using revenue instead of raising money",
     "expected": "business-startup/Bootstrapping",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "bring outside price data onto the chain",
@@ -82,7 +82,7 @@
   {
     "query": "sandbox blockchain where coins have no real value",
     "expected": "crypto-web3/Testnet",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "one bizarre number skewing all the results",
@@ -92,7 +92,7 @@
   {
     "query": "two things move together without proving one causes the other",
     "expected": "data-analytics/Correlation vs causation",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "hide deleted items while keeping them recoverable in the table",
@@ -102,7 +102,7 @@
   {
     "query": "log recording every time someone edited a row",
     "expected": "databases/Audit log",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "keep margins and padding consistent using multiples of eight",
@@ -112,7 +112,7 @@
   {
     "query": "make colors less vivid and toned down",
     "expected": "design-ui-ux/Saturation",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "go back to yesterday's release after a bad update",
@@ -122,7 +122,7 @@
   {
     "query": "private copy of the live site for final testing",
     "expected": "devops-cloud/Staging",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "let buyers order items that are not in the warehouse yet",
@@ -132,7 +132,7 @@
   {
     "query": "sell goods without ever holding inventory yourself",
     "expected": "ecommerce-payments/Dropshipping",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "quiz yourself instead of passively rereading notes",
@@ -142,7 +142,7 @@
   {
     "query": "shuffle different problem types during study sessions",
     "expected": "education-learning/Interleaving",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "fee charged when our group leaves reserved hotel rooms unused",
@@ -152,7 +152,7 @@
   {
     "query": "discount ticket tier for people who register early",
     "expected": "events-planning/Early bird pricing",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "the exact same sneaker offered in navy and forest green",
@@ -162,7 +162,7 @@
   {
     "query": "what clothing style guests are expected to wear",
     "expected": "fashion-apparel/Dress code",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "money left over after paying direct production costs",
@@ -172,7 +172,7 @@
   {
     "query": "everyday bills like rent and payroll to keep running",
     "expected": "finance-accounting/Operating expenses",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "splash wine in the hot pan to dissolve browned scraps",
@@ -182,7 +182,7 @@
   {
     "query": "keep oil and vinegar smoothly combined without separating",
     "expected": "food-cooking/Emulsify",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "probability chart for what item an enemy drops",
@@ -192,7 +192,7 @@
   {
     "query": "branching upgrades players unlock as they advance",
     "expected": "gaming/Skill tree",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "build the circuit layout for prototyping without solder",
@@ -202,7 +202,7 @@
   {
     "query": "drawing that shows how electronic parts wire together",
     "expected": "hardware-iot-robotics/Schematic",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "lighter workout week so my body can recover",
@@ -212,7 +212,7 @@
   {
     "query": "growing bigger muscles through resistance training",
     "expected": "health-fitness/Hypertrophy",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "ask every candidate identical questions with the same rubric",
@@ -222,7 +222,7 @@
   {
     "query": "give applicants a short realistic assignment before hiring",
     "expected": "hr-hiring-careers/Work sample test",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "clause excusing delays caused by hurricanes or war",
@@ -232,7 +232,7 @@
   {
     "query": "which state or country courts settle a contract dispute",
     "expected": "law-contracts/Governing law",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "divide customers into smaller audiences with shared traits",
@@ -242,7 +242,7 @@
   {
     "query": "fictional profile representing our ideal buyer",
     "expected": "marketing-growth/Buyer persona",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "tiny buzz when you toggle a switch on a phone",
@@ -252,7 +252,7 @@
   {
     "query": "keep buttons away from the curved notch at the top",
     "expected": "mobile/Safe area",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "play a chord's notes sequentially instead of together",
@@ -262,7 +262,7 @@
   {
     "query": "shift every note of the song lower to match my range",
     "expected": "music-production/Transpose",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "early version shipped to a small group for feedback",
@@ -272,7 +272,7 @@
   {
     "query": "score asking how likely buyers are to recommend us",
     "expected": "product-project/NPS",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "public records check to confirm the seller owns the house",
@@ -282,7 +282,7 @@
   {
     "query": "extra transaction fees paid when finalizing a home purchase",
     "expected": "real-estate/Closing costs",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "small initial experiment before running the full trial",
@@ -292,7 +292,7 @@
   {
     "query": "track the exact same participants across many years",
     "expected": "science-research/Longitudinal study",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "one-way scramble so stolen passwords cannot be read",
@@ -302,7 +302,7 @@
   {
     "query": "swap out API tokens regularly so old ones stop working",
     "expected": "security-privacy/Key rotation",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "test my strategy on old data",
@@ -312,7 +312,7 @@
   {
     "query": "actual fill price ends up worse than the quoted price",
     "expected": "stocks-investing/Slippage",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "largest peak-to-trough drop in my account value",
@@ -322,7 +322,7 @@
   {
     "query": "buy the same dollar amount on a regular monthly schedule",
     "expected": "stocks-investing/Dollar-cost averaging",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "automated test that randomly passes on some runs and fails on others",
@@ -332,7 +332,7 @@
   {
     "query": "verify nothing broke in existing features after an edit",
     "expected": "testing-debugging/Regression test",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "stay longer in fewer towns instead of rushing through sights",
@@ -342,7 +342,7 @@
   {
     "query": "daily spending allowance while traveling for work",
     "expected": "travel-hospitality/Per diem",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "everything the assistant can keep in mind at once",
@@ -352,12 +352,12 @@
   {
     "query": "standing rules the assistant follows across the whole chat",
     "expected": "vibecoding/System prompt",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "checkable list proving a feature is actually finished",
     "expected": "vibecoding/Acceptance criteria",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "warm natural lighting right after sunrise or before dusk",
@@ -367,12 +367,12 @@
   {
     "query": "how long the camera lets light hit the sensor",
     "expected": "video-audio-photo/Shutter speed",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "glowing edge separating a person from a dark backdrop",
     "expected": "video-audio-photo/Rim light",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "gray placeholder bars shown before page data finishes loading",
@@ -382,7 +382,7 @@
   {
     "query": "path showing Home then category then the current item",
     "expected": "web-frontend/Breadcrumbs",
-    "group": "holdout"
+    "group": "tune"
   },
   {
     "query": "panel that slides out smoothly from the side of the screen",
@@ -397,6 +397,306 @@
   {
     "query": "word choice connecting one paragraph smoothly to the next",
     "expected": "writing-content/Transition",
+    "group": "tune"
+  },
+  {
+    "query": "customer wants their money back",
+    "expected": "ecommerce-payments/Refund",
+    "group": "holdout"
+  },
+  {
+    "query": "how many pictures play each second in a clip",
+    "expected": "video-audio-photo/Frame rate",
+    "group": "holdout"
+  },
+  {
+    "query": "face is sharp but the background is blurry",
+    "expected": "video-audio-photo/Depth of field",
+    "group": "holdout"
+  },
+  {
+    "query": "the full list of categories a company books its money under",
+    "expected": "finance-accounting/Chart of accounts",
+    "group": "holdout"
+  },
+  {
+    "query": "two of us edited the same line and git is complaining",
+    "expected": "devops-cloud/Merge conflict",
+    "group": "holdout"
+  },
+  {
+    "query": "combine the results of lots of studies into one answer",
+    "expected": "science-research/Meta-analysis",
+    "group": "holdout"
+  },
+  {
+    "query": "have the ai explain what it will do before touching the code",
+    "expected": "vibecoding/Plan mode",
+    "group": "holdout"
+  },
+  {
+    "query": "basic version costs nothing and you pay for extras",
+    "expected": "ecommerce-payments/Freemium",
+    "group": "holdout"
+  },
+  {
+    "query": "describe a feature from the point of view of the person using it",
+    "expected": "vibecoding/User story",
+    "group": "holdout"
+  },
+  {
+    "query": "the twelve secret words that recover my wallet",
+    "expected": "crypto-web3/Seed phrase",
+    "group": "holdout"
+  },
+  {
+    "query": "how guests move around the venue without jams",
+    "expected": "events-planning/Crowd flow",
+    "group": "holdout"
+  },
+  {
+    "query": "looking for possible candidates before they apply",
+    "expected": "hr-hiring-careers/Sourcing",
+    "group": "holdout"
+  },
+  {
+    "query": "how near or far the camera is from the person",
+    "expected": "video-audio-photo/Wide / medium / close-up shot",
+    "group": "holdout"
+  },
+  {
+    "query": "store a colour once in the stylesheet and reuse it",
+    "expected": "web-frontend/CSS custom properties",
+    "group": "holdout"
+  },
+  {
+    "query": "what the court can give you when the other side breaks the deal",
+    "expected": "law-contracts/Remedy",
+    "group": "holdout"
+  },
+  {
+    "query": "let the dough rise before baking",
+    "expected": "food-cooking/Proofing",
+    "group": "holdout"
+  },
+  {
+    "query": "reason a person should not take this medicine",
+    "expected": "health-fitness/Contraindication",
+    "group": "holdout"
+  },
+  {
+    "query": "list of things that could go wrong with the project",
+    "expected": "product-project/Risk register",
+    "group": "holdout"
+  },
+  {
+    "query": "game runs faster on quicker computers",
+    "expected": "gaming/Delta time",
+    "group": "holdout"
+  },
+  {
+    "query": "think through who might attack us and how",
+    "expected": "security-privacy/Threat model",
+    "group": "holdout"
+  },
+  {
+    "query": "agreed checklist before work counts as finished",
+    "expected": "product-project/Definition of done",
+    "group": "holdout"
+  },
+  {
+    "query": "way to structure answers about past experience in an interview",
+    "expected": "hr-hiring-careers/STAR method",
+    "group": "holdout"
+  },
+  {
+    "query": "earlier court ruling that later judges follow",
+    "expected": "law-contracts/Precedent",
+    "group": "holdout"
+  },
+  {
+    "query": "guests tell us if they are coming",
+    "expected": "events-planning/RSVP",
+    "group": "holdout"
+  },
+  {
+    "query": "of everything the model flagged, how much was right",
+    "expected": "ai-ml/Precision",
+    "group": "holdout"
+  },
+  {
+    "query": "cutting back and forth between two people talking",
+    "expected": "ai-video/Shot/reverse shot",
+    "group": "holdout"
+  },
+  {
+    "query": "all the steps from raw materials to the customer",
+    "expected": "business-startup/Supply chain",
+    "group": "holdout"
+  },
+  {
+    "query": "too late to sue because too many years passed",
+    "expected": "law-contracts/Statute of limitations",
+    "group": "holdout"
+  },
+  {
+    "query": "record another part on top of the existing track",
+    "expected": "music-production/Overdub",
+    "group": "holdout"
+  },
+  {
+    "query": "the strongest strategies everyone is using right now",
+    "expected": "gaming/Meta",
+    "group": "holdout"
+  },
+  {
+    "query": "one codebase for both iphone and android",
+    "expected": "mobile/Cross-platform",
+    "group": "holdout"
+  },
+  {
+    "query": "pay another company to do part of our work",
+    "expected": "business-startup/Outsourcing",
+    "group": "holdout"
+  },
+  {
+    "query": "how much of my code is checked by tests",
+    "expected": "testing-debugging/Test coverage",
+    "group": "holdout"
+  },
+  {
+    "query": "explore one big map and come back later with new abilities",
+    "expected": "gaming/Metroidvania",
+    "group": "holdout"
+  },
+  {
+    "query": "which court is allowed to hear the case",
+    "expected": "law-contracts/Jurisdiction",
+    "group": "holdout"
+  },
+  {
+    "query": "buttons jump while the page is loading",
+    "expected": "web-frontend/Layout shift",
+    "group": "holdout"
+  },
+  {
+    "query": "split one big backend into lots of small independent apps",
+    "expected": "backend-api/Microservices",
+    "group": "holdout"
+  },
+  {
+    "query": "let visitors reserve rooms directly on the hotel website",
+    "expected": "travel-hospitality/Booking engine",
+    "group": "holdout"
+  },
+  {
+    "query": "big collection of quiz items to pick from",
+    "expected": "education-learning/Question bank",
+    "group": "holdout"
+  },
+  {
+    "query": "cement with steel bars inside for strength",
+    "expected": "architecture-construction/Reinforced concrete",
+    "group": "holdout"
+  },
+  {
+    "query": "message me when the workflow breaks",
+    "expected": "automation-integration/Error notification",
+    "group": "holdout"
+  },
+  {
+    "query": "stretchy t-shirt material versus stiff shirt material",
+    "expected": "fashion-apparel/Woven / knit",
+    "group": "holdout"
+  },
+  {
+    "query": "list of all tenants and what each one pays",
+    "expected": "real-estate/Rent roll",
+    "group": "holdout"
+  },
+  {
+    "query": "hold a group of hotel rooms for our guests",
+    "expected": "events-planning/Room block",
+    "group": "holdout"
+  },
+  {
+    "query": "changing the number in the url shows another person's data",
+    "expected": "security-privacy/IDOR",
+    "group": "holdout"
+  },
+  {
+    "query": "smooth line of the typical price over the last 50 days",
+    "expected": "stocks-investing/Moving average",
+    "group": "holdout"
+  },
+  {
+    "query": "how much we must sell before we stop losing money",
+    "expected": "finance-accounting/Break-even point",
+    "group": "holdout"
+  },
+  {
+    "query": "small vector animations exported from after effects for apps",
+    "expected": "3d-motion-graphics/Lottie",
+    "group": "holdout"
+  },
+  {
+    "query": "database should refuse invalid rows",
+    "expected": "databases/Constraint",
+    "group": "holdout"
+  },
+  {
+    "query": "profit before interest, taxes and write-downs",
+    "expected": "finance-accounting/EBITDA",
+    "group": "holdout"
+  },
+  {
+    "query": "alert pops up on the phone when the app is closed",
+    "expected": "mobile/Push notification",
+    "group": "holdout"
+  },
+  {
+    "query": "reusable piece of the interface",
+    "expected": "web-frontend/Component",
+    "group": "holdout"
+  },
+  {
+    "query": "where to keep uploaded images and files in the cloud",
+    "expected": "devops-cloud/Object storage",
+    "group": "holdout"
+  },
+  {
+    "query": "shared database agents use to list homes for sale",
+    "expected": "real-estate/MLS",
+    "group": "holdout"
+  },
+  {
+    "query": "how often the game server updates every second",
+    "expected": "gaming/Tick rate",
+    "group": "holdout"
+  },
+  {
+    "query": "share of apartments sitting empty",
+    "expected": "real-estate/Vacancy rate",
+    "group": "holdout"
+  },
+  {
+    "query": "store flexible documents instead of tables",
+    "expected": "databases/NoSQL",
+    "group": "holdout"
+  },
+  {
+    "query": "packing and shipping what people ordered",
+    "expected": "ecommerce-payments/Fulfillment",
+    "group": "holdout"
+  },
+  {
+    "query": "line up slow jobs so they run one by one later",
+    "expected": "backend-api/Queue",
+    "group": "holdout"
+  },
+  {
+    "query": "fixed two week block of work for the team",
+    "expected": "product-project/Sprint",
     "group": "holdout"
   }
 ]
