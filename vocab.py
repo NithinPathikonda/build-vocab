@@ -10,6 +10,7 @@ assets/terms.js is generated from them.
     python3.15 vocab.py blueprint "online store"   the terms for building something, by stage
     python3.15 vocab.py fields
     python3.15 vocab.py pack video-audio-photo 3d-motion-graphics
+    python3.15 vocab.py known "vision cone" "FSM"  which of these names are already saved
     python3.15 vocab.py build                      check every entry, then regenerate terms.js
 """
 
@@ -488,6 +489,20 @@ def command_pack(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
         sys.exit(str(error))
 
 
+def find_known(terms: list[Term], name: str) -> list[Term]:
+    """Return the terms saved under a name, ignoring case, hyphens and plurals."""
+    wanted = words(name)
+    return [term for term in terms if any(words(way) == wanted for way in spellings(term.term))]
+
+
+def command_known(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
+    """Print which of several names are already in the vocabulary."""
+    for name in args.names:
+        saved = find_known(vocabulary.terms, name)
+        places = ", ".join(f"{term.field}/{term.term}" for term in saved)
+        print(f"{name}: {places or 'not saved under this name'}")
+
+
 def command_fields(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
     """Print how many terms each field has."""
     for name, count in sorted(Counter(term.field for term in vocabulary.terms).items()):
@@ -531,6 +546,10 @@ def make_parser() -> argparse.ArgumentParser:
     pack_parser = commands.add_parser("pack", help="print a compact word list for chat apps")
     pack_parser.add_argument("fields", nargs="+", help="one or more field names")
     pack_parser.set_defaults(run=command_pack)
+
+    known_parser = commands.add_parser("known", help="check which names are already saved")
+    known_parser.add_argument("names", nargs="+", help="names, each in quotes")
+    known_parser.set_defaults(run=command_known)
 
     commands.add_parser("fields", help="count the terms").set_defaults(run=command_fields)
     commands.add_parser("build", help="check and regenerate").set_defaults(run=command_build)

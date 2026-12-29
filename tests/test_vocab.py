@@ -166,6 +166,20 @@ def test_everyday_words_find_the_term(real: vocab.Vocabulary, query: str, expect
     assert vocab.find(real.terms, query)[0].term == expected
 
 
+@pytest.mark.parametrize(
+    ("name", "expected"),
+    [
+        ("pathfinding", ["gaming/Pathfinding"]),
+        ("Finite State Machines", ["gaming/Finite state machine"]),
+        ("hurtbox", ["gaming/Hitbox / hurtbox"]),
+        ("path", []),
+        ("vision", []),
+    ],
+)
+def test_known_names(real: vocab.Vocabulary, name: str, expected: list[str]) -> None:
+    assert [f"{t.field}/{t.term}" for t in vocab.find_known(real.terms, name)] == expected
+
+
 def test_field_filter(real: vocab.Vocabulary) -> None:
     assert {t.field for t in vocab.find(real.terms, "lag", "gaming")} == {"gaming"}
 
