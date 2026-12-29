@@ -1167,3 +1167,22 @@ ai-video/Match on action | Cutting on action | https://en.wikipedia.org/wiki/Cut
 ai-video/Eyeline match | Eyeline match | https://en.wikipedia.org/wiki/Eyeline_match
 ai-video/Lip sync | Lip sync | https://en.wikipedia.org/wiki/Lip_sync
 ai-video/Diegetic sound | Film Analysis: Sound (Yale Film Studies) | https://filmanalysis.yale.edu/sound/
+web-frontend/Picture-in-Picture (PiP) | Picture-in-Picture API (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/Picture-in-Picture_API
+web-frontend/Perceived performance | Perceived performance (MDN) | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Perceived_performance
+web-frontend/Live region | ARIA Live Regions (MDN) | https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions
+web-frontend/View Transition API | View Transition API (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API
+web-frontend/@starting-style | @starting-style CSS at-rule (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@starting-style
+web-frontend/CSS custom properties | Using CSS custom properties (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties
+web-frontend/oklch() | oklch() color value (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch
+web-frontend/:focus-visible | :focus-visible CSS pseudo-class (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus-visible
+web-frontend/Canvas API | Canvas API (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
+web-frontend/requestAnimationFrame | Window: requestAnimationFrame() (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+web-frontend/Web Audio API | Web Audio API (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
+web-frontend/AnalyserNode | AnalyserNode interface (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode
+web-frontend/Interim results | SpeechRecognition: interimResults (MDN) | https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition/interimResults
+video-audio-photo/VU meter | VU meter | https://en.wikipedia.org/wiki/VU_meter
+video-audio-photo/Voice activity detection (VAD) | Voice activity detection | https://en.wikipedia.org/wiki/Voice_activity_detection
+video-audio-photo/Push-to-talk (PTT) | Push-to-talk | https://en.wikipedia.org/wiki/Push-to-talk
+video-audio-photo/Barge-in | Voice Extensible Markup Language (VoiceXML) 2.0 (W3C) | https://www.w3.org/TR/voicexml20/
+3d-motion-graphics/linear() easing | linear() CSS easing function (MDN) | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function/linear
+3d-motion-graphics/Follow-through and overlapping action | Twelve basic principles of animation | https://en.wikipedia.org/wiki/Twelve_basic_principles_of_animation

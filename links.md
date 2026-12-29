@@ -1205,3 +1205,25 @@ Match on action | complements a | Match cut
 Eyeline match | supports the | 180-degree rule
 Lip sync | aligns mouth motion with | Voiceover
 Diegetic sound | includes on-screen | Foley
+Picture-in-Picture (PiP) | lets video float outside a | SPA
+Perceived performance | is improved by a | Skeleton screen
+Live region | helps dynamic status meet | Accessibility
+View Transition API | animates state swaps using a smooth | 3d-motion-graphics/Transition
+View Transition API | should respect | Reduced motion
+@starting-style | gives first-display animations to a | Popover
+CSS custom properties | implement | Design tokens
+oklch() | helps build a high-contrast | Color palette
+oklch() | makes it easier to keep a consistent | Contrast ratio
+:focus-visible | shows clear keyboard indicators for | Accessibility
+Canvas API | draws a 2D | Particle system
+requestAnimationFrame | paces smooth | Frame rate
+Web Audio API | powers an in-browser | VU meter
+AnalyserNode | reads live levels inside the | Web Audio API
+AnalyserNode | can drive a | Canvas API
+Interim results | reduce waiting lag on live | Voice activity detection (VAD)
+VU meter | confirms input levels before | Push-to-talk (PTT)
+Voice activity detection (VAD) | can trigger hands-free | Barge-in
+Barge-in | immediately interrupts | Text-to-speech
+Push-to-talk (PTT) | offers a manual alternative to | Voice activity detection (VAD)
+linear() easing | creates a pure-CSS | Spring animation
+Follow-through and overlapping action | adds natural settle to a | Microinteraction
