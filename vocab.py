@@ -46,7 +46,8 @@ SOURCE_COLUMNS = 3
 GENERAL_WORDS = frozenset(
     (
         "app application website web site online tool software platform page product project "
-        "service system digital simple new build ai generated generator design plan planner"
+        "service system digital simple new build ai generated generator design plan planner "
+        "local small public internal"
     ).split()
 )
 """Words that say nothing about which project someone means. Same list as in assets/search.js."""
@@ -357,7 +358,7 @@ def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
     def score(blueprint: Blueprint) -> int:
         have = words(f"{blueprint.name} {blueprint.also}")
         shared = {query for query in wanted if any(matches(query, word) for word in have)}
-        return len(shared) if shared - GENERAL_WORDS else 0
+        return len(shared - GENERAL_WORDS)
 
     best = max(blueprints, key=score, default=None)
     return best if best and score(best) else None

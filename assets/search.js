@@ -52,7 +52,7 @@ window.searchTerms = (() => {
   }
   // Words that say nothing about which project someone means. Same list as in vocab.py.
   const GENERAL = new Set(
-    'app application website web site online tool software platform page product project service system digital simple new build ai generated generator design plan planner'.split(
+    'app application website web site online tool software platform page product project service system digital simple new build ai generated generator design plan planner local small public internal'.split(
       ' ',
     ),
   );
@@ -63,7 +63,7 @@ window.searchTerms = (() => {
         const shared = new Set(
           words(text).filter((q) => !STOP.has(q) && have.some((w) => match(q, w))),
         );
-        return [[...shared].some((q) => !GENERAL.has(q)) ? shared.size : 0, b];
+        return [[...shared].filter((q) => !GENERAL.has(q)).length, b];
       })
       .filter((x) => x[0])
       .sort((a, b) => b[0] - a[0])
