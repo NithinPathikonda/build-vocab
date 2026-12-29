@@ -32,8 +32,30 @@ Rewritten blueprint brief | 75.2% | 6.6 | 13
 
 Limits: one model, one build per prompt, single-page builds, and AI judges. The list page's brief ("Copy as a brief") and looking up single terms were never tested.
 
+## Plain request against a vocabulary request
+
+On 29 December 2026 the same tool built two browser horror games. One came from a detailed request that used exact words. The other came from a plain request: "Make a scary first-person game in the browser where something hunts you in a dark house. Find the key and escape." The vocabulary was not available for the plain one. **The plain request made the better game.**
+
+A script played both games. It always knew where the key was.
+
+Test | Vocabulary request | Plain request
+---|---|---
+Sprint straight through | Escaped 4 of 4, in about 10 seconds | Escaped 1 of 4, in 21 seconds
+Walk straight through | Escaped 1 of 1 | Caught 2 of 2
+Stand still | Caught | Caught
+Hide for 35 seconds | Safe | Safe
+Opening view | 86% nearly black | Readable
+
+- **The tool already knew most of the ideas.** Without the vocabulary, the plain game still had the same four hunter states, a vision cone, noise, hiding rules and stamina.
+- **The limits probably did harm.** The detailed request asked for a small prototype with plain shapes and no detailed art, and got one. It also forgot to limit sprinting.
+
+Limits: one pair of games, one model, and a tester who knew which was which. The requests differed in more than vocabulary, so this doesn't measure the words alone.
+
+Because of this, [finding words](finding-words.md) now starts most projects with a plain request and uses exact words to fix the result. That order hasn't been tested yet.
+
 ## What this means for future changes
 
+- Don't add limits to a request that the owner didn't ask for.
 - Never assume a brief helps without blind testing it against a plain request.
 - Keep blueprint and list briefs framed as private checklists, not user-facing feature lists.
 - Don't claim that the brief improves results until a larger test, with several builds per prompt, shows it.
