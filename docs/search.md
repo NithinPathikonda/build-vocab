@@ -4,7 +4,7 @@ Search has to turn "it charged twice" into Idempotency. It uses word matching, n
 
 1. **Split** the description into lowercase words and drop a final plural or verb s.
 2. **Skip** common words such as "the", "without" and "make", unless nothing else is left.
-3. **Match** each word against every column. A word also matches if one starts with the other, so "tax" finds "taxation". That counts for half at most, and less when the lengths differ more, so "soft" barely matches "software". Everyday synonyms and UK/US spellings (such as picture/image/photo/frame and colour/color) also match, counting for `0.6` — less than an exact word.
+3. **Match** each word against every column. A word also matches if one starts with the other, so "tax" finds "taxation". That counts for half at most, and less when the lengths differ more, so "soft" barely matches "software". British and American spellings, such as colour and color, also match and count for 0.6.
 4. **Weigh** each match by column: name 5, what you might say 5, meaning 4, example 1. Only the best column counts for each word.
 5. **Boost** rare words. A word found in 3 entries says more than one found in 300.
 6. **Favor** entries that match more of the description. An entry matching every word keeps its full score, and one matching few words loses up to half.
@@ -29,13 +29,19 @@ The cases in `tests/search_cases.json` have two groups. Use `tune` to find and f
 
 On 29 December 2026 the ranking was rebuilt. On 60 new descriptions, the right term came first 37 times, up from 27, and in the first five 46 times, up from 43. No term that was first before lost its place. An earlier claim of 22 out of 40, up from 15, came from cases that had been studied while tuning, so it doesn't count as unseen.
 
-Later on 29 December 2026, everyday synonyms and the margin-aware weak match warning were added (measured on `tune` only, 80 cases; `holdout` was not run):
+Later that day the weak match warning began to consider how far the first result leads the second, and the list page began to show it. British and American spellings were added too. The unseen figures leave out one description that had been used as an example while tuning.
 
-- Top 1: **63/80 (78.8%)**, up from **61/80 (76.2%)**; none of the 61 first-place cases lost its place.
-- Top 5: **70/80 (87.5%)**, up from **68/80 (85.0%)**.
-- Weak match warning: flagged **12/17 (70.6%)** wrong first results (up from **12/19, 63.2%**; the old rule flagged **11/17, 64.7%** on the new ranking) and **6/63 (9.5%)** right first results (down from **9/61, 14.8%**; the old rule flagged **10/63, 15.9%** on the new ranking).
-- `list.html` now displays the same weak match warning banner as the terminal.
+Weak match warning | Before | After
+---|---|---
+Wrong first results it flags, `holdout` | 10 of 22 | 12 of 22
+Right first results it flags, `holdout` | 1 of 37 | 1 of 37
+Wrong first results it flags, `tune` | 12 of 19 | 15 of 19
+Right first results it flags, `tune` | 9 of 61 | 6 of 61
+
+Many wrong results still come without a warning.
+
+**Everyday synonyms were tried and removed.** About 60 groups, such as picture, image, photo and frame, put two more `tune` cases first but changed nothing on `holdout`: 37 of 59 first and 46 in the first five, with or without them. They also made the warning miss more wrong results on `tune`.
 
 ## Limits
 
-Search still relies on word and synonym overlap rather than full meaning. "My buyers vanish" won't find Churn, because no words or synonyms overlap. For a project or a domain with thin coverage, read the matching files in `fields/` and follow [finding words](finding-words.md).
+Search doesn't understand meaning. "My buyers vanish" won't find Churn, because no words match. For a project or a domain with thin coverage, read the matching files in `fields/` and follow [finding words](finding-words.md).
