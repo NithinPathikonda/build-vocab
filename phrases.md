@@ -470,3 +470,47 @@ backend-api/Dependency injection | pass fake mailer easily while running tests; 
 backend-api/Latency | how long user waits for reply; slow lag between click and screen answer; delay time measuring web speed response; milliseconds from request until answer returns
 backend-api/Throughput | how much work server finishes each second; count of users site handles at once; heavy traffic capacity under busy rush; total requests completed every minute
 backend-api/Horizontal scaling | add extra server copies for big traffic; handle viral rush using more cheap machines; spread crowd across several identical computers; grow app sideways instead of buying giant box
+business-startup/Value proposition | one line saying why buyers choose you; clear promise solving customer main headache; reason someone picks us over rivals; plain hook explaining product real worth
+business-startup/Business model | plan showing how company makes money; way app turns users into actual cash; rules covering prices ads or fees; blueprint earning steady revenue from buyers
+business-startup/Business model canvas | one page sketch mapping whole company; single sheet listing buyers costs and cash; quick visual startup plan on page; grid summarizing how venture earns money
+business-startup/Target market | specific group of people you sell to; narrow audience most likely to buy; pick right crowd instead of chasing everyone; core shoppers feeling the problem hardest
+business-startup/ICP | picture of our single very best buyer; dream company size job and main pain; profile describing perfect paying customer; who benefits fastest from our product
+business-startup/TAM, SAM, SOM | how big entire market is to win; total reachable and realistic customer cash pool; estimate maximum sales possible in years; size opportunity from everyone down to us
+business-startup/Product-market fit | strong proof buyers badly want this app; strangers keep coming back and paying happily; waitlists and love showing real demand exists; people complain if tool disappears tomorrow
+business-startup/Competitive advantage (moat) | secret edge rivals cannot copy fast; wall protecting business from cheap clones; unique strength keeping customers locked loyal; tough advantage defending profits over time
+business-startup/Positioning | how shoppers compare us to main rivals; spot our brand owns in buyer heads; sharp angle setting product clearly apart; frame what makes us different from others
+business-startup/SWOT | list strong weak good and risky areas; simple four box review of company health; pros cons chances and threats on page; check internal flaws plus outside dangers
+business-startup/Unit economics | do we earn profit on each buyer; money left after ad and support costs; math checking if one sale makes cash; compare buyer income against cost per sale
+business-startup/Go-to-market (GTM) | step by step plan launching to first buyers; 90 day playbook winning initial paying users; strategy bringing new product into wild; channels and pitch for opening day sales
+business-startup/Pivot | change direction after learning buyers want more; shift startup idea based on real feedback; keep good code try fresh angle; switch market when first plan stalls
+business-startup/Bootstrapping | grow company using only my own cash; build slowly without outside investor money; fund startup straight from early sales profit; keep full ownership skipping venture checks
+business-startup/Customer discovery | chat with real people about daily pains; honest interviews before writing any code; learn actual struggles without pitching idea; ask open questions to spot real needs
+business-startup/Validation | prove strangers will pay before building everything; tiny cheap test checking actual demand first; fake door or waitlist confirming real interest; verify idea works using zero code
+business-startup/MRR / ARR | steady monthly or yearly subscription money; repeating cash from active member plans; predictable income flowing every single month; annual total of recurring customer fees
+business-startup/Churn | share of paying users canceling each month; rate customers stop renewing their plan; count leaving and ending subscriptions yearly; leaky bucket losing existing buyers fast
+business-startup/CAC | ad spend needed to win one buyer; average marketing cost buying one customer; price paid getting stranger to purchase; total campaign cash divided by new buyers
+business-startup/LTV | total money one buyer spends over life; full cash earned before customer leaves; lifetime profit brought by single account; compare long term spend against ad price
+business-startup/Payback period | months to earn back ad spend per buyer; how fast customer covers their acquisition bill; time until new sale turns net positive; break even wait after winning buyer
+business-startup/ARPU | average cash earned per single user; mean revenue split across active accounts; typical monthly spend for one person; check if new tier lifts per head pay
+business-startup/Retention | share of users who keep coming back; proof buyers stick around month after month; count returning instead of quitting after day one; loyal users staying active long term
+business-startup/Runway | months left before bank cash hits zero; how long startup survives at current spending; countdown until company runs out of money; spare time remaining before raising funds
+business-startup/Burn rate | cash company loses every single month; speed bank balance shrinks each month; net money disappearing paying bills and staff; monthly loss minus any incoming sales
+business-startup/KPI | top key number showing if goals work; main score team checks every Monday; vital business metric tracking real progress; handful of counts revealing company health
+business-startup/OKR | bold quarterly goal with measurable checkmarks; big aim paired with three clear numbers; target framework keeping whole team aligned; ambitious aim plus concrete proof scores
+business-startup/Pitch deck | short slide show asking investors for cash; ten slides explaining problem market and team; presentation persuading backers to fund startup; crisp story deck used in funding meetings
+business-startup/Equity | ownership slice of a company; percentage stake belonging to founder or worker; shares representing piece of business value; part owned if company ever sells
+business-startup/Dilution | my ownership share shrinks after new investors; own smaller slice when fresh shares print; founder percent drops after funding round; bigger pie means smaller percentage share
+business-startup/Valuation | agreed dollar price tag on whole startup; what investors say company is worth now; total estimated market value before investment; number deciding share percent for cash check
+business-startup/Cap table | spreadsheet tracking who owns each share; official ownership list for founders and investors; ledger showing stock option pool and splits; master chart of every percentage owner
+business-startup/Vesting | earn founder shares slowly over four years; cliff rule if cofounder quits early; unlock ownership bit by bit staying loyal; wait one full year before first stake
+business-startup/SAFE | simple investor deal turning into shares later; take cash now decide exact shares tomorrow; fast startup check skipping messy valuation today; future stock promise used in early rounds
+business-startup/Term sheet | short outline summarizing investor offer rules; key deal points before lawyers write contracts; bullet list explaining cash price and control; preview of funding conditions to negotiate
+business-startup/LLC / limited company | register official business separating personal savings; legal shield protecting house from company debt; formal entity setup for taxes and banking; simple registered structure for small firm
+business-startup/SOP | exact step list for repeated office job; playbook anyone follows doing task same way; written checklist preventing mistakes by new staff; standard recipe covering routine team chores
+business-startup/B2B / B2C | sell products to companies or everyday shoppers; business buyer deals versus regular public sales; target big offices or individual home users; compare corporate contracts with personal apps
+business-startup/SaaS | cloud software paid by monthly subscription; online tool charging repeating fee in browser; rent web app instead of buying boxed disc; recurring membership service hosted online
+business-startup/Stakeholder | anyone affected by project choice or result; bosses buyers and workers caring about outcome; all people holding voice in decision; list groups impacted by upcoming change
+business-startup/Supply chain | full path from factory parts to buyer; journey goods take reaching customer front door; link connecting makers trucks and warehouses; track weak spots delaying product delivery
+business-startup/Lead time | wait from placing order to box arriving; total days needed delivering finished goods; gap between buying parts and receiving stock; delay deciding when to reorder early
+business-startup/Economies of scale | cost per item drops making huge batches; buy in bulk so each piece gets cheaper; bigger factory runs lower unit price fast; spreading fixed bills makes mass goods cheap
+business-startup/Outsourcing | pay outside firm to do side work; hire freelance team instead of full staff; hand non core chores to external helpers; contract another company for payroll or support
