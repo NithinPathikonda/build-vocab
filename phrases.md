@@ -906,3 +906,39 @@ hardware-iot-robotics/Closed-loop control | check real result fix mistake automa
 hardware-iot-robotics/Odometry | guess robot position counting wheel spins; estimate distance rolled tracking rolling encoder clicks; dead reckoning path crossing living room floor; calculate movement drift lacking GPS indoors
 hardware-iot-robotics/SLAM | robot vacuum builds map while tracking self; chart unknown room live finding home dock; simultaneous locating mapping steering around couch; clever eyes plotting walls navigating fresh space
 hardware-iot-robotics/Sensor fusion | blend noisy gyro and compass getting clean; combine multiple shaky gauges trusting steady truth; smooth bouncy tilt readings averaging smart signals; team sensors covering each single blind spot
+health-fitness/Progressive overload | add tiny extra weight each gym week; slowly push muscles harder over time; lift one more rep beating last session; steady climb building real body strength
+health-fitness/Sets and reps | track rounds and lifts per exercise; write three times ten inside workout log; group gym movements with short rests; count repeated curls inside each turn
+health-fitness/1RM | heaviest weight lifted single clean try; estimate max bench press from five lifts; find top strength limit safely online; peak solo lift guiding training loads
+health-fitness/RPE | rate how brutal that lift felt; one to ten effort score after working; judge fatigue honesty instead guessing weight; check energy left inside tired muscles
+health-fitness/Compound exercise | big move working lots muscles together; squats and rows hitting whole body fast; skip tiny curls build strength quickly; multi joint lift burning higher energy
+health-fitness/Isolation exercise | single joint move growing one muscle; focus strictly on biceps or calves alone; add finishing curl targeting lagging arm; pinpoint shaping drill after big lifts
+health-fitness/Hypertrophy | gym goal focused making muscles bigger; build fuller arms legs with steady volume; eat well lift moderate chasing visible size; train growth rather than pure peak power
+health-fitness/Training split | organize leg chest back days across week; schedule push pull sessions fitting busy life; avoid training sore muscles two days straight; weekly calendar balancing rest and effort
+health-fitness/Periodization | plan light heavy workout blocks over months; shift gym intensity approaching big race; change routine purposely avoiding flat stall; twelve week cycle peaking strength cleanly
+health-fitness/Deload | planned easy gym week letting body heal; drop weights briefly clearing tired joints; smart lighter break stopping nagging injury; recharge muscles returning stronger next cycle
+health-fitness/HIIT | short hard sprints mixed quick rest breaks; fast sweaty workout under twenty minutes; blast effort then catch breath repeat cycles; quick cardio boosting heart fast
+health-fitness/Heart rate zones | target pulse ranges guiding run intensity; keep easy jog slow hard day spicy; colored chart showing fat burn or sprint; pace workouts by live wrist beats
+health-fitness/VO2 max | top oxygen lungs feed hard working body; science score guessing aerobic running fitness; watch number rising as stamina grows; rough endurance gauge tracked by smartwatches
+health-fitness/Mobility | move shoulders hips freely without stiffness; deep squat smoothly fixing tight desks; daily ten minute joint flow improving reach; active stretch helping body feel loose
+health-fitness/Macros | count daily protein carbs and fat grams; balance meal fuel chasing gym targets; log nutrients beating plain calorie totals; track food building blocks every lunch
+health-fitness/Calorie deficit / surplus | eat less drop weight or extra grow; weekly energy balance pushing fat loss safely; adjust daily plate matching body goals; gentle food gap steering scale trend
+health-fitness/TDEE | total energy body burns full active day; estimate daily food budget including workouts; combine resting use plus steps walked; realistic maintenance target starting diet plan
+health-fitness/BMR | energy body spends lying completely still; baseline fuel keeping heart lungs working; minimum burn before walking or gym; starter number inside weight calculators
+health-fitness/BMI | rough weight compared against height chart; quick clinic ratio missing heavy muscle mass; simple health flag noting wide limits; check body category knowing flaws clearly
+health-fitness/Micronutrients | tiny daily vitamins minerals keeping body sharp; track iron zinc vitamin D inside meals; spot missing greens hurting energy mood; small helpers supporting bones blood immunity
+health-fitness/Glycemic index | how fast food spikes blood sugar level; compare slow oats against quick white candy; guide keeping afternoon energy crash away; steady carb rating helping diabetic meals
+health-fitness/Sleep hygiene | calm evening habits helping fall asleep fast; dark cool room screens off early; cut late coffee fixing restless nights; gentle bedtime routine boosting morning energy
+health-fitness/Circadian rhythm | body inner twenty four hour sleep clock; bright morning sun fixing weird jet lag; messed up late scrolling breaks tired cues; natural daily timer running wake and rest
+health-fitness/Habit streak | count straight days completing workout goal; keep unbroken chain glowing on calendar; track consistency allowing one rest day; motivating counter pushing daily gym check-ins
+health-fitness/Symptom tracker | diary recording headaches pain or energy dips; spot triggers linking bad sleep and cramps; save tidy summary bringing doctor visit; daily log tracking how body feels
+health-fitness/Vital signs | basic pulse breathing heat and blood pressure; clinic check numbers showing body working; chart morning readings tracking recovery trend; core health signals checked every exam
+health-fitness/Chronic / acute | lasting years versus sudden quick problem; ongoing back ache compared against sprained ankle; label long illness apart short flare; sort medical log by how long lasts
+health-fitness/Contraindication | warning making medicine unsafe mix together; check pharmacist before pairing pills herbs; reason doctor skips certain treatment safely; dangerous clash blocking standard drug choice
+health-fitness/Dosage | exact pill count and timing doctor wrote; careful reminder matching prescription label strictly; avoid taking extra spoonful accidentally; safe schedule tracking morning evening meds
+health-fitness/Adherence | sticking faithfully to medicine or gym plan; track missed pill days across week; measure how well patient follows schedule; gentle nudge helping people keep routine
+health-fitness/Triage | sort sick patients fastest urgent first; send chest pain straight emergency room; quick intake ordering clinic waiting line; decide who needs help right now
+health-fitness/Telehealth | video call visit seeing real doctor home; remote clinic chat renewing easy script; phone checkup skipping crowded waiting room; online care flow connecting sick callers
+health-fitness/EHR | digital hospital chart holding past visits; clinic software storing labs shots and notes; secure doctor record system replacing paper folders; connect app with medical files carefully
+health-fitness/FHIR | modern web rule sharing medical records safely; standard data style linking hospital apps; swap lab results cleanly across clinics; open healthcare format organizing patient facts
+health-fitness/HIPAA | US privacy rule guarding secret medical notes; heavy legal shield protecting patient records; check rules before storing health chats; strict hospital law stopping data leaks
+health-fitness/Evidence-based | backed by real solid clinical trials; drop shady internet wellness myths fast; trust proven facts citing actual studies; honest health tips supported good science
