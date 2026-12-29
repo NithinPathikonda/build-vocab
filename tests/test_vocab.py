@@ -251,14 +251,51 @@ def test_exact_match_beats_prefix_match() -> None:
     assert vocab.match_score("ai", "air") == 0.0
 
 
+def test_synonym_match_scores_less_than_exact(real: vocab.Vocabulary) -> None:
+    assert 0.0 < vocab.match_score("colour", "color") < 1.0
+    assert 0.0 < vocab.match_score("picture", "frame") < 1.0
+    assert vocab.match_score("picture", "picture") == 1.0
+    assert vocab.find(real.terms, "colour palette")[0].term == "Color palette"
+    assert vocab.find(real.terms, "How many pictures play each second")[0].term.startswith(
+        "Frame rate"
+    )
+
+
+def test_weak_match_uses_margin_and_parity(real: vocab.Vocabulary) -> None:
+    args = vocab.make_parser().parse_args(["find", "farming", "irrigation", "planner"])
+    ranked = vocab.rank_terms(real.terms, "farming irrigation planner")
+    assert vocab.is_weak_match(
+        "farming irrigation planner",
+        ranked[0][2],
+        score=ranked[0][0],
+        runner_up=ranked[1][0] if len(ranked) > 1 else 0.0,
+    )
+    assert args.n == 8
+
+    # High margin keeps a low-coverage right match quiet, while a near tie flags it.
+    drawdown = vocab.find(real.terms, "largest peak-to-trough drop in my account value")[0]
+    assert not vocab.is_weak_match(
+        "largest peak-to-trough drop in my account value", drawdown, score=10.0, runner_up=4.0
+    )
+    assert vocab.is_weak_match(
+        "largest peak-to-trough drop in my account value", drawdown, score=10.0, runner_up=9.5
+    )
+
+
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
 def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
     script = """
       const fs = require('fs'), window = {};
       for (const file of process.argv.slice(1, 3)) eval(fs.readFileSync(file, 'utf8'));
       const queries = JSON.parse(process.argv[3]);
-      const top = (q) => window.searchTerms(q).slice(0, 10).map((t) => t.field + '/' + t.term);
-      console.log(JSON.stringify(queries.map(top)));
+      const out = (q) => {
+        const r = window.searchTerms.rank(q);
+        return {
+          top: r.terms.slice(0, 10).map((t) => t.field + '/' + t.term),
+          weak: r.weak,
+        };
+      };
+      console.log(JSON.stringify(queries.map(out)));
     """
     files = [str(vocab.ROOT / "assets" / name) for name in ("terms.js", "search.js")]
     queries = [
@@ -267,6 +304,12 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         "two-way live connection for instant updates",
         "cut off the AI voice when I start talking",
         "change colors everywhere from one place",
+        "How many pictures play each second",
+        "colour palette",
+        "farming irrigation planner",
+        "largest peak-to-trough drop in my account value",
+        "shuffle different problem types during study sessions",
+        "track the exact same participants across many years",
     ]
     result = subprocess.run(
         ["node", "-e", script, *files, json.dumps(queries)],
@@ -274,7 +317,24 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         text=True,
         check=True,
     )
-    expected = [[f"{t.field}/{t.term}" for t in vocab.find(real.terms, q)[:10]] for q in queries]
+    expected = []
+    for q in queries:
+        ranked = vocab.rank_terms(real.terms, q)
+        expected.append(
+            {
+                "top": [f"{t.field}/{t.term}" for _, _, t in ranked[:10]],
+                "weak": bool(
+                    ranked
+                    and vocab.is_weak_match(
+                        q,
+                        ranked[0][2],
+                        score=ranked[0][0],
+                        runner_up=ranked[1][0] if len(ranked) > 1 else 0.0,
+                        matched=ranked[0][1],
+                    )
+                ),
+            }
+        )
     assert json.loads(result.stdout) == expected
 
 

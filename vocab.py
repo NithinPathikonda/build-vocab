@@ -71,7 +71,94 @@ BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
 PREFIX_FACTOR = 0.5
+SYNONYM_FACTOR = 0.6
 COVERAGE_FLOOR = 0.5
+WEAK_LOW_MARGIN = 0.35
+WEAK_TIE_MARGIN = 0.1
+SYNONYM_GROUPS: tuple[tuple[str, ...], ...] = (
+    # US/UK spellings
+    ("color", "colour"),
+    ("behavior", "behaviour"),
+    ("favor", "favour"),
+    ("center", "centre"),
+    ("analyze", "analyse"),
+    ("organize", "organise"),
+    ("customize", "customise"),
+    ("optimize", "optimise"),
+    ("summarize", "summarise"),
+    ("recognize", "recognise"),
+    ("visualize", "visualise"),
+    ("synchronize", "synchronise"),
+    ("normalize", "normalise"),
+    ("catalog", "catalogue"),
+    ("defense", "defence"),
+    ("license", "licence"),
+    ("gray", "grey"),
+    ("dialog", "dialogue"),
+    ("canceled", "cancelled"),
+    ("labeled", "labelled"),
+    # Everyday visual, audio and general words
+    ("picture", "image", "photo", "pic", "frame"),
+    ("movie", "film", "video"),
+    ("sound", "audio"),
+    ("talk", "speak", "speech"),
+    ("word", "text"),
+    ("chart", "graph", "diagram"),
+    ("drawing", "sketch", "diagram"),
+    ("buy", "purchase"),
+    ("money", "cash"),
+    ("cost", "price", "fee"),
+    ("bill", "expense"),
+    ("job", "task"),
+    ("fix", "repair"),
+    ("check", "verify", "confirm"),
+    ("stop", "prevent", "block"),
+    ("fast", "quick"),
+    ("big", "large", "huge"),
+    ("small", "tiny", "little"),
+    ("old", "previous"),
+    ("new", "fresh", "latest"),
+    ("fake", "mock", "dummy"),
+    ("hide", "conceal"),
+    ("show", "display"),
+    ("change", "modify", "edit", "update"),
+    ("mix", "blend", "combine"),
+    ("split", "divide", "separate"),
+    ("swap", "replace", "exchange"),
+    ("keep", "save", "store", "hold"),
+    ("find", "search", "lookup"),
+    ("remove", "delete", "erase"),
+    ("error", "bug", "mistake"),
+    ("limit", "cap"),
+    ("track", "follow", "monitor"),
+    ("speed", "pace", "rate"),
+    ("company", "business", "firm"),
+    ("worker", "employee", "staff"),
+    ("stock", "inventory"),
+    ("trip", "travel"),
+    ("start", "begin", "launch"),
+    ("end", "finish", "complete"),
+    ("copy", "duplicate"),
+    ("build", "create"),
+    ("reply", "respond", "answer"),
+    ("safe", "secure"),
+    ("bright", "vivid"),
+    ("dark", "dim"),
+    ("cut", "trim"),
+    ("warn", "alert", "notify"),
+    ("choose", "pick", "select"),
+    ("repeat", "retry"),
+    ("link", "connect"),
+    ("send", "deliver"),
+    ("rule", "policy"),
+    ("same", "identical"),
+    ("move", "shift"),
+    ("shuffle", "mix"),
+    ("try", "test"),
+    ("real", "actual"),
+    ("pay", "spend"),
+    ("group", "batch"),
+)
 STOP_WORDS = frozenset(
     (
         "a about across after again against all also always an and another any are around as at "
@@ -336,22 +423,39 @@ def matches(query: str, word: str) -> bool:
     )
 
 
+def _build_synonyms(groups: tuple[tuple[str, ...], ...]) -> dict[str, frozenset[str]]:
+    """Map each normalized word to the other normalized words in its synonym groups."""
+    mapping: dict[str, set[str]] = {}
+    for group in groups:
+        normalized = [words(item)[0] for item in group]
+        group_set = set(normalized)
+        for word in normalized:
+            mapping.setdefault(word, set()).update(group_set - {word})
+    return {word: frozenset(others) for word, others in mapping.items()}
+
+
+SYNONYMS = _build_synonyms(SYNONYM_GROUPS)
+
+
 def match_score(query: str, word: str) -> float:
-    """Return 1.0 for an exact word match, a scaled fraction for a prefix match, or 0.0."""
+    """Return 1.0 for an exact match, a scaled fraction for a prefix or synonym match, or 0.0."""
     if query == word:
         return 1.0
+    best = 0.0
     if len(query) >= SHORTEST_PREFIX and word.startswith(query):
-        return PREFIX_FACTOR * (len(query) / len(word))
-    if len(word) > SHORTEST_PREFIX and query.startswith(word):
-        return PREFIX_FACTOR * (len(word) / len(query))
-    return 0.0
+        best = PREFIX_FACTOR * (len(query) / len(word))
+    elif len(word) > SHORTEST_PREFIX and query.startswith(word):
+        best = PREFIX_FACTOR * (len(word) / len(query))
+    syns = SYNONYMS.get(query)
+    if syns and word in syns and best < SYNONYM_FACTOR:
+        best = SYNONYM_FACTOR
+    return best
 
 
-def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
-    """Return the terms that fit a description, best first.
-
-    A match counts by column (see WEIGHTS), exact vs prefix quality, word rarity, and coverage.
-    """
+def rank_terms(
+    terms: list[Term], query: str, only_field: str | None = None
+) -> list[tuple[float, int, Term]]:
+    """Return `(score, matched_words, term)` tuples for a description, best first."""
     wanted = [word for word in words(query) if word not in STOP_WORDS] or words(query)
     columns = [[(w, words(getattr(term, key))) for key, w in WEIGHTS.items()] for term in terms]
     scores = [0.0] * len(terms)
@@ -369,7 +473,7 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
         matched = [count + bool(hit) for count, hit in zip(matched, found, strict=True)]
 
     phrase = query.lower().strip()
-    ranked: list[tuple[float, Term]] = []
+    ranked: list[tuple[float, int, Term]] = []
     for term, score, count in zip(terms, scores, matched, strict=True):
         if not score or (only_field and only_field not in term.field):
             continue
@@ -381,8 +485,16 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
         name = term.term.lower()
         bonus = BONUS_IN_NAME * (phrase in name) + BONUS_EXACT_NAME * (phrase == name)
         bonus += BONUS_IN_SAID * (phrase in term.said.lower())
-        ranked.append((base + bonus, term))
-    return [term for _, term in sorted(ranked, key=lambda pair: -pair[0])]
+        ranked.append((base + bonus, count, term))
+    return sorted(ranked, key=lambda pair: -pair[0])
+
+
+def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
+    """Return the terms that fit a description, best first.
+
+    A match counts by column (see WEIGHTS), exact vs synonym/prefix quality, rarity, and coverage.
+    """
+    return [term for _, _, term in rank_terms(terms, query, only_field)]
 
 
 def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
@@ -427,28 +539,52 @@ def render(vocabulary: Vocabulary) -> str:
 # ---- Commands
 
 
-def is_weak_match(query: str, term: Term) -> bool:
-    """Tell whether a top match covers one third or fewer of a query's meaningful words.
+def is_weak_match(
+    query: str,
+    term: Term,
+    *,
+    score: float | None = None,
+    runner_up: float | None = None,
+    matched: int | None = None,
+) -> bool:
+    """Tell whether a top match is too weak to trust without warning the user.
 
-    Queries with fewer than two meaningful words are never flagged as weak.
+    Queries with fewer than two meaningful words are never flagged as weak. When scores
+    for the top two matches are supplied, a low-coverage result with a decisive lead is
+    kept quiet, while a half-or-less match that is nearly tied with #2 is flagged.
     """
-    meaningful = {word for word in words(query) if word not in STOP_WORDS}
-    if len(meaningful) < 2:  # noqa: PLR2004
+    if matched is not None:
+        wanted = [word for word in words(query) if word not in STOP_WORDS]
+        total, hits = len(wanted), matched
+    else:
+        meaningful = {word for word in words(query) if word not in STOP_WORDS}
+        total = len(meaningful)
+        haystack = {word for key in WEIGHTS for word in words(getattr(term, key))}
+        hits = sum(
+            1 for query_word in meaningful if any(match_score(query_word, w) > 0 for w in haystack)
+        )
+    if total < 2:  # noqa: PLR2004
         return False
-    haystack = {word for key in WEIGHTS for word in words(getattr(term, key))}
-    matched = sum(1 for query_word in meaningful if any(matches(query_word, w) for w in haystack))
-    return matched * 3 <= len(meaningful)
+    low_cov = hits * 3 <= total
+    if score is not None and score > 0 and runner_up is not None:
+        margin = (score - runner_up) / score
+        return (low_cov and margin < WEAK_LOW_MARGIN) or (
+            hits * 2 <= total and margin < WEAK_TIE_MARGIN
+        )
+    return low_cov
 
 
 def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the best matches for a description."""
     query = " ".join(args.query)
-    hits = find(vocabulary.terms, query, args.field)[: args.n]
-    if not hits:
+    ranked = rank_terms(vocabulary.terms, query, args.field)[: args.n]
+    if not ranked:
         sys.exit(NO_MATCH_MESSAGE)
-    if is_weak_match(query, hits[0]):
+    top_score, top_matched, top_term = ranked[0]
+    runner_up = ranked[1][0] if len(ranked) > 1 else 0.0
+    if is_weak_match(query, top_term, score=top_score, runner_up=runner_up, matched=top_matched):
         print(f"{WEAK_MATCH_MESSAGE}\n")
-    for term in hits:
+    for _, _, term in ranked:
         position = vocabulary.terms.index(term)
         source = vocabulary.sources.get(position)
         extra = f"\n  Source: {source.title} ({source.url})" if source else ""
