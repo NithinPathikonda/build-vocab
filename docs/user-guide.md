@@ -100,8 +100,10 @@ I want to make: [your idea]
 It's for: [who]
 I'll give the request to: [tool]
 
-Give me one finished request first, then the words, then the proof list. Don't save anything to the vocabulary.
+Give me one finished request first, then the words, then the proof list. Don't change the build-vocab repo. Stop there and wait for me before you build anything.
 ```
+
+Read the words and open a source or two. When you're happy, reply "build it".
 
 Use the "deep" level when the subject is unfamiliar or mistakes would be costly.
 

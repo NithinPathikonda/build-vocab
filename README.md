@@ -16,6 +16,8 @@ You think | The term | You tell your AI
 
 **New here?** The [user guide](docs/user-guide.md) covers setup, everyday use and prompts to copy.
 
+**AI assistants:** read [AGENTS.md](AGENTS.md) before you do anything here, and follow its steps.
+
 ## The hologram
 
 Open `index.html`. It works offline.

@@ -1,6 +1,25 @@
-# Working on this repo
+# Instructions for AI assistants
 
-For any coding agent: Claude Code, Antigravity or another. Several may work here, so keep changes small and easy to merge.
+For any AI that reads this repo: Claude Code, Antigravity, a chat app or another. First decide which job you have:
+
+- **Using the vocabulary** to find words, or to plan, build or fix a project: follow the next section. Don't change this repo.
+- **Changing this repo:** follow everything from "Working on this repo" down.
+
+## Using the vocabulary: you must follow these steps
+
+1. Read `SKILL.md`, then the part of `docs/finding-words.md` that fits the request. Its first table says which part. Don't work from memory or from this summary alone.
+2. Look here first. Run `python3.15 vocab.py find "<cause in plain words>"` and read the matching file in `fields/`. If you can't run commands, read the files in `fields/` directly. Accept a word only if its meaning fits, even if it came first.
+3. If the word isn't here, research it. Open the page that explains it and copy the sentence. Never invent a word, a link or a quote.
+4. Keep the user's own words and ambition. Give one finished request, not several versions.
+5. End project answers with the proof list from `docs/finding-words.md`. Mark anything you didn't confirm as **Unconfirmed**, and say how many pages you opened.
+6. If the user asked to see the words first, stop there and wait before you build anything.
+7. Save new words only if the user asks. Otherwise list them as "not in the vocabulary yet".
+
+If you can't do a step, say which one and why. Don't skip it silently.
+
+## Working on this repo
+
+Several assistants may work here, so keep changes small and easy to merge.
 
 ## Where things live
 

@@ -5,7 +5,7 @@ description: Looks up or researches the exact professional term for something de
 
 # Build vocabulary
 
-The entries are tables in `fields/*.md` next to this file. Each has a term, its meaning, what people say without it, and a sentence to give Claude.
+The entries are tables in `fields/*.md` next to this file. Each has a term, its meaning, what people say without it, and a sentence to give Claude. The steps below are required. If you can't do one, say which and why.
 
 1. For a project, follow `docs/finding-words.md`. Most projects start from a plain request; then look at the result and use exact words to fix what's wrong. Research the subject first only if it's unfamiliar, mistakes would be costly, or the user asks for vocabulary. When you do, don't skip steps 6 and 9 of "Research a subject": the coverage table and the check of the finished request.
 2. On project or open-ended vocabulary requests, run two passes and then merge them into one answer:
