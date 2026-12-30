@@ -233,3 +233,12 @@ article a {
 .demo {
   margin-top: 14px;
 }
+.weak {
+  margin: 0 auto 14px;
+  padding: 12px 16px;
+  border: 1px solid var(--mark);
+  border-radius: 6px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 15px;
+}

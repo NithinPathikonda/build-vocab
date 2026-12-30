@@ -144,6 +144,53 @@ def test_bad_sources_are_reported(root: Path, row: str, problem: str) -> None:
     assert errors[0].startswith("sources.md:4")
 
 
+def test_bad_phrases_are_reported(root: Path) -> None:
+    header = "field/Term | Everyday phrases\n---|---\n"
+    cases = [
+        ("web/Modal | one; two", "already has phrases"),
+        ("web/Missing | some phrase here", "'web/Missing' is not in fields/"),
+        ("Token | some phrase here", "written as field/Term"),
+        ("web/Token |", "needs 2 filled columns"),
+        ("ai/Token | good phrase; ", "non-empty and separated by ';'"),
+        ("web/Token | this token proves my login", "contains its own name"),
+    ]
+    for row, problem in cases:
+        (root / "phrases.md").write_text(
+            f"{header}web/Modal | pops over the page until closed\n{row}\n",
+            encoding="utf-8",
+        )
+        errors = vocab.load(root).errors
+        assert len(errors) == 1, (row, errors)
+        assert problem in errors[0], (row, errors)
+        assert errors[0].startswith("phrases.md:4")
+
+
+def test_phrases_load_and_render_only_when_present(root: Path) -> None:
+    (root / "phrases.md").write_text(
+        "field/Term | Everyday phrases\n---|---\n"
+        "web/Modal | blocks clicks behind the dialog box; dimmed screen waiting for my choice\n",
+        encoding="utf-8",
+    )
+    loaded = vocab.load(root)
+    assert loaded.errors == []
+    rendered = vocab.render(loaded)
+    assert (
+        '"phrases": "blocks clicks behind the dialog box; dimmed screen waiting for my choice"'
+        in rendered
+    )
+    assert loaded.terms[0].phrases == ""
+    assert vocab.find(loaded.terms, "dimmed screen waiting for my choice")[0].term == "Modal"
+
+
+def test_all_terms_have_four_plain_phrases(real: vocab.Vocabulary) -> None:
+    assert len({term.field for term in real.terms}) == 37
+    for term in real.terms:
+        parts = [p.strip() for p in term.phrases.split(";") if p.strip()]
+        assert len(parts) == 4, f"{term.field}/{term.term} has {len(parts)} phrases"
+        for part in parts:
+            assert 4 <= len(part.split()) <= 10, f"{term.field}/{term.term}: {part!r}"
+
+
 def test_bad_terms_are_reported(root: Path) -> None:
     with (root / "fields" / "ai.md").open("a", encoding="utf-8") as file:
         file.write("Agent | Works in a loop | missing the last column\n")
@@ -202,7 +249,7 @@ def test_weak_match_warning(real: vocab.Vocabulary, capsys: pytest.CaptureFixtur
     assert out_good.startswith("Idempotency")
 
     seo = vocab.find(real.terms, "SEO")[0]
-    assert not vocab.is_weak_match("SEO", seo)
+    assert not vocab.is_weak_match("SEO", seo, score=1.0, runner_up=1.0)
 
     args_miss = vocab.make_parser().parse_args(["find", "zzzyyyxxx"])
     with pytest.raises(SystemExit, match=r"docs/finding-words\.md"):
@@ -251,14 +298,52 @@ def test_exact_match_beats_prefix_match() -> None:
     assert vocab.match_score("ai", "air") == 0.0
 
 
+def test_other_spelling_scores_less_than_exact(real: vocab.Vocabulary) -> None:
+    assert 0.0 < vocab.match_score("colour", "color") < 1.0
+    assert vocab.find(real.terms, "colour palette")[0].term == "Color palette"
+
+
+def test_weak_match_warning_shows_with_one_result(
+    real: vocab.Vocabulary, capsys: pytest.CaptureFixture[str]
+) -> None:
+    args = vocab.make_parser().parse_args(["find", "farming irrigation planner", "-n", "1"])
+    vocab.command_find(real, args)
+    assert capsys.readouterr().out.startswith("Weak match.")
+
+
+def test_weak_match_needs_low_coverage_and_a_close_second(real: vocab.Vocabulary) -> None:
+    ranked = vocab.rank_terms(real.terms, "farming irrigation planner")
+    assert vocab.is_weak_match(
+        "farming irrigation planner",
+        ranked[0][1],
+        score=ranked[0][0],
+        runner_up=ranked[1][0],
+    )
+
+    # High margin keeps a low-coverage right match quiet, while a near tie flags it.
+    drawdown = vocab.find(real.terms, "largest peak-to-trough drop in my account value")[0]
+    assert not vocab.is_weak_match(
+        "largest peak-to-trough drop in my account value", drawdown, score=10.0, runner_up=4.0
+    )
+    assert vocab.is_weak_match(
+        "largest peak-to-trough drop in my account value", drawdown, score=10.0, runner_up=9.5
+    )
+
+
 @pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
 def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
     script = """
       const fs = require('fs'), window = {};
       for (const file of process.argv.slice(1, 3)) eval(fs.readFileSync(file, 'utf8'));
       const queries = JSON.parse(process.argv[3]);
-      const top = (q) => window.searchTerms(q).slice(0, 10).map((t) => t.field + '/' + t.term);
-      console.log(JSON.stringify(queries.map(top)));
+      const out = (q) => {
+        const r = window.searchTerms.rank(q);
+        return {
+          top: r.terms.slice(0, 10).map((t) => t.field + '/' + t.term),
+          weak: r.weak,
+        };
+      };
+      console.log(JSON.stringify(queries.map(out)));
     """
     files = [str(vocab.ROOT / "assets" / name) for name in ("terms.js", "search.js")]
     queries = [
@@ -267,6 +352,12 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         "two-way live connection for instant updates",
         "cut off the AI voice when I start talking",
         "change colors everywhere from one place",
+        "How many pictures play each second",
+        "colour palette",
+        "farming irrigation planner",
+        "largest peak-to-trough drop in my account value",
+        "shuffle different problem types during study sessions",
+        "track the exact same participants across many years",
     ]
     result = subprocess.run(
         ["node", "-e", script, *files, json.dumps(queries)],
@@ -274,7 +365,23 @@ def test_pages_and_terminal_rank_the_same(real: vocab.Vocabulary) -> None:
         text=True,
         check=True,
     )
-    expected = [[f"{t.field}/{t.term}" for t in vocab.find(real.terms, q)[:10]] for q in queries]
+    expected = []
+    for q in queries:
+        ranked = vocab.rank_terms(real.terms, q)
+        expected.append(
+            {
+                "top": [f"{t.field}/{t.term}" for _, t in ranked[:10]],
+                "weak": bool(
+                    ranked
+                    and vocab.is_weak_match(
+                        q,
+                        ranked[0][1],
+                        score=ranked[0][0],
+                        runner_up=ranked[1][0] if len(ranked) > 1 else 0.0,
+                    )
+                ),
+            }
+        )
     assert json.loads(result.stdout) == expected
 
 

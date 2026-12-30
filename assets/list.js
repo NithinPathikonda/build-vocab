@@ -10,12 +10,15 @@
     t.id = t.field + '/' + t.term;
     t.i = i;
   });
-  const search = (text) =>
-    window
-      .searchTerms(text, field.value)
-      .filter(
-        (t) => (!hasDemo.checked || window.DEMOS?.[t.id]) && (!hasSource.checked || t.source),
-      );
+  const search = (text) => {
+    const res = window.searchTerms.rank
+      ? window.searchTerms.rank(text, field.value)
+      : { terms: window.searchTerms(text, field.value), weak: false };
+    const filtered = res.terms.filter(
+      (t) => (!hasDemo.checked || window.DEMOS?.[t.id]) && (!hasSource.checked || t.source),
+    );
+    return { terms: filtered, weak: res.weak };
+  };
   // Brackets and quotes are encoded too, because chat apps often cut a link short at them.
   const linkTo = (t) =>
     location.href.split('#')[0] +
@@ -37,8 +40,15 @@
     } catch {}
   };
   function draw() {
-    const r = only ? [only] : search(q.value);
+    const found = only ? { terms: [only], weak: false } : search(q.value);
+    const r = found.terms;
     const filtered = hasDemo.checked || hasSource.checked;
+    const weakEl = $('weak');
+    if (weakEl) {
+      const showWeak = !only && found.weak && r.length > 0 && q.value.trim().length > 0;
+      weakEl.hidden = !showWeak;
+      weakEl.textContent = showWeak ? window.searchTerms.weakMessage : '';
+    }
     $('count').textContent = only
       ? 'Showing one term from a link'
       : (badLink ? 'That link points to a term that is not here. ' : '') +

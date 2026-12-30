@@ -43,6 +43,7 @@ OUTPUT = Path("assets") / "terms.js"
 TERM_COLUMNS = 4
 LINK_COLUMNS = 3
 SOURCE_COLUMNS = 3
+PHRASE_COLUMNS = 2
 GENERAL_WORDS = frozenset(
     (
         "app application website web site online tool software platform page product project "
@@ -66,12 +67,37 @@ SHORTEST_PREFIX = 3
 """A query word this long or longer also matches the start of a longer word."""
 
 # Keep the weights, bonuses and stop words in step with assets/search.js.
-WEIGHTS = {"term": 5, "said": 5, "means": 4, "ask": 1}
+WEIGHTS = {"term": 5, "said": 5, "means": 4, "phrases": 3, "ask": 1}
 BONUS_IN_NAME = 30
 BONUS_EXACT_NAME = 60
 BONUS_IN_SAID = 20
 PREFIX_FACTOR = 0.5
+SPELLING_FACTOR = 0.6
 COVERAGE_FLOOR = 0.5
+WEAK_LEAD = 0.2
+"""A first result needs this much lead over the second when its entry covers few query words."""
+SPELLING_GROUPS: tuple[tuple[str, ...], ...] = (
+    ("color", "colour"),
+    ("behavior", "behaviour"),
+    ("favor", "favour"),
+    ("center", "centre"),
+    ("analyze", "analyse"),
+    ("organize", "organise"),
+    ("customize", "customise"),
+    ("optimize", "optimise"),
+    ("summarize", "summarise"),
+    ("recognize", "recognise"),
+    ("visualize", "visualise"),
+    ("synchronize", "synchronise"),
+    ("normalize", "normalise"),
+    ("catalog", "catalogue"),
+    ("defense", "defence"),
+    ("license", "licence"),
+    ("gray", "grey"),
+    ("dialog", "dialogue"),
+    ("canceled", "cancelled"),
+    ("labeled", "labelled"),
+)
 STOP_WORDS = frozenset(
     (
         "a about across after again against all also always an and another any are around as at "
@@ -97,6 +123,7 @@ class Term:
     field: str
     title: str
     section: str
+    phrases: str = ""
 
 
 @dataclass(frozen=True)
@@ -142,6 +169,7 @@ class Vocabulary:
     blueprints: list[Blueprint]
     sources: dict[int, Source]
     errors: list[str]
+    phrases: dict[int, str] = field(default_factory=dict)
 
 
 # ---- Reading the tables
@@ -306,6 +334,71 @@ def load_sources(path: Path, resolve: Resolver) -> dict[int, Source]:
     return sources
 
 
+def phrase_contains_term(phrase: str, term_name: str) -> bool:
+    """Tell whether a phrase contains any form of the term's own name."""
+    low = phrase.lower()
+    for name in sorted(spellings(term_name) | _term_aliases(term_name), key=len, reverse=True):
+        if not name:
+            continue
+        left = r"(?<![a-z0-9])" if name[0].isalnum() else ""
+        right = r"(?![a-z0-9])" if name[-1].isalnum() else ""
+        if re.search(left + re.escape(name) + right, low):
+            return True
+    return False
+
+
+_DOMAIN_DISAMBIGUATORS = frozenset({"price", "property", "company", "travel", "rooms", "auth"})
+
+
+def _term_aliases(term_name: str) -> set[str]:
+    """Return bracketed aliases/acronyms, skipping short domain disambiguators."""
+    out: set[str] = set()
+    for part in re.findall(r"\(([^)]+)\)", term_name):
+        clean = part.strip().lower()
+        if clean and clean not in _DOMAIN_DISAMBIGUATORS:
+            out.add(clean)
+    return out
+
+
+def load_phrases(path: Path, resolve: Resolver) -> dict[int, str]:
+    """Read phrases.md, checking field/Term names, duplicates, and own-name leaks."""
+    phrases: dict[int, str] = {}
+    if not path.exists():
+        return phrases
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not is_data_row(line):
+            continue
+        where = f"{path.name}:{number}"
+        cells = split_row(line)
+        if len(cells) != PHRASE_COLUMNS or not all(cells):
+            resolve.errors.append(f"{where}: needs {PHRASE_COLUMNS} filled columns")
+            continue
+        name, raw_phrases = cells
+        prefix, _, rest = name.partition("/")
+        if not rest or prefix not in resolve.fields:
+            resolve.errors.append(f"{where}: term must be written as field/Term, got '{name}'")
+            continue
+        position = resolve(name, where)
+        if position is None:
+            continue
+        if position in phrases:
+            resolve.errors.append(f"{where}: '{name}' already has phrases")
+            continue
+        parts = [part.strip() for part in raw_phrases.split(";")]
+        if not parts or any(not part for part in parts):
+            resolve.errors.append(f"{where}: phrases must be non-empty and separated by ';'")
+            continue
+        term_name = resolve.terms[position].term
+        bad = [part for part in parts if phrase_contains_term(part, term_name)]
+        if bad:
+            resolve.errors.append(
+                f"{where}: phrase for '{term_name}' contains its own name: '{bad[0]}'"
+            )
+            continue
+        phrases[position] = "; ".join(parts)
+    return phrases
+
+
 def load(root: Path = ROOT) -> Vocabulary:
     """Read and check the whole vocabulary."""
     errors: list[str] = []
@@ -315,7 +408,13 @@ def load(root: Path = ROOT) -> Vocabulary:
     links = load_links(root / "links.md", resolve)
     blueprints = load_blueprints(root / "blueprints.md", resolve)
     sources = load_sources(root / "sources.md", resolve)
-    return Vocabulary(terms, links, blueprints, sources, errors)
+    phrases = load_phrases(root / "phrases.md", resolve)
+    for position, text in phrases.items():
+        t = terms[position]
+        terms[position] = Term(
+            t.term, t.means, t.said, t.ask, t.field, t.title, t.section, phrases=text
+        )
+    return Vocabulary(terms, links, blueprints, sources, errors, phrases=phrases)
 
 
 # ---- Searching. assets/search.js does the same for the pages, and the tests compare the two.
@@ -336,22 +435,39 @@ def matches(query: str, word: str) -> bool:
     )
 
 
+def _build_spellings(groups: tuple[tuple[str, ...], ...]) -> dict[str, frozenset[str]]:
+    """Map each normalized word to the other normalized words in its spelling groups."""
+    mapping: dict[str, set[str]] = {}
+    for group in groups:
+        normalized = [words(item)[0] for item in group]
+        group_set = set(normalized)
+        for word in normalized:
+            mapping.setdefault(word, set()).update(group_set - {word})
+    return {word: frozenset(others) for word, others in mapping.items()}
+
+
+SPELLINGS = _build_spellings(SPELLING_GROUPS)
+
+
 def match_score(query: str, word: str) -> float:
-    """Return 1.0 for an exact word match, a scaled fraction for a prefix match, or 0.0."""
+    """Return 1.0 for an exact match, a scaled fraction for a prefix or spelling match, or 0.0."""
     if query == word:
         return 1.0
+    best = 0.0
     if len(query) >= SHORTEST_PREFIX and word.startswith(query):
-        return PREFIX_FACTOR * (len(query) / len(word))
-    if len(word) > SHORTEST_PREFIX and query.startswith(word):
-        return PREFIX_FACTOR * (len(word) / len(query))
-    return 0.0
+        best = PREFIX_FACTOR * (len(query) / len(word))
+    elif len(word) > SHORTEST_PREFIX and query.startswith(word):
+        best = PREFIX_FACTOR * (len(word) / len(query))
+    others = SPELLINGS.get(query)
+    if others and word in others and best < SPELLING_FACTOR:
+        best = SPELLING_FACTOR
+    return best
 
 
-def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
-    """Return the terms that fit a description, best first.
-
-    A match counts by column (see WEIGHTS), exact vs prefix quality, word rarity, and coverage.
-    """
+def rank_terms(
+    terms: list[Term], query: str, only_field: str | None = None
+) -> list[tuple[float, Term]]:
+    """Return `(score, term)` pairs for a description, best first."""
     wanted = [word for word in words(query) if word not in STOP_WORDS] or words(query)
     columns = [[(w, words(getattr(term, key))) for key, w in WEIGHTS.items()] for term in terms]
     scores = [0.0] * len(terms)
@@ -382,7 +498,15 @@ def find(terms: list[Term], query: str, only_field: str | None = None) -> list[T
         bonus = BONUS_IN_NAME * (phrase in name) + BONUS_EXACT_NAME * (phrase == name)
         bonus += BONUS_IN_SAID * (phrase in term.said.lower())
         ranked.append((base + bonus, term))
-    return [term for _, term in sorted(ranked, key=lambda pair: -pair[0])]
+    return sorted(ranked, key=lambda pair: -pair[0])
+
+
+def find(terms: list[Term], query: str, only_field: str | None = None) -> list[Term]:
+    """Return the terms that fit a description, best first.
+
+    A match counts by column (see WEIGHTS), exact vs partial quality, rarity, and coverage.
+    """
+    return [term for _, term in rank_terms(terms, query, only_field)]
 
 
 def find_blueprint(blueprints: list[Blueprint], idea: str) -> Blueprint | None:
@@ -409,6 +533,8 @@ def render(vocabulary: Vocabulary) -> str:
     term_rows = []
     for position, term in enumerate(vocabulary.terms):
         row = asdict(term)
+        if not row["phrases"]:
+            del row["phrases"]
         if position in vocabulary.sources:
             row["source"] = asdict(vocabulary.sources[position])
         term_rows.append(row)
@@ -427,28 +553,31 @@ def render(vocabulary: Vocabulary) -> str:
 # ---- Commands
 
 
-def is_weak_match(query: str, term: Term) -> bool:
-    """Tell whether a top match covers one third or fewer of a query's meaningful words.
+def is_weak_match(query: str, term: Term, score: float, runner_up: float) -> bool:
+    """Tell whether the first result is too shaky to show without a warning.
 
-    Queries with fewer than two meaningful words are never flagged as weak.
+    It is when the entry's own text covers half of the query or less, and the second result
+    is close behind. Search phrases don't count as coverage, because they are loose wording.
     """
-    meaningful = {word for word in words(query) if word not in STOP_WORDS}
-    if len(meaningful) < 2:  # noqa: PLR2004
+    wanted = [word for word in words(query) if word not in STOP_WORDS]
+    if len(wanted) < 2:  # noqa: PLR2004
         return False
-    haystack = {word for key in WEIGHTS for word in words(getattr(term, key))}
-    matched = sum(1 for query_word in meaningful if any(matches(query_word, w) for w in haystack))
-    return matched * 3 <= len(meaningful)
+    entry = [w for key in WEIGHTS if key != "phrases" for w in words(getattr(term, key))]
+    covered = sum(any(match_score(word, w) > 0 for w in entry) for word in wanted)
+    return covered * 2 <= len(wanted) and score - runner_up < WEAK_LEAD * score
 
 
 def command_find(vocabulary: Vocabulary, args: argparse.Namespace) -> None:
     """Print the best matches for a description."""
     query = " ".join(args.query)
-    hits = find(vocabulary.terms, query, args.field)[: args.n]
-    if not hits:
+    ranked = rank_terms(vocabulary.terms, query, args.field)
+    if not ranked:
         sys.exit(NO_MATCH_MESSAGE)
-    if is_weak_match(query, hits[0]):
+    top_score, top_term = ranked[0]
+    runner_up = ranked[1][0] if len(ranked) > 1 else 0.0
+    if is_weak_match(query, top_term, top_score, runner_up):
         print(f"{WEAK_MATCH_MESSAGE}\n")
-    for term in hits:
+    for _, term in ranked[: args.n]:
         position = vocabulary.terms.index(term)
         source = vocabulary.sources.get(position)
         extra = f"\n  Source: {source.title} ({source.url})" if source else ""
@@ -557,8 +686,8 @@ def command_build(vocabulary: Vocabulary, _args: argparse.Namespace) -> None:
     (ROOT / OUTPUT).write_text(render(vocabulary), encoding="utf-8")
     print(
         f"{len(vocabulary.terms)} entries, {len(vocabulary.links)} connections, "
-        f"{len(vocabulary.blueprints)} blueprints and {len(vocabulary.sources)} sources "
-        f"written to {OUTPUT.as_posix()}"
+        f"{len(vocabulary.blueprints)} blueprints, {len(vocabulary.sources)} sources "
+        f"and {len(vocabulary.phrases)} phrase rows written to {OUTPUT.as_posix()}"
     )
 
 

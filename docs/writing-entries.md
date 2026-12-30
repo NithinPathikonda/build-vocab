@@ -67,6 +67,18 @@ backend-api/Idempotency | Idempotence | https://en.wikipedia.org/wiki/Idempotenc
 - If no good source exists, leave the term out of `sources.md`.
 - When using the Wikipedia API, request at most 20 titles per call, one request at a time, at least 1.5 seconds apart, and obey `Retry-After`.
 
+## Everyday phrases (`phrases.md`)
+
+`phrases.md` gives search extra everyday descriptions without showing them on the pages or editing `fields/`:
+
+```
+field/Term | phrase one; phrase two; phrase three; phrase four
+```
+
+- Write four plain search-box phrases per term (4 to 10 words each, no filler) using words a 12-year-old knows.
+- Across the four phrases, use different main words and common everyday synonyms (such as money, cash and pay) so search covers more ways beginners describe the idea.
+- Never include the term's own name or alias. `vocab.py build` rejects unknown terms, missing `field/` prefixes, duplicate rows, empty phrases, and own-name leaks.
+
 ## Accuracy
 
 If you aren't sure a definition is right, check a reliable source or leave it out. Write everything in your own words. Health, legal and money entries explain vocabulary and never give advice.
